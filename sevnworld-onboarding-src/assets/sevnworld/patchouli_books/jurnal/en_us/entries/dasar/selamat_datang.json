@@ -1,0 +1,18 @@
+{
+  "name": "Selamat Datang",
+  "icon": "minecraft:filled_map",
+  "category": "sevnworld:dasar",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "SevnWorld adalah $(l)kepulauan$(). Daratan terpecah menjadi banyak pulau yang dipisahkan laut, jadi perahu dan kapal adalah alat utama untuk menjelajah.$(br2)Setiap quest yang kamu selesaikan membuka bab baru di jurnal ini.",
+      "title": "Kepulauan SevnWorld"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Tujuan awalmu:$(li)Bertahan hidup di pulau pertama$(li)Membuat perahu dan menyeberang$(li)Menemukan desa pelabuhan$(li)Memiliki kapal sendiri$(br2)Dari sana, langit dan laut dalam menunggu.",
+      "title": "Tujuan"
+    }
+  ]
+}

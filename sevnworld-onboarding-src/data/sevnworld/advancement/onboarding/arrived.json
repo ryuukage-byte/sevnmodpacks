@@ -1,0 +1,3 @@
+{
+  "criteria": { "arrived": { "trigger": "minecraft:impossible" } }
+}

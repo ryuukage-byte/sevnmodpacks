@@ -1,0 +1,14 @@
+{
+  "name": "Meja Kerja",
+  "icon": "minecraft:crafting_table",
+  "category": "sevnworld:tutorial",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Dengan meja kerja kamu bisa membuat alat dan perahu.$(br2)Resep perahu: 5 papan kayu berbentuk huruf U. Simpan satu cadangan di tas.",
+      "title": "Meja Kerja"
+    }
+  ],
+  "advancement": "sevnworld:quest/t_meja"
+}

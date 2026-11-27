@@ -1,0 +1,7 @@
+{
+	"regexes": [
+		".*_uchigatana",
+		".*_katana",
+		".*katana_wooden"
+	]
+}

@@ -1,0 +1,49 @@
+# Whitelist: the instance folder holds saves, caches, logs and third-party jars that must not
+# be published. Only the SevnWorld sources and the modpack configuration are tracked.
+/*
+!/.gitignore
+!/README.md
+!/MODS.md
+
+# Our own projects
+!/sevnworld-heroes-src/
+!/sevnworld-onboarding-src/
+!/sevnworld-ysm-heroes/
+!/kubejs/
+!/defaultconfigs/
+
+# Our built jars only (third-party mods are listed in MODS.md instead)
+!/mods/
+/mods/*
+!/mods/sevnworld-onboarding-*.jar
+!/mods/sevnworld_heroes-*.jar
+
+# Config: text files only, no caches, no auth
+!/config/
+/config/**/*.*
+!/config/**/*.toml
+!/config/**/*.json
+!/config/**/*.json5
+!/config/**/*.cfg
+!/config/**/*.properties
+!/config/**/*.yml
+!/config/**/*.yaml
+!/config/**/*.snbt
+!/config/**/*.txt
+/config/tanshugetrees/
+/config/inventory-particles/
+/config/QuantifiedAPI/
+/config/ysm_epicfight_compat/
+/config/yes_steve_model/*
+!/config/yes_steve_model/custom/
+/config/yes_steve_model/custom/*
+!/config/yes_steve_model/custom/sevn_*/
+!/config/yes_steve_model/custom/sevn_*/**
+
+# Build output inside our projects
+.gradle/
+build/
+run/
+runs/
+*.log
+__pycache__/

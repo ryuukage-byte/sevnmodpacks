@@ -1,0 +1,33 @@
+{
+  "replace": false,
+  "values": [
+    "sevnworld_heroes:knight_helmet",
+    "sevnworld_heroes:knight_chestplate",
+    "sevnworld_heroes:knight_leggings",
+    "sevnworld_heroes:knight_boots",
+    "sevnworld_heroes:mage_helmet",
+    "sevnworld_heroes:mage_chestplate",
+    "sevnworld_heroes:mage_leggings",
+    "sevnworld_heroes:mage_boots",
+    "sevnworld_heroes:rogue_helmet",
+    "sevnworld_heroes:rogue_chestplate",
+    "sevnworld_heroes:rogue_leggings",
+    "sevnworld_heroes:rogue_boots",
+    "sevnworld_heroes:ranger_helmet",
+    "sevnworld_heroes:ranger_chestplate",
+    "sevnworld_heroes:ranger_leggings",
+    "sevnworld_heroes:ranger_boots",
+    "sevnworld_heroes:paladin_helmet",
+    "sevnworld_heroes:paladin_chestplate",
+    "sevnworld_heroes:paladin_leggings",
+    "sevnworld_heroes:paladin_boots",
+    "sevnworld_heroes:berserker_helmet",
+    "sevnworld_heroes:berserker_chestplate",
+    "sevnworld_heroes:berserker_leggings",
+    "sevnworld_heroes:berserker_boots",
+    "sevnworld_heroes:druid_helmet",
+    "sevnworld_heroes:druid_chestplate",
+    "sevnworld_heroes:druid_leggings",
+    "sevnworld_heroes:druid_boots"
+  ]
+}

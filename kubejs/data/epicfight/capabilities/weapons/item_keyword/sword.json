@@ -1,0 +1,13 @@
+{
+	"regexes": [
+		".*_sword",
+		".*_saber",
+		".*saber_wooden",
+		".*_rapier",
+		".*rapier_wooden",
+		".*dreadsword",
+		".*boreal_blade",
+		".*shatterblade",
+		".*terrible_blade"
+	]
+}

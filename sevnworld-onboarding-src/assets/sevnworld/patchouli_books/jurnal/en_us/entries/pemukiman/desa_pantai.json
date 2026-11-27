@@ -1,0 +1,14 @@
+{
+  "name": "Desa Pelabuhan",
+  "icon": "minecraft:fishing_rod",
+  "category": "sevnworld:pemukiman",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Desa pantai adalah calon $(l)pelabuhan$(). Penduduknya (MCA) bisa diajak bicara, berdagang, bahkan menikah.$(br2)Klik kanan penduduk untuk berinteraksi. Mereka mengingat perlakuanmu.",
+      "title": "Desa Pelabuhan"
+    }
+  ],
+  "advancement": "sevnworld:quest/beach_village"
+}

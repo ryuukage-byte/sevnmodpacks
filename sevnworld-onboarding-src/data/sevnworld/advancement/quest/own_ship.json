@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "id": "smallships:oak_cog"
+    },
+    "title": {
+      "text": "Kapal Sendiri"
+    },
+    "description": {
+      "text": "Dapatkan kapal dari Small Ships."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#smallships:ships"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 25,
+    "function": "sevnworld:rewards/small"
+  },
+  "parent": "sevnworld:quest/first_paddle"
+}

@@ -1,0 +1,608 @@
+{
+  "schemaVersion": 1,
+  "fingerprintAlgorithm": 1,
+  "registryDefinitionSha256": "f25122163c895fffe08ba757e6e64e8a10d53cb6d93aa7fbf18149cc83415f1e",
+  "fingerprintDefinitionSha256": "b62b6cc3f655f56cea0d79b5869a56ce9f742d0378a37622dc351c3fb9b8eb69",
+  "resolutionPolicy": "SAFE_ONLY",
+  "target": {
+    "minecraftVersion": "1.21.1",
+    "loader": "neoforge",
+    "ysmVersion": "2.6.5-neoforge+mc1.21.1",
+    "contentSha512": "87d66484affa3a83cea7d79e2632b49a733ccc202dea1e4c2961c9e85f81117213554890b4d582c68a572761ba25777335c7d79981b07bf59be42e3f5c21ac62"
+  },
+  "entries": {
+    "ysm.animation_context.roaming_provider_binder.method": {
+      "definitionRevision": 1,
+      "origin": "CURATED",
+      "definitionSha256": "2dc41dd05ed62e7e1f803b7af679e7ac25bf2a23edc3cd9365ea4678bee0f73b",
+      "kind": "METHOD",
+      "status": "STRUCTURAL",
+      "confidence": 1.0,
+      "resolved": {
+        "owner": "com/elfmcys/yesstevemodel/O000o000Oo0OOo0o0O0OO0O0",
+        "name": "oOo0OO0O0o000OO0O000oo0o",
+        "descriptor": "(Lcom/elfmcys/yesstevemodel/o00Oo000OOOooOoo0oo0o00O;)V"
+      },
+      "candidates": []
+    },
+    "ysm.client.animation_roulette.configuration_expression.method": {
+      "definitionRevision": 1,
+      "origin": "CURATED",
+      "definitionSha256": "97a33a2fc4c1c293593c2419e0851f63eb18ba3e38544ea3392b5bec285f4f8b",
+      "kind": "METHOD",
+      "status": "STRUCTURAL",
+      "confidence": 1.0,
+      "resolved": {
+        "owner": "com/elfmcys/yesstevemodel/Oo0Oo0Oooo00OoOOOO0O00o0",
+        "name": "oOo0OO0O0o000OO0O000oo0o",
+        "descriptor": "(Ljava/lang/String;Ljava/util/function/Consumer;)V"
+      },
+      "candidates": []
+    },
+    "ysm.client.audio_stream_cache.acquire.method": {
+      "definitionRevision": 1,
+      "origin": "CURATED",
+      "definitionSha256": "6f8b28ed08ae1ecd5ba153f763e2b8976f5ed4e3ea28cc8e2a4a4df88e879677",
+      "kind": "METHOD",
+      "status": "STRUCTURAL",
+      "confidence": 1.0,
+      "resolved": {
+        "owner": "com/elfmcys/yesstevemodel/ooo0O0OOo0oooooOoOOo00OO",
+        "name": "oOo0OO0O0o000OO0O000oo0o",
+        "descriptor": "(Lcom/elfmcys/yesstevemodel/o0o0o00oo0OO0o000OOo0oo0;)Lcom/elfmcys/yesstevemodel/O00o00o00ooO0o0o0O00O0OO;"
+      },
+      "candidates": []
+    },
+    "ysm.client.audio_stream_provider.open.method": {
+      "definitionRevision": 1,
+      "origin": "CURATED",
+      "definitionSha256": "7f16cd7e0184e51de3d5a99c2f32112c0460ac15baa65bdabc75fcc9503ae720",
+      "kind": "METHOD",
+      "status": "STRUCTURAL",
+      "confidence": 1.0,
+      "resolved": {
+        "owner": "com/elfmcys/yesstevemodel/O00o00o00ooO0o0o0O00O0OO",
+        "name": "oOo0OO0O0o000OO0O000oo0o",
+        "descriptor": "(Lcom/elfmcys/yesstevemodel/OO000O0O0o0O0oo0oO0oo00O;)Lcom/elfmcys/yesstevemodel/O0OoOOoOOooooOOO00o0oo0o;"
+      },
+      "candidates": []
+    },
+    "ysm.client.model_container.data_getter.method": {
+      "definitionRevision": 1,
+      "origin": "CURATED",
+      "definitionSha256": "359f7478534a82413c0c17e5f783e8a84a6597a71036c0f1cc4c127e35f8ccd0",
+      "kind": "METHOD",
+      "status": "STRUCTURAL",
+      "confidence": 1.0,
+      "resolved": {
+        "owner": "com/elfmcys/yesstevemodel/o0o0o00oo0OO0o000OOo0oo0",
+        "name": "oOo0OO0O0o000OO0O000oo0o",
+        "descriptor": "()Lcom/elfmcys/yesstevemodel/o0Oo0o0o0OoooOooO0ooo0O0;"
+      },
+      "candidates": []
+    },
+    "ysm.client.model_container.resources_getter.method": {
+      "definitionRevision": 1,
+      "origin": "CURATED",
+      "definitionSha256": "93852532fbb2a2758adf5f0b5b9666093d40e8700ff8c895832ad0aeaa190385",
+      "kind": "METHOD",
+      "status": "STRUCTURAL",
+      "confidence": 1.0,
+      "resolved": {
+        "owner": "com/elfmcys/yesstevemodel/o0o0o00oo0OO0o000OOo0oo0",
+        "name": "OO000o0ooOooooOOOOO0Ooo0",
+        "descriptor": "()Lcom/elfmcys/yesstevemodel/oo0o0OOo0O00O0oOoooo0O0O;"
+      },
+      "candidates": []
+    },
+    "ysm.client.model_data.textures_getter.method": {
+      "definitionRevision": 1,
+      "origin": "CURATED",
+      "definitionSha256": "516aa6db2f0dc8991b0540062ded984af1af12307d9c34dc826b1e2c9c4718ef",
+      "kind": "METHOD",
+      "status": "STRUCTURAL",
+      "confidence": 1.0,
+      "resolved": {
+        "owner": "com/elfmcys/yesstevemodel/o0Oo0o0o0OoooOooO0ooo0O0",
+        "name": "oOOO00ooO0oOOoOOo0OoOOOo",
+        "descriptor": "()Lcom/elfmcys/yesstevemodel/OooOOO0oOOOoo0oOOOO0O0o0;"
+      },
+      "candidates": []
+    },
+    "ysm.client.model_manager.model_lookup.method": {
+      "definitionRevision": 1,
+      "origin": "CURATED",
+      "definitionSha256": "b9b141198432873c8470f52a670d4e1a051100fa97ee20d0de428ed08155d190",
+      "kind": "METHOD",
+      "status": "STRUCTURAL",
+      "confidence": 1.0,
+      "resolved": {
+        "owner": "com/elfmcys/yesstevemodel/oo0o0Oooo0OOO00OOo0OO000",
+        "name": "oOo0OO0O0o000OO0O000oo0o",
+        "descriptor": "(Ljava/lang/String;)Ljava/util/Optional;"
+      },
+      "candidates": []
+    },
+    "ysm.client.model_resources.sounds_getter.method": {
+      "definitionRevision": 1,
+      "origin": "CURATED",
+      "definitionSha256": "0452887fe25cc827da4b93162e7f6f36a4fcdbad525865a0cdbeb1509081ba04",
+      "kind": "METHOD",
+      "status": "STRUCTURAL",
+      "confidence": 1.0,
+      "resolved": {
+        "owner": "com/elfmcys/yesstevemodel/oo0o0OOo0O00O0oOoooo0O0O",
+        "name": "oOo0OO0O0o000OO0O000oo0o",
+        "descriptor": "()Ljava/util/Map;"
+      },
+      "candidates": []
+    },
+    "ysm.client.renderer.custom_fishing_hook.render.method": {
+      "definitionRevision": 1,
+      "origin": "CURATED",
+      "definitionSha256": "0b3da6ac85ed47ba9a42457bbaf00b2f7a73fc4e36adaa4a4f35a58c1cf2e3fc",
+      "kind": "METHOD",
+      "status": "STRUCTURAL",
+      "confidence": 1.0,
+      "resolved": {
+        "owner": "com/elfmcys/yesstevemodel/oO0oo0OooO0O00oO0OOoOOOo",
+        "name": "oOo0OO0O0o000OO0O000oo0o",
+        "descriptor": "(Lnet/minecraft/world/entity/projectile/FishingHook;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)Z"
+      },
+      "candidates": []
+    },
+    "ysm.client.renderer.custom_projectile.render.method": {
+      "definitionRevision": 1,
+      "origin": "CURATED",
+      "definitionSha256": "95f15af7999c1663cfe6c7de9da7a63e282366931ec7e4373f2f6c78fd335fb2",
+      "kind": "METHOD",
+      "status": "STRUCTURAL",
+      "confidence": 1.0,
+      "resolved": {
+        "owner": "com/elfmcys/yesstevemodel/o0O0OooOo00O00O0OO0O0Ooo",
+        "name": "oOo0OO0O0o000OO0O000oo0o",
+        "descriptor": "(Lnet/minecraft/world/entity/projectile/Projectile;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)Z"
+      },
+      "candidates": []
+    },
+    "ysm.client.renderer.custom_vehicle.render.method": {
+      "definitionRevision": 1,
+      "origin": "CURATED",
+      "definitionSha256": "c13d8b9fcb888f780b548c29727ec1ae2296f808041535b717747004f31f019d",
+      "kind": "METHOD",
+      "status": "STRUCTURAL",
+      "confidence": 1.0,
+      "resolved": {
+        "owner": "com/elfmcys/yesstevemodel/ooOoo0oooO00oOO0O0OO0Oo0",
+        "name": "oOo0OO0O0o000OO0O000oo0o",
+        "descriptor": "(Lnet/minecraft/world/entity/Entity;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)Z"
+      },
+      "candidates": []
+    },
+    "ysm.client.renderer.model_preview.render_player_overlay.method": {
+      "definitionRevision": 1,
+      "origin": "CURATED",
+      "definitionSha256": "8c20e3a9b0472f5ca0d298dd06fda50952fd20ba35e2cc25147efc783b28080e",
+      "kind": "METHOD",
+      "status": "STRUCTURAL",
+      "confidence": 1.0,
+      "resolved": {
+        "owner": "com/elfmcys/yesstevemodel/Oo0OOO00o00oOOo0O0o000O0",
+        "name": "oOo0OO0O0o000OO0O000oo0o",
+        "descriptor": "(Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/client/player/LocalPlayer;FFFFIF)V"
+      },
+      "candidates": []
+    },
+    "ysm.client.renderer.model_preview.render_vehicle.method": {
+      "definitionRevision": 1,
+      "origin": "CURATED",
+      "definitionSha256": "acc5b88c06c0505131d2bfa7b99c046407d7ed60155843f7c26f38e6c79716e4",
+      "kind": "METHOD",
+      "status": "STRUCTURAL",
+      "confidence": 1.0,
+      "resolved": {
+        "owner": "com/elfmcys/yesstevemodel/Oo0OOO00o00oOOo0O0o000O0",
+        "name": "oOo0OO0O0o000OO0O000oo0o",
+        "descriptor": "(Lnet/minecraft/world/entity/Entity;Lcom/mojang/blaze3d/vertex/PoseStack;F)V"
+      },
+      "candidates": []
+    },
+    "ysm.client.texture_cache.acquire.method": {
+      "definitionRevision": 1,
+      "origin": "CURATED",
+      "definitionSha256": "3fd23f583a2bbd48da5428ca6f2a4bdb5fed2a7ceda00303cb3f92f54dea999c",
+      "kind": "METHOD",
+      "status": "STRUCTURAL",
+      "confidence": 1.0,
+      "resolved": {
+        "owner": "com/elfmcys/yesstevemodel/O0oOOO0Oo0oOoo00O0000ooo",
+        "name": "oOo0OO0O0o000OO0O000oo0o",
+        "descriptor": "(Lnet/minecraft/client/renderer/texture/AbstractTexture;Z)Lcom/elfmcys/yesstevemodel/oO000OO0oOOooooo00oOoOOO;"
+      },
+      "candidates": []
+    },
+    "ysm.client.texture_cache.location_getter.method": {
+      "definitionRevision": 1,
+      "origin": "CURATED",
+      "definitionSha256": "e4f11e6dbf27b779907055f4ef6cf7dcd39590c83fcc310fbc28e23d7fa01f35",
+      "kind": "METHOD",
+      "status": "STRUCTURAL",
+      "confidence": 1.0,
+      "resolved": {
+        "owner": "com/elfmcys/yesstevemodel/oO000OO0oOOooooo00oOoOOO",
+        "name": "oOo0OO0O0o000OO0O000oo0o",
+        "descriptor": "()Ljava/util/Optional;"
+      },
+      "candidates": []
+    },
+    "ysm.molang.ground_speed2.query.method": {
+      "definitionRevision": 1,
+      "origin": "CURATED",
+      "definitionSha256": "a13d25542c4cd21b7fb907c198af976d16d8af4d94ba618a0e2b17c40d3aecde",
+      "kind": "METHOD",
+      "status": "STRUCTURAL",
+      "confidence": 1.0,
+      "resolved": {
+        "owner": "com/elfmcys/yesstevemodel/Oo000O00O0OOoO00OOOO000O",
+        "name": "Oo0O0OoOo0O0oOoo0000O0oO",
+        "descriptor": "(Lcom/elfmcys/yesstevemodel/O000o00000000OOoO0OooOO0;)F"
+      },
+      "candidates": []
+    },
+    "ysm.molang.query.context_get.method": {
+      "definitionRevision": 1,
+      "origin": "CURATED",
+      "definitionSha256": "de895c07e18f5ed7b1ac8f0e0a836e133a0e10ae316df72270c49ac1ce73637f",
+      "kind": "METHOD",
+      "status": "STRUCTURAL",
+      "confidence": 1.0,
+      "resolved": {
+        "owner": "com/elfmcys/yesstevemodel/O000o00000000OOoO0OooOO0",
+        "name": "oOoo00O0o0oO0o0oO00OO0O0",
+        "descriptor": "()Lcom/elfmcys/yesstevemodel/OoO0oo0o0o0oOoo0oOOO0Ooo;"
+      },
+      "candidates": []
+    },
+    "ysm.player_state.active_animation_getter.method": {
+      "definitionRevision": 1,
+      "origin": "CURATED",
+      "definitionSha256": "7e32dbad421c872eb3b28d87b3dd9112aea4bb49159d837b81d7faaf5b50bc9a",
+      "kind": "METHOD",
+      "status": "STRUCTURAL",
+      "confidence": 1.0,
+      "resolved": {
+        "owner": "com/elfmcys/yesstevemodel/OOoOoO0o0o0o000OO0o0ooo0",
+        "name": "OO0O0OooOoO000OooOO00O00",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "candidates": []
+    },
+    "ysm.player_state.animation_playing_getter.method": {
+      "definitionRevision": 1,
+      "origin": "CURATED",
+      "definitionSha256": "998114035f007838f77fa008647e18504435a2cab59329a72fe72f3d6f3f4006",
+      "kind": "METHOD",
+      "status": "STRUCTURAL",
+      "confidence": 1.0,
+      "resolved": {
+        "owner": "com/elfmcys/yesstevemodel/OOoOoO0o0o0o000OO0o0ooo0",
+        "name": "OO0Oo0O00OOOo0oOo0oooooO",
+        "descriptor": "()Z"
+      },
+      "candidates": []
+    },
+    "ysm.player_state.animation_stop_packet_factory.method": {
+      "definitionRevision": 1,
+      "origin": "CURATED",
+      "definitionSha256": "7948d382563a006cab9919bef30ec84dc08758c04882e4233140b06827d89e08",
+      "kind": "METHOD",
+      "status": "STRUCTURAL",
+      "confidence": 1.0,
+      "resolved": {
+        "owner": "com/elfmcys/yesstevemodel/oOO0ooO0ooOOoOoOO0o0o0oo",
+        "name": "oOo0OO0O0o000OO0O000oo0o",
+        "descriptor": "()Lcom/elfmcys/yesstevemodel/oOO0ooO0ooOOoOoOO0o0o0oo;"
+      },
+      "candidates": []
+    },
+    "ysm.player_state.animation_stop_sender.method": {
+      "definitionRevision": 1,
+      "origin": "CURATED",
+      "definitionSha256": "678a4a2ca4080e293258e0c1e1bda3b6343901e70bfe753641a41aa50e72033b",
+      "kind": "METHOD",
+      "status": "STRUCTURAL",
+      "confidence": 1.0,
+      "resolved": {
+        "owner": "com/elfmcys/yesstevemodel/o0ooOoOO0Oo0OoOO00oo0ooo",
+        "name": "oOo0OO0O0o000OO0O000oo0o",
+        "descriptor": "(Ljava/lang/Object;)V"
+      },
+      "candidates": []
+    },
+    "ysm.player_state.capability.class": {
+      "definitionRevision": 1,
+      "origin": "CURATED",
+      "definitionSha256": "7a82f7363f56784d9f7e6a168f0aa27c2126112699d645e62f59d2002717e75c",
+      "kind": "CLASS",
+      "status": "STRUCTURAL",
+      "confidence": 1.0,
+      "resolved": {
+        "internalName": "com/elfmcys/yesstevemodel/OoooO0OO0000O00oo0Oo00OO"
+      },
+      "candidates": []
+    },
+    "ysm.player_state.model_disabled_getter.method": {
+      "definitionRevision": 1,
+      "origin": "CURATED",
+      "definitionSha256": "54bbe54fb5e636f093e0b3e85c265ba607bb468281769bc11e09e0d1c63284eb",
+      "kind": "METHOD",
+      "status": "STRUCTURAL",
+      "confidence": 1.0,
+      "resolved": {
+        "owner": "com/elfmcys/yesstevemodel/O0OOoooOOoOo0O00O0oOoo0O",
+        "name": "ooOoO0OOO0oOo0Oo00oo000o",
+        "descriptor": "()Z"
+      },
+      "candidates": []
+    },
+    "ysm.player_state.model_id_getter.method": {
+      "definitionRevision": 1,
+      "origin": "CURATED",
+      "definitionSha256": "781031be13428be2f8894679dfea3a0cfa1b510999048bb70ee8ccc56498eec5",
+      "kind": "METHOD",
+      "status": "STRUCTURAL",
+      "confidence": 1.0,
+      "resolved": {
+        "owner": "com/elfmcys/yesstevemodel/o0o0OO0O00000oOo00o0oOOO",
+        "name": "O000OOo000oOOo0OO0oo0o0O",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "candidates": []
+    },
+    "ysm.player_state.roaming_name_hasher.method": {
+      "definitionRevision": 1,
+      "origin": "CURATED",
+      "definitionSha256": "6f4472ab7e23b81df8d0363bdf46913498d4ef9b417cb4aab4e98f6339631ea3",
+      "kind": "METHOD",
+      "status": "STRUCTURAL",
+      "confidence": 1.0,
+      "resolved": {
+        "owner": "com/elfmcys/yesstevemodel/oO0oO0ooO000OOooOoo00OO0",
+        "name": "oOo0OO0O0o000OO0O000oo0o",
+        "descriptor": "(Ljava/lang/String;)I"
+      },
+      "candidates": []
+    },
+    "ysm.player_state.roaming_provider_getter.method": {
+      "definitionRevision": 1,
+      "origin": "CURATED",
+      "definitionSha256": "4985a076ae608eb6dacf455c2244eabe38f1a084866890f3c55045aa608a969e",
+      "kind": "METHOD",
+      "status": "STRUCTURAL",
+      "confidence": 1.0,
+      "resolved": {
+        "owner": "com/elfmcys/yesstevemodel/OoooO0OO0000O00oo0Oo00OO",
+        "name": "oOoo00O0o0oO0o0oO00OO0O0",
+        "descriptor": "()Lcom/elfmcys/yesstevemodel/o00Oo000OOOooOoo0oo0o00O;"
+      },
+      "candidates": []
+    },
+    "ysm.player_state.roaming_value_getter.method": {
+      "definitionRevision": 1,
+      "origin": "CURATED",
+      "definitionSha256": "89f80ba5650a547b2a9b60cacf89047c8472d129b1e9a52523d597271ad19b55",
+      "kind": "METHOD",
+      "status": "STRUCTURAL",
+      "confidence": 1.0,
+      "resolved": {
+        "owner": "com/elfmcys/yesstevemodel/o00Oo000OOOooOoo0oo0o00O",
+        "name": "oOo0OO0O0o000OO0O000oo0o",
+        "descriptor": "(I)Ljava/lang/Object;"
+      },
+      "candidates": []
+    },
+    "ysm.player_state.roaming_value_setter.method": {
+      "definitionRevision": 1,
+      "origin": "CURATED",
+      "definitionSha256": "29602a6b378843bc693d3ed6b8fe58c25d338ebf4a2559ce83fb4cf018b75e6c",
+      "kind": "METHOD",
+      "status": "STRUCTURAL",
+      "confidence": 1.0,
+      "resolved": {
+        "owner": "com/elfmcys/yesstevemodel/o00Oo000OOOooOoo0oo0o00O",
+        "name": "oOo0OO0O0o000OO0O000oo0o",
+        "descriptor": "(ILjava/lang/Object;)V"
+      },
+      "candidates": []
+    }
+  },
+  "consumers": {
+    "ysm_epicfight_compat": {
+      "manifestSchemaVersion": 1,
+      "requests": {
+        "ysm.animation_context.roaming_provider_binder.method": {
+          "definitionRevision": 1,
+          "kind": "METHOD",
+          "definitionSha256": "2dc41dd05ed62e7e1f803b7af679e7ac25bf2a23edc3cd9365ea4678bee0f73b",
+          "sourceAliasSha256": "9443909386ab5f258a1698d238e4bee6416b4aafd0821ad562c810e74574226c",
+          "required": true
+        },
+        "ysm.client.animation_roulette.configuration_expression.method": {
+          "definitionRevision": 1,
+          "kind": "METHOD",
+          "definitionSha256": "97a33a2fc4c1c293593c2419e0851f63eb18ba3e38544ea3392b5bec285f4f8b",
+          "sourceAliasSha256": "4f5f9500df877d271934e06292c9406c1dc97d474f6317088266b1a1e76bda08",
+          "required": true
+        },
+        "ysm.client.audio_stream_cache.acquire.method": {
+          "definitionRevision": 1,
+          "kind": "METHOD",
+          "definitionSha256": "6f8b28ed08ae1ecd5ba153f763e2b8976f5ed4e3ea28cc8e2a4a4df88e879677",
+          "required": true
+        },
+        "ysm.client.audio_stream_provider.open.method": {
+          "definitionRevision": 1,
+          "kind": "METHOD",
+          "definitionSha256": "7f16cd7e0184e51de3d5a99c2f32112c0460ac15baa65bdabc75fcc9503ae720",
+          "required": true
+        },
+        "ysm.client.model_container.data_getter.method": {
+          "definitionRevision": 1,
+          "kind": "METHOD",
+          "definitionSha256": "359f7478534a82413c0c17e5f783e8a84a6597a71036c0f1cc4c127e35f8ccd0",
+          "required": true
+        },
+        "ysm.client.model_container.resources_getter.method": {
+          "definitionRevision": 1,
+          "kind": "METHOD",
+          "definitionSha256": "93852532fbb2a2758adf5f0b5b9666093d40e8700ff8c895832ad0aeaa190385",
+          "required": true
+        },
+        "ysm.client.model_data.textures_getter.method": {
+          "definitionRevision": 1,
+          "kind": "METHOD",
+          "definitionSha256": "516aa6db2f0dc8991b0540062ded984af1af12307d9c34dc826b1e2c9c4718ef",
+          "required": true
+        },
+        "ysm.client.model_manager.model_lookup.method": {
+          "definitionRevision": 1,
+          "kind": "METHOD",
+          "definitionSha256": "b9b141198432873c8470f52a670d4e1a051100fa97ee20d0de428ed08155d190",
+          "required": true
+        },
+        "ysm.client.model_resources.sounds_getter.method": {
+          "definitionRevision": 1,
+          "kind": "METHOD",
+          "definitionSha256": "0452887fe25cc827da4b93162e7f6f36a4fcdbad525865a0cdbeb1509081ba04",
+          "required": true
+        },
+        "ysm.client.renderer.custom_fishing_hook.render.method": {
+          "definitionRevision": 1,
+          "kind": "METHOD",
+          "definitionSha256": "0b3da6ac85ed47ba9a42457bbaf00b2f7a73fc4e36adaa4a4f35a58c1cf2e3fc",
+          "sourceAliasSha256": "d8bae819568cee8f2fb12f9dc8df4361c46131a3b338259403fb287f97622556",
+          "required": true
+        },
+        "ysm.client.renderer.custom_projectile.render.method": {
+          "definitionRevision": 1,
+          "kind": "METHOD",
+          "definitionSha256": "95f15af7999c1663cfe6c7de9da7a63e282366931ec7e4373f2f6c78fd335fb2",
+          "sourceAliasSha256": "85fc23fd905167a60cd98be214d5b18c5b1671285d1961c4b2c2661ef6e2f837",
+          "required": true
+        },
+        "ysm.client.renderer.custom_vehicle.render.method": {
+          "definitionRevision": 1,
+          "kind": "METHOD",
+          "definitionSha256": "c13d8b9fcb888f780b548c29727ec1ae2296f808041535b717747004f31f019d",
+          "sourceAliasSha256": "292273b1cf11008233e3a6c8ab4a8a3c5c9ad555630f51810d72a9b46f55abe1",
+          "required": true
+        },
+        "ysm.client.renderer.model_preview.render_player_overlay.method": {
+          "definitionRevision": 1,
+          "kind": "METHOD",
+          "definitionSha256": "8c20e3a9b0472f5ca0d298dd06fda50952fd20ba35e2cc25147efc783b28080e",
+          "sourceAliasSha256": "65403cc489cd7f4698885cc3c2b0fa30ad18ae926593a42bb0dd88f0ee56799e",
+          "required": true
+        },
+        "ysm.client.renderer.model_preview.render_vehicle.method": {
+          "definitionRevision": 1,
+          "kind": "METHOD",
+          "definitionSha256": "acc5b88c06c0505131d2bfa7b99c046407d7ed60155843f7c26f38e6c79716e4",
+          "sourceAliasSha256": "1b3762e04dd658c18924667a2a6fcbae1ae485b1687167b68a101fe6a3f8b6cd",
+          "required": true
+        },
+        "ysm.client.texture_cache.acquire.method": {
+          "definitionRevision": 1,
+          "kind": "METHOD",
+          "definitionSha256": "3fd23f583a2bbd48da5428ca6f2a4bdb5fed2a7ceda00303cb3f92f54dea999c",
+          "required": true
+        },
+        "ysm.client.texture_cache.location_getter.method": {
+          "definitionRevision": 1,
+          "kind": "METHOD",
+          "definitionSha256": "e4f11e6dbf27b779907055f4ef6cf7dcd39590c83fcc310fbc28e23d7fa01f35",
+          "required": true
+        },
+        "ysm.molang.ground_speed2.query.method": {
+          "definitionRevision": 1,
+          "kind": "METHOD",
+          "definitionSha256": "a13d25542c4cd21b7fb907c198af976d16d8af4d94ba618a0e2b17c40d3aecde",
+          "required": false
+        },
+        "ysm.molang.query.context_get.method": {
+          "definitionRevision": 1,
+          "kind": "METHOD",
+          "definitionSha256": "de895c07e18f5ed7b1ac8f0e0a836e133a0e10ae316df72270c49ac1ce73637f",
+          "required": false
+        },
+        "ysm.player_state.active_animation_getter.method": {
+          "definitionRevision": 1,
+          "kind": "METHOD",
+          "definitionSha256": "7e32dbad421c872eb3b28d87b3dd9112aea4bb49159d837b81d7faaf5b50bc9a",
+          "required": true
+        },
+        "ysm.player_state.animation_playing_getter.method": {
+          "definitionRevision": 1,
+          "kind": "METHOD",
+          "definitionSha256": "998114035f007838f77fa008647e18504435a2cab59329a72fe72f3d6f3f4006",
+          "required": true
+        },
+        "ysm.player_state.animation_stop_packet_factory.method": {
+          "definitionRevision": 1,
+          "kind": "METHOD",
+          "definitionSha256": "7948d382563a006cab9919bef30ec84dc08758c04882e4233140b06827d89e08",
+          "required": true
+        },
+        "ysm.player_state.animation_stop_sender.method": {
+          "definitionRevision": 1,
+          "kind": "METHOD",
+          "definitionSha256": "678a4a2ca4080e293258e0c1e1bda3b6343901e70bfe753641a41aa50e72033b",
+          "required": true
+        },
+        "ysm.player_state.capability.class": {
+          "definitionRevision": 1,
+          "kind": "CLASS",
+          "definitionSha256": "7a82f7363f56784d9f7e6a168f0aa27c2126112699d645e62f59d2002717e75c",
+          "sourceAliasSha256": "0a284c2a2da6b20fdcb2d9b92f8acaa89bcf49bdcce9402857c507b25f6f83c5",
+          "required": true
+        },
+        "ysm.player_state.model_disabled_getter.method": {
+          "definitionRevision": 1,
+          "kind": "METHOD",
+          "definitionSha256": "54bbe54fb5e636f093e0b3e85c265ba607bb468281769bc11e09e0d1c63284eb",
+          "required": true
+        },
+        "ysm.player_state.model_id_getter.method": {
+          "definitionRevision": 1,
+          "kind": "METHOD",
+          "definitionSha256": "781031be13428be2f8894679dfea3a0cfa1b510999048bb70ee8ccc56498eec5",
+          "required": true
+        },
+        "ysm.player_state.roaming_name_hasher.method": {
+          "definitionRevision": 1,
+          "kind": "METHOD",
+          "definitionSha256": "6f4472ab7e23b81df8d0363bdf46913498d4ef9b417cb4aab4e98f6339631ea3",
+          "required": true
+        },
+        "ysm.player_state.roaming_provider_getter.method": {
+          "definitionRevision": 1,
+          "kind": "METHOD",
+          "definitionSha256": "4985a076ae608eb6dacf455c2244eabe38f1a084866890f3c55045aa608a969e",
+          "required": true
+        },
+        "ysm.player_state.roaming_value_getter.method": {
+          "definitionRevision": 1,
+          "kind": "METHOD",
+          "definitionSha256": "89f80ba5650a547b2a9b60cacf89047c8472d129b1e9a52523d597271ad19b55",
+          "required": true
+        },
+        "ysm.player_state.roaming_value_setter.method": {
+          "definitionRevision": 1,
+          "kind": "METHOD",
+          "definitionSha256": "29602a6b378843bc693d3ed6b8fe58c25d338ebf4a2559ce83fb4cf018b75e6c",
+          "required": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "order": 1,
+  "trigger": {
+    "type": "advancement",
+    "advancement": "minecraft:story/mine_diamond"
+  },
+  "piece": "boots"
+}

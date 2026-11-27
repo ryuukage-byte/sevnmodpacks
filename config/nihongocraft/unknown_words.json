@@ -1,0 +1,516 @@
+{
+  "_help": "Benda yang belum ada di kamus. 'ja' = nama Jepang dari mod itu sendiri (tanpa furigana). Salin ke dictionary.json lalu /nihon reload.",
+  "words": {
+    "create:scoria": {
+      "kind": "object",
+      "en": "Scoria",
+      "ja": "スコリア",
+      "shownAs": "_block",
+      "seen": 1
+    },
+    "explorerscompass:explorerscompass": {
+      "kind": "object",
+      "en": "Explorer's Compass",
+      "ja": "冒険者のコンパス",
+      "shownAs": "_item",
+      "seen": 4
+    },
+    "farmersdelight:onion": {
+      "kind": "object",
+      "en": "Onion",
+      "ja": "タマネギ",
+      "shownAs": "_crop",
+      "seen": 5
+    },
+    "farmersdelight:onions": {
+      "kind": "object",
+      "en": "Onions",
+      "ja": "タマネギ",
+      "shownAs": "_crop",
+      "seen": 1
+    },
+    "farmersdelight:tomatoes": {
+      "kind": "object",
+      "en": "Tomato Vine",
+      "ja": "トマト",
+      "shownAs": "_crop",
+      "seen": 1
+    },
+    "gravestone:gravestone": {
+      "kind": "object",
+      "en": "Grave",
+      "ja": "墓",
+      "shownAs": "_block",
+      "seen": 5
+    },
+    "mca:female_villager": {
+      "kind": "entity",
+      "en": "Female Villager",
+      "ja": "女村人",
+      "shownAs": "villager",
+      "seen": 72
+    },
+    "mca:male_villager": {
+      "kind": "entity",
+      "en": "Male Villager",
+      "ja": "男村人",
+      "shownAs": "villager",
+      "seen": 54
+    },
+    "minecraft:azalea": {
+      "kind": "object",
+      "en": "Azalea",
+      "ja": "",
+      "shownAs": "_sapling",
+      "seen": 10
+    },
+    "minecraft:basalt": {
+      "kind": "object",
+      "en": "Basalt",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 7
+    },
+    "minecraft:blackstone": {
+      "kind": "object",
+      "en": "Blackstone",
+      "ja": "",
+      "shownAs": "_stone",
+      "seen": 2
+    },
+    "minecraft:brown_mushroom": {
+      "kind": "object",
+      "en": "Brown Mushroom",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 2
+    },
+    "minecraft:calcite": {
+      "kind": "object",
+      "en": "Calcite",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 11
+    },
+    "minecraft:campfire": {
+      "kind": "object",
+      "en": "Campfire",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 4
+    },
+    "minecraft:cartography_table": {
+      "kind": "object",
+      "en": "Cartography Table",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 1
+    },
+    "minecraft:coarse_dirt": {
+      "kind": "object",
+      "en": "Coarse Dirt",
+      "ja": "",
+      "shownAs": "_dirt",
+      "seen": 33
+    },
+    "minecraft:cocoa": {
+      "kind": "object",
+      "en": "Cocoa",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 1
+    },
+    "minecraft:cocoa_beans": {
+      "kind": "object",
+      "en": "Cocoa Beans",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 4
+    },
+    "minecraft:cracked_stone_bricks": {
+      "kind": "object",
+      "en": "Cracked Stone Bricks",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 12
+    },
+    "minecraft:dead_bush": {
+      "kind": "object",
+      "en": "Dead Bush",
+      "ja": "",
+      "shownAs": "_plant",
+      "seen": 8
+    },
+    "minecraft:dirt_path": {
+      "kind": "object",
+      "en": "Dirt Path",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 46
+    },
+    "minecraft:fern": {
+      "kind": "object",
+      "en": "Fern",
+      "ja": "",
+      "shownAs": "_plant",
+      "seen": 79
+    },
+    "minecraft:fletching_table": {
+      "kind": "object",
+      "en": "Fletching Table",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 1
+    },
+    "minecraft:flower_pot": {
+      "kind": "object",
+      "en": "Flower Pot",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 1
+    },
+    "minecraft:flowering_azalea": {
+      "kind": "object",
+      "en": "Flowering Azalea",
+      "ja": "",
+      "shownAs": "_sapling",
+      "seen": 1
+    },
+    "minecraft:glass_pane": {
+      "kind": "object",
+      "en": "Glass Pane",
+      "ja": "",
+      "shownAs": "_glass",
+      "seen": 3
+    },
+    "minecraft:glow_squid": {
+      "kind": "entity",
+      "en": "Glow Squid",
+      "ja": "",
+      "shownAs": "_animal",
+      "seen": 5
+    },
+    "minecraft:gold_nugget": {
+      "kind": "object",
+      "en": "Gold Nugget",
+      "ja": "",
+      "shownAs": "_item",
+      "seen": 2
+    },
+    "minecraft:granite_wall": {
+      "kind": "object",
+      "en": "Granite Wall",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 7
+    },
+    "minecraft:hay_block": {
+      "kind": "object",
+      "en": "Hay Bale",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 7
+    },
+    "minecraft:infested_chiseled_stone_bricks": {
+      "kind": "object",
+      "en": "Infested Chiseled Stone Bricks",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 5
+    },
+    "minecraft:lantern": {
+      "kind": "object",
+      "en": "Lantern",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 20
+    },
+    "minecraft:large_fern": {
+      "kind": "object",
+      "en": "Large Fern",
+      "ja": "",
+      "shownAs": "_plant",
+      "seen": 19
+    },
+    "minecraft:lilac": {
+      "kind": "object",
+      "en": "Lilac",
+      "ja": "",
+      "shownAs": "_flower",
+      "seen": 1
+    },
+    "minecraft:magma_block": {
+      "kind": "object",
+      "en": "Magma Block",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 1
+    },
+    "minecraft:moss_carpet": {
+      "kind": "object",
+      "en": "Moss Carpet",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 2
+    },
+    "minecraft:mossy_cobblestone": {
+      "kind": "object",
+      "en": "Mossy Cobblestone",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 80
+    },
+    "minecraft:mossy_cobblestone_wall": {
+      "kind": "object",
+      "en": "Mossy Cobblestone Wall",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 10
+    },
+    "minecraft:mossy_stone_bricks": {
+      "kind": "object",
+      "en": "Mossy Stone Bricks",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 9
+    },
+    "minecraft:mushroom_stem": {
+      "kind": "object",
+      "en": "Mushroom Stem",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 1
+    },
+    "minecraft:mutton": {
+      "kind": "object",
+      "en": "Raw Mutton",
+      "ja": "",
+      "shownAs": "_food",
+      "seen": 3
+    },
+    "minecraft:oak_boat": {
+      "kind": "object",
+      "en": "Oak Boat",
+      "ja": "",
+      "shownAs": "_item",
+      "seen": 5
+    },
+    "minecraft:orange_tulip": {
+      "kind": "object",
+      "en": "Orange Tulip",
+      "ja": "",
+      "shownAs": "_flower",
+      "seen": 4
+    },
+    "minecraft:packed_ice": {
+      "kind": "object",
+      "en": "Packed Ice",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 5
+    },
+    "minecraft:packed_mud": {
+      "kind": "object",
+      "en": "Packed Mud",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 3
+    },
+    "minecraft:podzol": {
+      "kind": "object",
+      "en": "Podzol",
+      "ja": "",
+      "shownAs": "_dirt",
+      "seen": 15
+    },
+    "minecraft:quartz_block": {
+      "kind": "object",
+      "en": "Block of Quartz",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 13
+    },
+    "minecraft:quartz_bricks": {
+      "kind": "object",
+      "en": "Quartz Bricks",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 7
+    },
+    "minecraft:rooted_dirt": {
+      "kind": "object",
+      "en": "Rooted Dirt",
+      "ja": "",
+      "shownAs": "_dirt",
+      "seen": 1
+    },
+    "minecraft:rotten_flesh": {
+      "kind": "object",
+      "en": "Rotten Flesh",
+      "ja": "",
+      "shownAs": "_food",
+      "seen": 3
+    },
+    "minecraft:salmon": {
+      "kind": "entity",
+      "en": "Salmon",
+      "ja": "",
+      "shownAs": "_fish",
+      "seen": 2
+    },
+    "minecraft:scaffolding": {
+      "kind": "object",
+      "en": "Scaffolding",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 8
+    },
+    "minecraft:smooth_basalt": {
+      "kind": "object",
+      "en": "Smooth Basalt",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 1
+    },
+    "minecraft:smooth_quartz": {
+      "kind": "object",
+      "en": "Smooth Quartz Block",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 6
+    },
+    "minecraft:stone_brick_wall": {
+      "kind": "object",
+      "en": "Stone Brick Wall",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 4
+    },
+    "minecraft:sweet_berries": {
+      "kind": "object",
+      "en": "Sweet Berries",
+      "ja": "",
+      "shownAs": "_food",
+      "seen": 1
+    },
+    "minecraft:sweet_berry_bush": {
+      "kind": "object",
+      "en": "Sweet Berry Bush",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 5
+    },
+    "minecraft:water_cauldron": {
+      "kind": "object",
+      "en": "Water Cauldron",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 2
+    },
+    "naturalist:ant": {
+      "kind": "entity",
+      "en": "Ant",
+      "ja": "",
+      "shownAs": "_animal",
+      "seen": 3
+    },
+    "naturalist:bass": {
+      "kind": "entity",
+      "en": "Bass",
+      "ja": "バス",
+      "shownAs": "_fish",
+      "seen": 1
+    },
+    "naturalist:black_bear": {
+      "kind": "entity",
+      "en": "Black Bear",
+      "ja": "",
+      "shownAs": "_animal",
+      "seen": 109
+    },
+    "naturalist:butterfly": {
+      "kind": "entity",
+      "en": "Butterfly",
+      "ja": "チョウ",
+      "shownAs": "_animal",
+      "seen": 1
+    },
+    "naturalist:fur": {
+      "kind": "object",
+      "en": "Fur",
+      "ja": "",
+      "shownAs": "_item",
+      "seen": 1
+    },
+    "naturalist:hedgehog": {
+      "kind": "entity",
+      "en": "Hedgehog",
+      "ja": "",
+      "shownAs": "_animal",
+      "seen": 2
+    },
+    "naturalist:jungle_scorpion": {
+      "kind": "entity",
+      "en": "Jungle Scorpion",
+      "ja": "",
+      "shownAs": "_animal",
+      "seen": 1
+    },
+    "naturalist:komodo_dragon": {
+      "kind": "entity",
+      "en": "Komodo Dragon",
+      "ja": "",
+      "shownAs": "_animal",
+      "seen": 2
+    },
+    "naturalist:morsel": {
+      "kind": "object",
+      "en": "Morsel",
+      "ja": "",
+      "shownAs": "_food",
+      "seen": 1
+    },
+    "naturalist:piranha": {
+      "kind": "entity",
+      "en": "Piranha",
+      "ja": "",
+      "shownAs": "_fish",
+      "seen": 17
+    },
+    "naturalist:snake": {
+      "kind": "entity",
+      "en": "Snake",
+      "ja": "ヘビ",
+      "shownAs": "_animal",
+      "seen": 6
+    },
+    "naturescompass:naturescompass": {
+      "kind": "object",
+      "en": "Nature's Compass",
+      "ja": "自然のコンパス",
+      "shownAs": "_item",
+      "seen": 4
+    },
+    "patchouli:guide_book": {
+      "kind": "object",
+      "en": "Guide Book",
+      "ja": "",
+      "shownAs": "_item",
+      "seen": 4
+    },
+    "waystones:waystone": {
+      "kind": "object",
+      "en": "Waystone",
+      "ja": "転移ポイント",
+      "shownAs": "_block",
+      "seen": 2
+    },
+    "wyrmroost:overworld_drake": {
+      "kind": "entity",
+      "en": "Overworld Drake",
+      "ja": "",
+      "shownAs": "_animal",
+      "seen": 5
+    }
+  }
+}

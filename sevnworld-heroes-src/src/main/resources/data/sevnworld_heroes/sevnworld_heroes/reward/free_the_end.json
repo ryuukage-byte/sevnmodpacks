@@ -1,0 +1,8 @@
+{
+  "order": 5,
+  "trigger": {
+    "type": "advancement",
+    "advancement": "minecraft:end/kill_dragon"
+  },
+  "piece": "chestplate"
+}

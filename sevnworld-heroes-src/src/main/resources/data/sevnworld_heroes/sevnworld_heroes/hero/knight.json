@@ -1,0 +1,48 @@
+{
+  "color": "#B8C4D6",
+  "passives": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "amount": 0.08,
+      "operation": "add_multiplied_total"
+    }
+  ],
+  "set_bonuses": {
+    "2": [
+      {
+        "attribute": "minecraft:generic.armor_toughness",
+        "amount": 2,
+        "operation": "add_value"
+      }
+    ],
+    "3": [
+      {
+        "attribute": "minecraft:generic.armor",
+        "amount": 2,
+        "operation": "add_value"
+      }
+    ],
+    "4": [
+      {
+        "attribute": "minecraft:generic.max_health",
+        "amount": 4,
+        "operation": "add_value"
+      }
+    ]
+  },
+  "resonance": {
+    "modifiers": [
+      {
+        "attribute": "minecraft:generic.armor",
+        "amount": 0.1,
+        "operation": "add_multiplied_total"
+      }
+    ],
+    "cooldown_multiplier": 0.75
+  },
+  "ability": {
+    "type": "sevnworld_heroes:bulwark",
+    "cooldown": 400,
+    "power": 1.0
+  }
+}

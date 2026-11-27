@@ -1,0 +1,17 @@
+{
+  "name": "Peta & Waypoint",
+  "icon": "minecraft:map",
+  "category": "sevnworld:dasar",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Tekan $(k:key.diorama.open_map) untuk membuka $(l)peta Diorama$(). Wilayah sekitar spawn digambar otomatis, jadi bentuk pulau di sekitarmu terlihat sejak awal.$(br2)Tekan $(k:key.diorama.new_waypoint) untuk menandai lokasi dan $(k:key.diorama.waypoints) untuk daftar waypoint.",
+      "title": "Peta Kepulauan"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Tips:$(li)Tandai pulau rumahmu sebelum berlayar jauh.$(li)Tandai setiap desa pantai; nanti menjadi pelabuhan.$(li)Peta bisa di-export menjadi gambar dari menu Diorama."
+    }
+  ]
+}

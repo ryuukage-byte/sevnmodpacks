@@ -1,0 +1,14 @@
+{
+  "name": "Perahu",
+  "icon": "minecraft:oak_boat",
+  "category": "sevnworld:laut",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Perahu adalah kendaraan Tier 1: cepat dan murah, tetapi tidak bisa membawa banyak barang.$(br2)Seberangi selat pada siang hari agar daratan mudah terlihat.",
+      "title": "Tier 1: Perahu"
+    }
+  ],
+  "advancement": "sevnworld:quest/first_paddle"
+}

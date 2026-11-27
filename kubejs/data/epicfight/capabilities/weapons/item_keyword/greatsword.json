@@ -1,0 +1,15 @@
+{
+	"regexes": [
+		".*_greatsword",
+		".*greatsword_wooden",
+		".*_scythe",
+		".*scythe_wooden",
+		".*decrepit_scythe",
+		".*battleaxe.*",
+		".*warhammer.*",
+		".*battle_hammer.*",
+		".*claymore",
+		".*troll_weapon_hammer",
+		".*terrible_cleaver"
+	]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Kompas Penjelajah",
+  "icon": "explorerscompass:explorerscompass",
+  "category": "sevnworld:dasar",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "explorerscompass:explorerscompass",
+      "text": "Klik kanan untuk memilih $(l)struktur$() (desa pantai, kota besar, reruntuhan). Jarum menunjuk ke yang terdekat.",
+      "title": "Explorer's Compass"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "naturescompass:naturescompass",
+      "text": "Klik kanan untuk memilih $(l)biome$(). Gunakan untuk mencari pulau dengan sumber daya tertentu.",
+      "title": "Nature's Compass"
+    }
+  ]
+}

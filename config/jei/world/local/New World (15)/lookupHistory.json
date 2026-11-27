@@ -1,0 +1,7 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"create:crushing_wheel"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"wyrmroost:blue_geode_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"wyrmroost:blue_geode"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"wyrmroost:blue_geode_axe"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

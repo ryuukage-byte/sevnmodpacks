@@ -1,0 +1,8 @@
+[
+  {"version":2},
+  {"recipe":"minecraft:grindstone","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"kaleidoscope_cookery:millstone","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"minecraft:gold_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:emerald"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:enchanted_book","components":"{\"minecraft:stored_enchantments\":{levels:{\"minecraft:impaling\":4}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

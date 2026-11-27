@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "profiles": [
+    {
+      "hd_haptic": {
+        "enabled": true
+      },
+      "gyro": {
+        "invert_yaw": false,
+        "button_mode": "on",
+        "yaw_mode": "yaw",
+        "flick_stick": false,
+        "look_sensitivity": 0.0,
+        "relative_mode": false,
+        "invert_pitch": false
+      },
+      "bluetooth_device": {
+        "dont_show_warning": false
+      },
+      "generic": {
+        "disable_fly_drifting": false,
+        "guide": {
+          "verbosity": "full",
+          "show_ingame_guide": true,
+          "ingame_guide_bottom": false,
+          "show_screen_guides": true
+        },
+        "keyboard": {
+          "show_on_screen_keyboard": true,
+          "hint_cursor": true,
+          "hint_command_suggester": true,
+          "hint_sign_line": true
+        },
+        "auto_jump": false,
+        "toggle_sprint": true,
+        "toggle_sneak": true
+      },
+      "input": {
+        "radial_menu": {
+          "actions": [
+            "controlify:toggle_hud_visibility",
+            "controlify:change_perspective",
+            "controlify:drop_stack",
+            "controlify:open_chat",
+            "controlify:swap_hands",
+            "controlify:pick_block",
+            "controlify:take_screenshot",
+            "controlify:show_player_list"
+          ],
+          "button_focus_timeout_ticks": 20
+        },
+        "button_activation_threshold": 0.5,
+        "keep_default_bindings": false,
+        "sensitivity": {
+          "is_lce": false,
+          "default_deadzone": 0.12,
+          "reduce_aiming": true,
+          "look_curve": "standard",
+          "horizontal": 1.0,
+          "vertical": 0.9,
+          "vertical_invert": false,
+          "virtual_mouse": 1.0
+        }
+      },
+      "rumble": {
+        "enabled": true
+      }
+    }
+  ],
+  "global": {
+    "keyboard_movement": false,
+    "keyboard_movement_whitelist": [],
+    "seen_servers": [],
+    "show_splitscreen_ad": true,
+    "notify_low_battery": true,
+    "ingame_button_guide_scale": 1.0,
+    "use_enhanced_steam_deck_driver": true,
+    "reach_around": "off",
+    "allow_server_rumble": true,
+    "extra_ui_sounds": true,
+    "virtual_mouse_screens": [
+      "net.minecraft.client.gui.screens.inventory.AbstractContainerScreen"
+    ],
+    "mixed_input": false,
+    "out_of_focus_input": false
+  },
+  "devices": {
+    "859b72ac0ff49ec2430823f6dc733115": {
+      "gyro_calibration": {},
+      "mapping": {
+        "mappings": [
+          {
+            "to": "controlify:button/south",
+            "state": false,
+            "input_type": "nothing",
+            "output_type": "button"
+          },
+          {
+            "to": "controlify:button/south",
+            "state": false,
+            "input_type": "nothing",
+            "output_type": "button"
+          },
+          {
+            "to": "controlify:button/west",
+            "state": false,
+            "input_type": "nothing",
+            "output_type": "button"
+          },
+          {
+            "to": "controlify:button/east",
+            "state": false,
+            "input_type": "nothing",
+            "output_type": "button"
+          },
+          {
+            "to": "controlify:button/north",
+            "state": false,
+            "input_type": "nothing",
+            "output_type": "button"
+          },
+          {
+            "to": "controlify:button/left_shoulder",
+            "state": false,
+            "input_type": "nothing",
+            "output_type": "button"
+          },
+          {
+            "to": "controlify:button/right_shoulder",
+            "state": false,
+            "input_type": "nothing",
+            "output_type": "button"
+          },
+          {
+            "to": "controlify:button/back",
+            "state": false,
+            "input_type": "nothing",
+            "output_type": "button"
+          },
+          {
+            "to": "controlify:button/start",
+            "state": false,
+            "input_type": "nothing",
+            "output_type": "button"
+          },
+          {
+            "to": "controlify:button/left_stick",
+            "state": false,
+            "input_type": "nothing",
+            "output_type": "button"
+          },
+          {
+            "to": "controlify:button/right_stick",
+            "state": false,
+            "input_type": "nothing",
+            "output_type": "button"
+          },
+          {
+            "to": "controlify:button/dpad_up",
+            "state": false,
+            "input_type": "nothing",
+            "output_type": "button"
+          },
+          {
+            "to": "controlify:button/dpad_left",
+            "state": false,
+            "input_type": "nothing",
+            "output_type": "button"
+          },
+          {
+            "to": "controlify:button/dpad_down",
+            "state": false,
+            "input_type": "nothing",
+            "output_type": "button"
+          },
+          {
+            "to": "controlify:button/dpad_right",
+            "state": false,
+            "input_type": "nothing",
+            "output_type": "button"
+          },
+          {
+            "to": "controlify:axis/left_stick_left",
+            "state": 0.0,
+            "input_type": "nothing",
+            "output_type": "axis"
+          },
+          {
+            "to": "controlify:axis/left_stick_down",
+            "state": 0.0,
+            "input_type": "nothing",
+            "output_type": "axis"
+          },
+          {
+            "to": "controlify:axis/left_stick_right",
+            "state": 0.0,
+            "input_type": "nothing",
+            "output_type": "axis"
+          },
+          {
+            "to": "controlify:axis/left_stick_up",
+            "state": 0.0,
+            "input_type": "nothing",
+            "output_type": "axis"
+          },
+          {
+            "to": "controlify:axis/right_stick_left",
+            "state": 0.0,
+            "input_type": "nothing",
+            "output_type": "axis"
+          },
+          {
+            "to": "controlify:axis/right_stick_down",
+            "state": 0.0,
+            "input_type": "nothing",
+            "output_type": "axis"
+          },
+          {
+            "to": "controlify:axis/right_stick_right",
+            "state": 0.0,
+            "input_type": "nothing",
+            "output_type": "axis"
+          },
+          {
+            "to": "controlify:axis/right_stick_up",
+            "state": 0.0,
+            "input_type": "nothing",
+            "output_type": "axis"
+          },
+          {
+            "to": "controlify:axis/left_trigger",
+            "state": 0.0,
+            "input_type": "nothing",
+            "output_type": "axis"
+          },
+          {
+            "to": "controlify:axis/right_trigger",
+            "state": 0.0,
+            "input_type": "nothing",
+            "output_type": "axis"
+          }
+        ],
+        "deadzones": {
+          "controlify:left_stick": {
+            "name": "controlify:left_stick",
+            "axes": [
+              "controlify:axis/left_stick_up",
+              "controlify:axis/left_stick_down",
+              "controlify:axis/left_stick_left",
+              "controlify:axis/left_stick_right"
+            ]
+          },
+          "controlify:right_stick": {
+            "name": "controlify:right_stick",
+            "axes": [
+              "controlify:axis/right_stick_up",
+              "controlify:axis/right_stick_down",
+              "controlify:axis/right_stick_left",
+              "controlify:axis/right_stick_right"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

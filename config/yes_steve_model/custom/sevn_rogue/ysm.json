@@ -1,0 +1,37 @@
+{
+  "spec": 2,
+  "metadata": {
+    "name": "Rogue - Bayangan Dermaga",
+    "tips": "SevnWorld Legendary Hero: Rogue. Starter model, siap diedit.",
+    "license": {
+      "type": "CC 0"
+    },
+    "authors": [
+      {
+        "name": "You & Claude",
+        "role": "Model / Texture / Animation",
+        "comment": "Built on the CC0 YSM Steve skeleton and animations."
+      }
+    ]
+  },
+  "properties": {
+    "height_scale": 1,
+    "width_scale": 1,
+    "free": true
+  },
+  "files": {
+    "player": {
+      "model": {
+        "main": "models/main.json",
+        "arm": "models/arm.json"
+      },
+      "animation": {
+        "main": "animations/main.animation.json",
+        "tac": "animations/tac.animation.json"
+      },
+      "texture": [
+        "textures/default.png"
+      ]
+    }
+  }
+}

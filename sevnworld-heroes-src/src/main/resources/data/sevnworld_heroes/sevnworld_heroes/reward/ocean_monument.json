@@ -1,0 +1,8 @@
+{
+  "order": 3,
+  "trigger": {
+    "type": "kill",
+    "entity": "minecraft:elder_guardian"
+  },
+  "piece": "weapon"
+}

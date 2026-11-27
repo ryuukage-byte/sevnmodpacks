@@ -1,0 +1,58 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:feather"
+    },
+    "title": {
+      "text": "Sky Realm"
+    },
+    "description": {
+      "text": "Capai kepulauan langit (Skylands)."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "minecraft:player",
+                "advancements": {
+                  "sevnworld:onboarding/arrived": true
+                }
+              }
+            }
+          },
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": [
+                  "terralith:skylands",
+                  "terralith:skylands_spring",
+                  "terralith:skylands_summer",
+                  "terralith:skylands_autumn",
+                  "terralith:skylands_winter"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 100,
+    "function": "sevnworld:rewards/big"
+  },
+  "parent": "sevnworld:quest/captain"
+}

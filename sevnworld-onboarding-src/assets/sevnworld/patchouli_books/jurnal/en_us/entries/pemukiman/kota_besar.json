@@ -1,0 +1,14 @@
+{
+  "name": "Kota Besar",
+  "icon": "minecraft:bell",
+  "category": "sevnworld:pemukiman",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Kota besar di dataran punya pasar dan banyak profesi. Tempat terbaik menjual hasil pelayaran.",
+      "title": "Kota Besar"
+    }
+  ],
+  "advancement": "sevnworld:quest/capital"
+}

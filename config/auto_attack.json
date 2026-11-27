@@ -1,0 +1,24 @@
+{
+  "enableMod": true,
+  "checkEntityDamageability": true,
+  "disableOnLowDurability": true,
+  "durabilityThreshold": 10,
+  "attackNonHostile": false,
+  "protectTamedMobs": true,
+  "attackNonLiving": false,
+  "enableHitDelay": false,
+  "minHitDelay": 1,
+  "maxHitDelay": 4,
+  "rotationAngle": 30,
+  "rotationSpeed": 3,
+  "autoAlignYaw": true,
+  "autoAlignYawOffset": 0.0,
+  "displayMode": "ACTION_BAR",
+  "entityWhitelist": [],
+  "entityBlacklist": [
+    "minecraft:item_frame",
+    "minecraft:glow_item_frame",
+    "minecraft:painting",
+    "minecraft:armor_stand"
+  ]
+}

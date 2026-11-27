@@ -1,0 +1,19 @@
+{
+  "name": "Kapal Sendiri",
+  "icon": "smallships:oak_cog",
+  "category": "sevnworld:laut",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "smallships:oak_cog",
+      "text": "Kapal Small Ships punya layar, inventaris, dan bisa dipasangi meriam.$(br2)Kembangkan layar untuk melaju.",
+      "title": "Small Ships"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Jenis kapal:$(li)$(l)Cog$(): kapal dagang serbaguna$(li)$(l)Drakkar$(): cepat$(li)$(l)Galley$(): bisa didayung$(li)$(l)Brigg$(): kapal perang besar"
+    }
+  ],
+  "advancement": "sevnworld:quest/own_ship"
+}

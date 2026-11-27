@@ -1,0 +1,14 @@
+{
+  "name": "Kayu Pertama",
+  "icon": "minecraft:oak_log",
+  "category": "sevnworld:tutorial",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Kayu adalah bahan untuk hampir semua hal: meja kerja, alat, perahu, bahkan kapal.$(br2)Kumpulkan lebih banyak dari yang kamu kira perlu; pulau kecil cepat kehabisan pohon.",
+      "title": "Kayu Pertama"
+    }
+  ],
+  "advancement": "sevnworld:quest/t_kayu"
+}

@@ -1,0 +1,31 @@
+[defaults]
+	#Show the Japanese text to players who never changed their settings.
+	enabled = true
+	#ACTIONBAR (just above the hotbar), TITLE, SUBTITLE or CHAT.
+	#Allowed Values: ACTIONBAR, TITLE, SUBTITLE, CHAT
+	position = "ACTIONBAR"
+	#NONE = kanji only, FURIGANA = kanji with reading, HIRAGANA = reading only.
+	#Allowed Values: NONE, FURIGANA, HIRAGANA
+	reading = "FURIGANA"
+	#Also show the translation after the Japanese sentence.
+	showMeaning = true
+	#COMMON = general name (wood, stone). FULL = exact name (acacia log, cobblestone).
+	#Allowed Values: COMMON, FULL
+	nameStyle = "COMMON"
+	#Language of the translation: ID (Indonesian) or EN (English).
+	#Allowed Values: ID, EN
+	language = "ID"
+
+[behaviour]
+	#Minimum ticks between two messages for the same player (20 ticks = 1 second).
+	#Stops the text from flickering while mining or swinging a sword.
+	# Default: 10
+	# Range: 0 ~ 200
+	cooldownTicks = 10
+	#How long TITLE / SUBTITLE text stays on screen, in ticks.
+	# Default: 30
+	# Range: 5 ~ 200
+	titleStayTicks = 30
+	#Log every block/mob that has no entry in the dictionary (once each).
+	#Useful while you are growing the dictionary.
+	logMissingWords = false

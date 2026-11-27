@@ -1,0 +1,14 @@
+{
+  "name": "Alat Batu",
+  "icon": "minecraft:stone_pickaxe",
+  "category": "sevnworld:tutorial",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Beliung batu membuka akses ke bijih besi. Besi dibutuhkan untuk banyak resep kapal dan mesin Create.",
+      "title": "Alat Batu"
+    }
+  ],
+  "advancement": "sevnworld:quest/t_alat"
+}

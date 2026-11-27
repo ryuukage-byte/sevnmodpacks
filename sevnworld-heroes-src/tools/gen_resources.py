@@ -1,0 +1,187 @@
+"""Generates hero definitions, item models, lang and tags for sevnworld_heroes.
+
+Run from sevnworld-heroes-src:  python -I tools/gen_resources.py
+Balance lives in HEROES below -> data/sevnworld_heroes/sevnworld_heroes/hero/<id>.json
+"""
+import json
+import os
+
+NS = "sevnworld_heroes"
+RES = "src/main/resources"
+
+
+def w(path, obj):
+    path = os.path.join(RES, path)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(obj, f, indent=2, ensure_ascii=False)
+
+
+# id, display name, weapon item suffix, weapon display, colour, passive, description,
+# placeholder weapon model, Better Combat preset
+HEROES = [
+    ("knight", "Knight", "sword", "Oathblade", "#B8C4D6",
+     {"attribute": "minecraft:generic.armor", "amount": 0.08, "operation": "add_multiplied_total"},
+     "Benteng hidup di garis depan. Zirah berat, pedang setia, tak pernah mundur.",
+     {"parent": "minecraft:item/netherite_sword"}, "bettercombat:sword"),
+    ("mage", "Mage", "staff", "Arcane Staff", "#6A4FC9",
+     {"attribute": f"{NS}:magic_damage", "amount": 0.08, "operation": "add_value"},
+     "Penjaga ilmu kuno. Menundukkan sihir untuk melindungi kepulauan.",
+     {"parent": "minecraft:item/handheld", "textures": {"layer0": "minecraft:item/blaze_rod"}}, "bettercombat:staff"),
+    ("rogue", "Rogue", "dagger", "Shadowfang", "#3A3F4A",
+     {"attribute": "minecraft:generic.movement_speed", "amount": 0.05, "operation": "add_multiplied_base"},
+     "Bayangan di dermaga malam. Cepat, senyap, dan selalu satu langkah di depan.",
+     {"parent": "minecraft:item/iron_sword"}, "bettercombat:dagger"),
+    ("ranger", "Ranger", "bow", "Windstring", "#4F7A3A",
+     {"attribute": f"{NS}:ranged_damage", "amount": 0.08, "operation": "add_value"},
+     "Pemburu hutan pulau. Panahnya membaca angin laut.",
+     None, None),
+    ("paladin", "Paladin", "hammer", "Dawnhammer", "#E8C25A",
+     {"attribute": f"{NS}:healing_effectiveness", "amount": 0.05, "operation": "add_value"},
+     "Ksatria cahaya. Menyembuhkan sekutu dan menghancurkan kegelapan.",
+     {"parent": "minecraft:item/mace"}, "bettercombat:hammer"),
+    ("berserker", "Berserker", "axe", "Bloodreaver", "#A8322D",
+     {"attribute": "minecraft:generic.attack_damage", "amount": 0.08, "operation": "add_multiplied_total"},
+     "Amarah dari utara. Setiap ayunan kapak lebih keras dari yang terakhir.",
+     {"parent": "minecraft:item/netherite_axe"}, "bettercombat:double_axe"),
+    ("druid", "Druid", "staff", "Rootwood Staff", "#7FB069",
+     {"attribute": f"{NS}:regeneration_effectiveness", "amount": 0.05, "operation": "add_value"},
+     "Penjaga alam liar. Kekuatannya tumbuh bersama akar dan pasang surut.",
+     {"parent": "minecraft:item/handheld", "textures": {"layer0": "minecraft:item/breeze_rod"}}, "bettercombat:staff"),
+]
+
+PIECES = [("helmet", "Helm"), ("chestplate", "Chestplate"), ("leggings", "Leggings"), ("boots", "Boots")]
+
+
+def m(attr, amount, op="add_value"):
+    if ":" not in attr:
+        attr = f"minecraft:generic.{attr}" if not attr.startswith("@") else f"{NS}:{attr[1:]}"
+    return {"attribute": attr, "amount": amount, "operation": op}
+
+
+MT, MB = "add_multiplied_total", "add_multiplied_base"
+
+# Phase 4 balance. Set bonuses stack (4 pieces = 2 + 3 + 4). Resonance = 4 pieces + own
+# signature weapon in main hand + that hero chosen. Cooldowns in ticks (20 = 1 s).
+SETS = {
+    "knight": ({"2": [m("armor_toughness", 2)], "3": [m("armor", 2)], "4": [m("max_health", 4)]},
+               {"modifiers": [m("armor", 0.10, MT)], "cooldown_multiplier": 0.75},
+               ("bulwark", 400, "Bulwark", "Menyerap serangan (Absorption II, Resistance) lalu mendorong musuh di sekitar.")),
+    "mage": ({"2": [m("@magic_damage", 0.05)], "3": [m("movement_speed", 0.03, MB)], "4": [m("@magic_damage", 0.10)]},
+             {"modifiers": [m("@magic_damage", 0.10)], "cooldown_multiplier": 0.7},
+             ("arcane_bolt", 80, "Arcane Bolt", "Sinar sihir sejauh 24 blok, 8 damage sihir ke target pertama.")),
+    "rogue": ({"2": [m("attack_speed", 0.05, MB)], "3": [m("movement_speed", 0.05, MB)], "4": [m("attack_damage", 0.08, MT)]},
+              {"modifiers": [m("attack_speed", 0.10, MB)], "cooldown_multiplier": 0.75},
+              ("shadowstep", 240, "Shadowstep", "Melesat ke depan, lalu tak terlihat dan cepat selama 3 detik.")),
+    "ranger": ({"2": [m("@ranged_damage", 0.05)], "3": [m("movement_speed", 0.04, MB)], "4": [m("@ranged_damage", 0.10)]},
+               {"modifiers": [m("@ranged_damage", 0.10)], "cooldown_multiplier": 0.75},
+               ("volley", 200, "Volley", "Melepaskan 5 panah kritis sekaligus dalam bentuk kipas.")),
+    "paladin": ({"2": [m("@healing_effectiveness", 0.05)], "3": [m("armor", 2)], "4": [m("max_health", 4)]},
+                {"modifiers": [m("@healing_effectiveness", 0.10), m("armor_toughness", 2)], "cooldown_multiplier": 0.75},
+                ("consecration", 360, "Consecration", "Memulihkan 3 hati sekutu dalam 6 blok, membakar undead di sekitar.")),
+    "berserker": ({"2": [m("attack_damage", 0.05, MT)], "3": [m("attack_speed", 0.05, MB)], "4": [m("attack_damage", 0.08, MT)]},
+                  {"modifiers": [m("attack_damage", 0.10, MT)], "cooldown_multiplier": 0.75},
+                  ("bloodrage", 500, "Bloodrage", "Korbankan 2 hati untuk Strength, Speed, dan Haste selama 8 detik.")),
+    "druid": ({"2": [m("@regeneration_effectiveness", 0.05)], "3": [m("max_health", 4)], "4": [m("@regeneration_effectiveness", 0.10)]},
+              {"modifiers": [m("@regeneration_effectiveness", 0.15), m("@healing_effectiveness", 0.05)], "cooldown_multiplier": 0.7},
+              ("entangle", 320, "Entangle", "Akar menjerat musuh dalam 7 blok (Slowness IV, Weakness); sekutu mendapat Regeneration II.")),
+}
+
+# Phase 5: guaranteed rewards, one per piece of the player's own hero set.
+REWARDS = [
+    ("first_diamond", 1, {"type": "advancement", "advancement": "minecraft:story/mine_diamond"}, "boots", "Berlian Pertama"),
+    ("into_the_nether", 2, {"type": "advancement", "advancement": "minecraft:story/enter_the_nether"}, "helmet", "Menembus Nether"),
+    ("ocean_monument", 3, {"type": "kill", "entity": "minecraft:elder_guardian"}, "weapon", "Penguasa Monumen Laut"),
+    ("wither_slayer", 4, {"type": "kill", "entity": "minecraft:wither"}, "leggings", "Penakluk Wither"),
+    ("free_the_end", 5, {"type": "advancement", "advancement": "minecraft:end/kill_dragon"}, "chestplate", "Pembebas End"),
+]
+
+lang = {
+    "itemGroup.sevnworld_heroes.legendary": "SevnWorld Legendary",
+    "attribute.name.sevnworld_heroes.ranged_damage": "Ranged Damage",
+    "attribute.name.sevnworld_heroes.magic_damage": "Magic Damage",
+    "attribute.name.sevnworld_heroes.healing_effectiveness": "Healing Effectiveness",
+    "attribute.name.sevnworld_heroes.regeneration_effectiveness": "Regeneration Effectiveness",
+    "screen.sevnworld_heroes.select.title": "Pilih Legenda-mu",
+    "screen.sevnworld_heroes.select.subtitle": "Setiap pelaut membawa jiwa seorang pahlawan",
+    "screen.sevnworld_heroes.select.pick": "Pilih salah satu hero di kiri untuk melihat detailnya.",
+    "screen.sevnworld_heroes.select.passive": "Bonus pasif permanen:",
+    "screen.sevnworld_heroes.select.note": "Pilihan ini permanen. Semua equipment legendary tetap bisa dipakai hero mana pun.",
+    "screen.sevnworld_heroes.select.confirm": "Jadikan Legenda-ku",
+    "screen.sevnworld_heroes.select.empty": "Data hero belum diterima dari server.",
+    "message.sevnworld_heroes.selected": "Kamu kini berjalan sebagai %s.",
+    "message.sevnworld_heroes.already_chosen": "Kamu sudah memilih hero. Pilihan ini permanen.",
+    "message.sevnworld_heroes.unknown": "Hero tidak dikenal.",
+    "message.sevnworld_heroes.current": "Hero-mu: %s",
+    "message.sevnworld_heroes.choose_hint": "[Pilih Hero] Klik di sini atau ketik /hero untuk memilih legenda-mu.",
+    "message.sevnworld_heroes.admin_set": "Hero %s pemain diatur ke %s.",
+    "message.sevnworld_heroes.admin_reset": "Pilihan hero %s pemain di-reset.",
+    "tooltip.sevnworld_heroes.set": "Set %s",
+    "tooltip.sevnworld_heroes.set_count": "Set %s (%s/4 dipakai)",
+    "tooltip.sevnworld_heroes.set_bonus": "Bonus set:",
+    "tooltip.sevnworld_heroes.pieces": "(%s) bagian",
+    "tooltip.sevnworld_heroes.resonance": "Resonance (4 bagian + senjata + hero sama)",
+    "tooltip.sevnworld_heroes.cooldown_reduction": "-%s%% cooldown kemampuan",
+    "tooltip.sevnworld_heroes.ability": "Kemampuan: %s [%s]",
+    "tooltip.sevnworld_heroes.cooldown": "Cooldown %s detik",
+    "screen.sevnworld_heroes.select.ability": "Kemampuan senjata: %s",
+    "key.categories.sevnworld_heroes": "SevnWorld Heroes",
+    "key.sevnworld_heroes.ability": "Kemampuan Senjata Legendary",
+    "message.sevnworld_heroes.ability.no_weapon": "Pegang senjata Legendary untuk memakai kemampuannya.",
+    "message.sevnworld_heroes.ability.cooldown": "%s siap dalam %s detik",
+    "message.sevnworld_heroes.ability.too_weak": "Terlalu lemah untuk Bloodrage.",
+    "message.sevnworld_heroes.resonance_on": "Resonance %s aktif!",
+    "message.sevnworld_heroes.reward.got": "Hadiah Legendary: %s (%s)",
+    "message.sevnworld_heroes.reward.broadcast": "%s memperoleh %s!",
+    "message.sevnworld_heroes.rewards.header": "Hadiah Legendary terjamin:",
+    "message.sevnworld_heroes.rewards.no_hero": "Pilih hero dulu (/hero). Hadiah yang sudah tercapai akan diberikan saat itu.",
+    "message.sevnworld_heroes.rewards.reset": "Klaim hadiah %s pemain di-reset.",
+    "piece.sevnworld_heroes.helmet": "Helm",
+    "piece.sevnworld_heroes.chestplate": "Chestplate",
+    "piece.sevnworld_heroes.leggings": "Leggings",
+    "piece.sevnworld_heroes.boots": "Boots",
+    "piece.sevnworld_heroes.weapon": "Senjata khas",
+    "tooltip.sevnworld_heroes.tier.legendary": "Legendary",
+    "tooltip.sevnworld_heroes.tier.awakened": "Awakened",
+    "tooltip.sevnworld_heroes.tier.ascended": "Ascended",
+    "tooltip.sevnworld_heroes.tier.transcendent": "Transcendent",
+}
+
+dyeable = []
+for hid, name, wsuf, wname, color, passive, desc, wmodel, bc in HEROES:
+    sets, resonance, (atype, cd, aname, adesc) = SETS[hid]
+    w(f"data/{NS}/{NS}/hero/{hid}.json", {
+        "color": color, "passives": [passive], "set_bonuses": sets, "resonance": resonance,
+        "ability": {"type": f"{NS}:{atype}", "cooldown": cd, "power": 1.0}})
+    lang[f"ability.{NS}.{atype}"] = aname
+    lang[f"ability.{NS}.{atype}.desc"] = adesc
+    lang[f"hero.{NS}.{hid}"] = name
+    lang[f"hero.{NS}.{hid}.desc"] = desc
+    for piece, pname in PIECES:
+        iid = f"{hid}_{piece}"
+        dyeable.append(f"{NS}:{iid}")
+        lang[f"item.{NS}.{iid}"] = f"{name} {pname}"
+        w(f"assets/{NS}/models/item/{iid}.json", {"parent": f"minecraft:item/leather_{piece}"})
+    wid = f"{hid}_{wsuf}"
+    lang[f"item.{NS}.{wid}"] = wname
+    if wmodel is None:  # bow: overrides are not inherited from the parent model
+        w(f"assets/{NS}/models/item/{wid}.json", {
+            "parent": "minecraft:item/bow",
+            "overrides": [
+                {"predicate": {"pulling": 1}, "model": "minecraft:item/bow_pulling_0"},
+                {"predicate": {"pulling": 1, "pull": 0.65}, "model": "minecraft:item/bow_pulling_1"},
+                {"predicate": {"pulling": 1, "pull": 0.9}, "model": "minecraft:item/bow_pulling_2"},
+            ]})
+    else:
+        w(f"assets/{NS}/models/item/{wid}.json", wmodel)
+    if bc:
+        w(f"data/{NS}/weapon_attributes/{wid}.json", {"parent": bc})
+
+for rid, order, trigger, piece, title in REWARDS:
+    w(f"data/{NS}/{NS}/reward/{rid}.json", {"order": order, "trigger": trigger, "piece": piece})
+    lang[f"reward.{NS}.{rid}"] = title
+
+# Dyeable tag is what makes the leather layers render in the hero colour.
+w("data/minecraft/tags/item/dyeable.json", {"replace": False, "values": dyeable})
+w(f"assets/{NS}/lang/en_us.json", lang)
+print("resources generated:", len(HEROES), "heroes,", len(HEROES) * 5, "items")

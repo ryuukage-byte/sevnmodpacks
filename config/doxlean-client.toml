@@ -1,0 +1,10 @@
+#HOLD = lean while the key is held · TOGGLE = tap to lean, tap again to stand up.
+#Allowed Values: HOLD, TOGGLE
+inputMode = "HOLD"
+#WORLD = mouse up/down follows the world · CAMERA = follows the tilted screen.
+#Allowed Values: WORLD, CAMERA
+lookMode = "WORLD"
+#How much the first-person view tilts with the lean (percent). 0 keeps the view level.
+# Default: 100
+# Range: 0 ~ 100
+cameraRoll = 100

@@ -1,0 +1,14 @@
+{
+  "name": "Nakhoda",
+  "icon": "minecraft:white_banner",
+  "category": "sevnworld:laut",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Kamu kini seorang nakhoda. Kelak, kapal terdaftar akan punya identitas, pemilik, dan kondisi sendiri (sistem SWTS).$(br2)Untuk sekarang: tandai posisi kapalmu di peta sebelum meninggalkannya.",
+      "title": "Nakhoda"
+    }
+  ],
+  "advancement": "sevnworld:quest/captain"
+}

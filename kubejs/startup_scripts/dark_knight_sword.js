@@ -1,0 +1,15 @@
+// Dark Knight Sword — Standalone Custom Weapon for Minecraft 1.21.1 (KubeJS)
+// Paired with the Dark Knight YSM 2.6.5 Model (auto-triggers 3-hit glowing slash combo!)
+
+StartupEvents.registry('item', event => {
+    event.create('dark_knight_sword', 'sword')
+        .displayName('§5Dark Knight Sword')
+        .tier('netherite')
+        .attackDamageBaseline(9.0)
+        .speedBaseline(-2.2)
+        .maxDamage(2800)
+        .rarity('epic')
+        .fireResistant(true)
+        .tooltip(Text.darkPurple('Forged from void obsidian and abyssal crystal.'))
+        .tooltip(Text.gray('Wield with the ').append(Text.lightPurple('Dark Knight YSM')).append(Text.gray(' model for 3-hit slash VFX.')))
+})

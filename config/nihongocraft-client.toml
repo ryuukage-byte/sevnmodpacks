@@ -1,0 +1,120 @@
+#Draw the Japanese sentences in the HUD.
+enabled = true
+#Size of the Japanese text. 1.0 = same size as normal chat text.
+# Default: 1.5
+# Range: 0.5 ~ 6.0
+scale = 1.2000000000000002
+#Size of the furigana relative to the Japanese text.
+# Default: 0.55
+# Range: 0.3 ~ 1.0
+rubyRatio = 0.6000000000000001
+#Size of the translation relative to the Japanese text, so they shrink and grow together.
+# Default: 0.65
+# Range: 0.3 ~ 1.5
+translationRatio = 0.6000000000000001
+#How long a short message stays on screen, in ticks (20 = 1 second).
+#Lasting things (mining, running, burning, rain) stay as long as they last.
+# Default: 40
+# Range: 10 ~ 200
+durationTicks = 40
+#Show the translation under the Japanese text.
+showTranslation = true
+#Shadow behind the letters.
+shadow = true
+#Box behind each sentence: NONE, SOFT (light) or DARK.
+#Allowed Values: NONE, SOFT, DARK
+panel = "NONE"
+#Key word: CHIP (colored box behind it), COLOR (colored letters) or UNDERLINE.
+#Allowed Values: CHIP, COLOR, UNDERLINE
+highlightStyle = "CHIP"
+#Color of the key word (hex, #RRGGBB).
+highlightColor = "#7C4DFF"
+#Color of the Japanese text.
+mainColor = "#FFFFFF"
+#Color of the furigana.
+rubyColor = "#E8E8E8"
+#Color of the translation.
+translationColor = "#D0D0D0"
+#Body box: when a movement quickly follows another (running, then crouching),
+#keep the previous one a moment in a small box beside it, so both can be read.
+movementSideBox = true
+
+#What your hands do (mining, hitting, placing). Just above the crosshair.
+[hands]
+	#Show this box.
+	enabled = true
+	#Size of this box relative to 'scale'.
+	# Default: 1.0
+	# Range: 0.4 ~ 2.0
+	size = 1.0
+	#Distance from its screen edge / the crosshair, in GUI pixels.
+	# Default: 0
+	# Range: -3000 ~ 3000
+	offsetX = 0
+	# Default: 6
+	# Range: -3000 ~ 3000
+	offsetY = 6
+
+#What your body does (running, swimming, jumping). Bottom left.
+[body]
+	#Show this box.
+	enabled = true
+	#Size of this box relative to 'scale'.
+	# Default: 0.85
+	# Range: 0.4 ~ 2.0
+	size = 0.85
+	#Distance from its screen edge / the crosshair, in GUI pixels.
+	# Default: 6
+	# Range: -3000 ~ 3000
+	offsetX = 6
+	# Default: 6
+	# Range: -3000 ~ 3000
+	offsetY = 6
+
+#What happens to you (burning, being attacked, hungry). Top left.
+[situation]
+	#Show this box.
+	enabled = true
+	#Size of this box relative to 'scale'.
+	# Default: 0.85
+	# Range: 0.4 ~ 2.0
+	size = 0.85
+	#Distance from its screen edge / the crosshair, in GUI pixels.
+	# Default: 6
+	# Range: -3000 ~ 3000
+	offsetX = 7
+	# Default: 6
+	# Range: -3000 ~ 3000
+	offsetY = 45
+
+#Time, weather and place (night, rain, cave). Top right.
+[environment]
+	#Show this box.
+	enabled = true
+	#Size of this box relative to 'scale'.
+	# Default: 0.8
+	# Range: 0.4 ~ 2.0
+	size = 0.8
+	#Distance from its screen edge / the crosshair, in GUI pixels.
+	# Default: 6
+	# Range: -3000 ~ 3000
+	offsetX = 381
+	# Default: 6
+	# Range: -3000 ~ 3000
+	offsetY = 5
+
+#Name of what the crosshair is on (タンポポ / dandelion). Top centre, below Jade's tooltip.
+[look]
+	#Show this box.
+	enabled = true
+	#Size of this box relative to 'scale'.
+	# Default: 0.8
+	# Range: 0.4 ~ 2.0
+	size = 0.8
+	#Distance from its screen edge / the crosshair, in GUI pixels.
+	# Default: 0
+	# Range: -3000 ~ 3000
+	offsetX = -3
+	# Default: 40
+	# Range: -3000 ~ 3000
+	offsetY = 5

@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:prismarine_shard"
+    },
+    "title": {
+      "text": "Menuju Abyss"
+    },
+    "description": {
+      "text": "Turun ke dimensi Abyss dengan kapal selam."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "create_abyss:abyss"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 100,
+    "function": "sevnworld:rewards/big"
+  },
+  "parent": "sevnworld:quest/captain"
+}

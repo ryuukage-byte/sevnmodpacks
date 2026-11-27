@@ -1,0 +1,675 @@
+[general]
+	#Difficulty preset applied on top of your config values.
+	#NORMAL leaves values untouched. EASY softens.
+	#A preset scales feature ranges, follow distances, over-time increases, mob block damage,
+	#and shifts day activation thresholds. It does not enable or disable features for you.
+	#Allowed values: EASY, NORMAL, HARD, NIGHTMARE
+	#Allowed Values: EASY, NORMAL, HARD, NIGHTMARE
+	difficultyPreset = "NORMAL"
+	#Suppress Enhanced Hordes features during daytime.
+	globalNightOnly = false
+	#Only let horde mob features work where the light level is low enough.
+	lightLevelGating = false
+	#Highest light level at which features stay active when lightLevelGating is true.
+	#Has no effect if lightLevelGating is false.
+	#Range: 0 ~ 15
+	# Default: 7
+	# Range: 0 ~ 15
+	maxActiveLightLevel = 7
+
+[graceRadius]
+	#Suppress horde mob features near a protected point (world spawn or player beds).
+	#Affects Horde Determination, Heightened Sense, and Collective Understanding (checked at the mob).
+	#Also stops Horde Mentality from damaging any block inside a protected radius.
+	enableGraceRadius = false
+	#Block radius around a protected point within which features are suppressed.
+	#Has no effect if enableGraceRadius is false.
+	#Range: 1 ~ 256
+	# Default: 24
+	# Range: 1 ~ 256
+	radius = 24
+	#Protect the area around the world spawn point.
+	#Has no effect if enableGraceRadius is false.
+	useWorldSpawn = true
+	#Protect the area around each player's bed or respawn point.
+	#Has no effect if enableGraceRadius is false.
+	usePlayerSpawn = true
+
+[features]
+	#Enable horde stacking, mobs climbing on top of each other to scale walls.
+	enableHordeStacking = true
+	#Horde mobs only stack, and break blocks while stacking, when they have a target.
+	#Stops idle groups from piling up and digging down where they stand.
+	#Has no effect if enableHordeStacking is false.
+	hordeStackingRequiresTarget = false
+	#Allow horde mobs that are on fire to spread fire to nearby horde mobs on contact.
+	hordeFireSpread = true
+	#Burning horde mobs gain a speed boost.
+	hordeFireSpeedBoost = true
+	#Allow baby horde mobs to gain a speed boost when on fire.
+	#Has no effect if hordeFireSpeedBoost is false.
+	hordeBabyFireSpeedBoost = false
+	#Speed effect level for burning horde mobs (0=Speed I, 1=Speed II, 2=Speed III).
+	#Has no effect if hordeFireSpeedBoost is false.
+	#Range: 0 ~ 9
+	# Default: 2
+	# Range: 0 ~ 9
+	hordeFireSpeedAmplifier = 2
+	#Percentage of fire damage horde mobs resist (0=none, 100=immune).
+	#Range: 0 ~ 100
+	# Default: 0
+	# Range: 0 ~ 100
+	hordeFireDamageResistance = 0
+	#Horde mobs take no fall damage.
+	hordeFallDamageImmunity = false
+	#Baby horde mobs get launched during stacking behavior.
+	hordeBabyThrow = true
+	#Allow baby horde mobs to break blocks from the hordeBreakableBlocks list while pathfinding.
+	#Has no effect if enableHordeBlockBreaking is false.
+	hordeBabyBlockBreaking = false
+	#Enable horde multiplying, mobs digging up additional reinforcements from the ground.
+	#This overrides the graveRobbers list.
+	enableHordeMultiplying = true
+	#Grave robbers only dig up reinforcements while they are targeting a player.
+	#Has no effect if enableHordeMultiplying is false.
+	hordeMultiplyingRequiresPlayerTarget = true
+	#Grave robbers only dig up reinforcements while their target is within this many blocks. 0 = no limit.
+	#Has no effect if enableHordeMultiplying is false.
+	#Range: 0 ~ 256
+	# Default: 0
+	# Range: 0 ~ 256
+	hordeMultiplyingMaxTargetDistance = 0
+	#Grave robbers only dig up reinforcements at night.
+	#Has no effect if enableHordeMultiplying is false.
+	hordeMultiplyingNightOnly = false
+	#Grave robbers only dig up reinforcements while they can see their target.
+	#Has no effect if enableHordeMultiplying is false.
+	hordeMultiplyingRequiresLineOfSight = false
+	#Grave robbers stop digging once this many other horde mobs are within 16 blocks of them. 0 = no limit.
+	#Has no effect if enableHordeMultiplying is false.
+	#Range: 0 ~ 500
+	# Default: 0
+	# Range: 0 ~ 500
+	hordeMultiplyingMaxNearbyMobs = 0
+	#How often grave robbers start digging, as a percentage of the base mod's rate.
+	#100 = unchanged (about once a minute per mob), 50 = half as often, 200 = twice as often.
+	#Has no effect if enableHordeMultiplying is false.
+	#Range: 1 ~ 1000
+	# Default: 100
+	# Range: 1 ~ 1000
+	hordeMultiplyingChance = 100
+	#Enable intelligent team behavior.
+	#This overrides the intelligentTeamMobs list.
+	enableIntelligentTeams = true
+	#Enable leaping behavior.
+	#This overrides the leapingMobs list.
+	enableLeapingMobs = true
+	#Enable intelligent behavior for piglins.
+	#This overrides the intelligentPiglins list.
+	enableIntelligentPiglins = true
+	#Enable horde mobs burrowing and hiding under blocks.
+	#This overrides the hiddenZombieBlocks list.
+	#Note: Disabling this also prevents horde multiplying from triggering, even if enableHordeMultiplying is true.
+	enableHiddenZombies = true
+	#Enable horde mobs breaking blocks while pathfinding. This overrides the hordeBreakableBlocks list. 
+	enableHordeBlockBreaking = true
+	#The number of horde mobs grouped together that will smash through nearby blocks regardless of block hardness.
+	#Sets the 'hordeSmashingPower' game rule. 0 disables smashing.
+	#Only works on Minecraft 1.20.1 and newer.
+	#Range: 0 ~ 100
+	# Default: 0
+	# Range: 0 ~ 100
+	hordeSmashingPower = 0
+	#Allow horde mobs to float and swim across water instead of sinking.
+	enableHordeSwimming = false
+	#Maximum number of horde mobs allowed in a single dimension.
+	#0 = vanilla mob cap.
+	#Range: 0 ~ 10000
+	# Default: 0
+	# Range: 0 ~ 10000
+	hordeMobCap = 0
+	#Prevent Enhanced Hordes game rules via /gamerule.
+	#When true, the config file becomes the only way to control these rules.
+	disableGameruleCommands = false
+	#In-game day threshold before Enhanced Hordes features become active.
+	#Does not affect intelligent teams, leaping mobs, intelligent piglins, hidden zombies, or the horde mob cap.
+	#Range: 0 ~ 10000
+	# Default: 0
+	# Range: 0 ~ 10000
+	daysBeforeFeaturesActivate = 0
+
+[intelligentMobBehaviors]
+	#Allow intelligent mobs to attack their own kind.
+	enableFriendlyFire = false
+	#Allow intelligent mobs to deal damage to horde mobs.
+	allowFriendlyFireToHordeMobs = true
+	#Allow zombified piglins to fire inaccurate arrows at a distance.
+	#Has no effect if enableIntelligentPiglins is false.
+	enableZombifiedPiglinCrossbow = true
+	#Minimum distance (in blocks) an intelligent mob must be from its target before it is allowed to dash away.
+	#Dashes are suppressed while the mob is closer than this distance.
+	#Range: 1 ~ 32
+	# Default: 4
+	# Range: 1 ~ 32
+	intelligentMobMinDashDistance = 4
+
+[otherMobs]
+	#Enable Iron Golems hitting multiple enemies at once with one swing.
+	enableIronGolemMultiHit = true
+	#Enable Iron Golem fire immunity when not standing directly in a flame or lava.
+	enableIronGolemFireImmunity = true
+	#Enable Iron Golem immunity to Wither, Poison, and Levitation effects.
+	enableIronGolemEffectImmunity = true
+	#Enable Iron Golem arrow resistance.
+	enableIronGolemArrowResistance = true
+	#Percentage chance for an Iron Golem to block incoming arrow damage.
+	#Has no effect if enableIronGolemArrowResistance is false.
+	#Range: 0 ~ 100
+	# Default: 60
+	# Range: 0 ~ 100
+	ironGolemArrowResistancePercent = 60
+	#Enable Iron Golems receiving a speed boost when a Villager is being targeted.
+	#Note: If disabled, this will also prevent speed effects from potions and beacons on Iron Golems.
+	enableIronGolemHurry = true
+	#Enable Iron Golem regeneration when not in combat.
+	#This overrides the ironGolemRegenPower game rule default.
+	enableIronGolemRegen = true
+	#Default value for the 'ironGolemRegenPower' game rule.
+	#Sets the Regeneration effect level granted to Iron Golems when not in combat.
+	#0 disables regen. Default = 4.
+	# Default: 4
+	# Range: 0 ~ 255
+	ironGolemRegenPower = 4
+	#Seconds after taking damage before an Iron Golem can begin regenerating.
+	#Has no effect if enableIronGolemRegen is false.
+	#Range: 0 ~ 300
+	# Default: 10
+	# Range: 0 ~ 300
+	ironGolemRegenCooldownSeconds = 10
+	#Iron Golems will aggro on any mob that damages a nearby Villager.
+	enableIronGolemVillagerDefender = false
+	#Enable Wither Skeleton bow tactics and dash behavior.
+	#Has no effect if enableIntelligentTeams is false.
+	enableWitherSkeletonBowTactics = true
+	#Creepers will ignite if they cannot path-reach their target player, are within
+	#creeperWallExplosionDistance blocks of the player, and are touching a wall in front of them.
+	enableCreeperWallExplosion = false
+	#Maximum distance (in blocks) between a creeper and its target player for the creeper
+	#to be able to blow up a wall.
+	#Has no effect if enableCreeperWallExplosion is false.
+	#Range: 1 ~ 32
+	# Default: 5
+	# Range: 1 ~ 32
+	creeperWallExplosionDistance = 5
+	#In-game day threshold before Creeper Wall Explosion begins.
+	#Has no effect if enableCreeperWallExplosion is false.
+	#Range: 0 ~ 10000
+	# Default: 0
+	# Range: 0 ~ 10000
+	creeperWallExplosionDaysBeforeActivation = 0
+
+[entityTags]
+	#Entity types that count as 'horde' mobs. Accepts entity IDs and entity tags.
+	#These mobs will stack on each other and multiply (dig up more mobs).
+	hordeMobs = ["minecraft:zombie", "minecraft:zombie_villager", "minecraft:zombified_piglin", "minecraft:husk", "minecraft:drowned", "minecraft:slime"]
+	#Entity types that form intelligent teams.
+	#These mobs can coordinate attacks and dash away.
+	#Accepts entity IDs and entity tags.
+	intelligentTeamMobs = ["minecraft:skeleton", "minecraft:wither_skeleton", "minecraft:stray"]
+	#Entity types that can leap at targets.
+	#Accepts entity IDs and entity tags.
+	leapingMobs = ["minecraft:spider", "minecraft:cave_spider", "minecraft:skeleton", "minecraft:stray", "minecraft:wither_skeleton"]
+	#Entity types that can dig up (spawn) other horde mobs from the ground.
+	#Accepts entity IDs and entity tags.
+	graveRobbers = ["minecraft:zombie", "minecraft:husk", "minecraft:drowned"]
+	#Piglin entity types that receive intelligent behavior.
+	#Accepts entity IDs and entity tags.
+	intelligentPiglins = ["minecraft:piglin", "minecraft:piglin_brute", "minecraft:zombified_piglin"]
+
+[blockTags]
+	#Blocks that horde mobs can hide (burrow) under.
+	#Horde mobs will sink into these blocks and ambush players.
+	#Accepts block IDs and block tags.
+	hiddenZombieBlocks = ["#minecraft:dirt", "#c:sands", "#c:gravels", "minecraft:dirt_path", "minecraft:mossy_cobblestone", "minecraft:packed_mud"]
+	#Blocks that horde mobs can break while pathfinding.
+	#Accepts block IDs and block tags.
+	hordeBreakableBlocks = ["#minecraft:leaves", "#minecraft:crops", "minecraft:moss_carpet", "minecraft:turtle_egg", "minecraft:bamboo_sapling", "minecraft:bamboo", "minecraft:ice", "minecraft:frosted_ice", "minecraft:pointed_dripstone"]
+
+[blockRegeneration]
+	#Enable regeneration of blocks broken by horde mobs.
+	enableBlockRegeneration = false
+	#Time in seconds before a mob-broken block regenerates.
+	#Range: 1 ~ 3600
+	# Default: 60
+	# Range: 1 ~ 3600
+	regenerationDelaySeconds = 60
+	#Only regenerate blocks if a player is within the check radius.
+	requireNearbyPlayers = false
+	#Block radius to check for nearby players before regenerating.
+	#Range: 1 ~ 64
+	# Default: 16
+	# Range: 1 ~ 64
+	nearbyPlayerRadius = 16
+	#Check if an entity is occupying the block space before regenerating.
+	#Prevents mobs getting trapped and players suffocating inside regenerated blocks.
+	#The block will keep trying to regenerate until the space is clear.
+	checkEntityCollision = true
+	#Wait for all horde mobs to leave the area before starting the regeneration timer.
+	requireMobsClearedBeforeRegen = true
+	#Block radius to check for nearby horde mobs before starting the regeneration timer.
+	#Has no effect if requireMobsClearedBeforeRegen is false.
+	#Range: 1 ~ 512
+	# Default: 15
+	# Range: 1 ~ 512
+	mobClearedRadius = 15
+	#Cancel a block's regeneration and wait again if a horde mob re-enters the area.
+	cancelRegenOnMobReturn = true
+	#When a mob returns and cancels regeneration:
+	#true  = fully restart the regeneration delay from the beginning.
+	#false = pause the timer and resume from where it left off when the mob leaves.
+	resetDelayOnMobReturn = true
+	#Show particles at a block's position 5 seconds before it regenerates,
+	#gives a heads-up that a block is about to be restored.
+	#In staggered mode, all blocks queued to regenerate will glow until placed.
+	showPreRegenWarningParticles = true
+	#When enabled, mob-broken blocks regenerate one at a time in a random order
+	staggeredRegen = true
+	#Ticks between each block placement in staggered regeneration mode.
+	#Has no effect if staggeredRegen is false.
+	#Range: 1 ~ 200
+	# Default: 7
+	# Range: 1 ~ 200
+	staggeredRegenIntervalTicks = 7
+	#Show particles when a block regenerates.
+	showRegenerationParticles = true
+	#Play the block's placement sound when it regenerates.
+	playRegenerationSound = true
+	#Only regenerate blocks during the daytime.
+	regenDaytimeOnly = false
+	#Scale the regeneration delay based on block hardness.
+	#Harder blocks will take longer to regenerate.
+	regenScaleDelayByHardness = false
+	#Cancel pending block regeneration when a player places a block nearby.
+	cancelRegenOnPlayerPlace = false
+	#Block radius around a player-placed block to cancel pending regeneration.
+	#Has no effect if cancelRegenOnPlayerPlace is false.
+	#Range: 1 ~ 16
+	# Default: 4
+	# Range: 1 ~ 16
+	playerPlaceCancelRadius = 4
+
+[hordeMentality]
+	#Enable horde mentality: grouped horde mobs can break harder blocks together.
+	enableHordeMentality = false
+	#Only allow horde mentality block breaking at night.
+	nightOnly = false
+	#Radius in blocks within which horde mobs count toward the same group.
+	#Range: 1 ~ 64
+	# Default: 5
+	# Range: 1 ~ 64
+	groupRadius = 5
+	#The amount of damage a horde mob does when hitting a block.
+	#Range: 1 ~ 100
+	# Default: 10
+	# Range: 1 ~ 100
+	damageRatePerMob = 10
+	#Increases horde mob block damage each day
+	#Range: 0 ~ 1000
+	# Default: 0
+	# Range: 0 ~ 1000
+	damageIncreasePerDay = 0
+	#Multiplies horde mob block damage each day
+	#Range: 0 ~ 1000
+	# Default: 0
+	# Range: 0 ~ 1000
+	damageMultiplierPerDay = 0
+	#Scale a mob's block damage contribution by its attack damage attribute.
+	#damageRatePerMob acts as a multiplier on top of the attack damage value.
+	scaleWithDamage = false
+	#Multiply block damage by the qualified tier number (Tier 2 group deals 2x damage).
+	tierDamageScaling = false
+	#When the group exceeds the Tier 4 minimum, each additional mob adds bonus damage.
+	#Disabled by default.
+	progressiveScaling = false
+	#Bonus damage percent per mob above the Tier 4 threshold.
+	#Has no effect if progressiveScaling is false.
+	#Range: 1 ~ 100
+	# Default: 5
+	# Range: 1 ~ 100
+	progressiveScalingBonusPerMob = 5
+	#Scales block hardness into total damage points required to break it.
+	#For example, with a value of 100: a block with hardness 1.5 requires 150 damage to break.
+	#Range: 10 ~ 1000
+	# Default: 100
+	# Range: 10 ~ 1000
+	hardnessScaling = 100
+	#How long (in seconds) a block's visual crack stays after mobs stop hitting it.
+	#Accumulated damage also persists for this duration before resetting.
+	#Range: 1 ~ 3600
+	# Default: 300
+	# Range: 1 ~ 3600
+	damageLingerSeconds = 300
+	#Break blocks instantly when a qualifying mob touches them, skipping progressive damage.
+	instantBreak = false
+	#Ticks between each swing attempt by a horde mob.
+	#Range: 1 ~ 40
+	# Default: 10
+	# Range: 1 ~ 40
+	swingIntervalTicks = 10
+	#Percent chance that a mob's swing successfully deals damage.
+	#Range: 1 ~ 100
+	# Default: 70
+	# Range: 1 ~ 100
+	hitChancePercent = 70
+	#Require horde mobs to be actively pathfinding toward a player to deal block damage.
+	#WARNING: If disabled, large groups can dig massive tunnels on their own.
+	requirePlayerTarget = true
+	#Only allow horde mobs to damage blocks when a player is within playerProximityRadius.
+	checkPlayerProximity = true
+	#Block radius that a player must be in for horde mobs to damage blocks.
+	#Has no effect if checkPlayerProximity is false.
+	#Range: 1 ~ 64
+	# Default: 10
+	# Range: 1 ~ 64
+	playerProximityRadius = 10
+	#Horde mobs will only damage blocks that are roughly in the direction of their target player.
+	requireBlockInDirection = true
+	#Allow baby horde mobs to count toward group size.
+	babyMobsContribute = false
+	#Allow baby horde mobs to damage blocks.
+	babyMobsCanBreak = false
+	#Drop items when a block is broken by horde mentality.
+	#This option is disabled when Block Regeneration is enabled.
+	dropBlockItems = false
+	#Prevent horde mobs from breaking blocks that directly support another block.
+	#When enabled, blocks beneath objects like doors, beds, or any block that requires
+	#a solid surface to exist will be skipped.
+	protectSupportingBlocks = true
+	#Allow horde mentality mobs to break the block beneath them when the player is underneath them
+	allowDigDownToPlayer = true
+	#In-game day threshold before Horde Mentality block breaking begins.
+	#Range: 0 ~ 10000
+	# Default: 0
+	# Range: 0 ~ 10000
+	daysBeforeActivation = 0
+	#Allow Tier 1 blocks to drop items. Only applies when dropBlockItems is true.
+	dropTier1Blocks = true
+	#Allow Tier 2 blocks to drop items. Only applies when dropBlockItems is true.
+	dropTier2Blocks = true
+	#Allow Tier 3 blocks to drop items. Only applies when dropBlockItems is true.
+	dropTier3Blocks = true
+	#Allow Tier 4 blocks to drop items. Only applies when dropBlockItems is true.
+	dropTier4Blocks = true
+	#Spawn block break particles when a block is fully broken by horde mentality.
+	showBreakParticles = true
+	#Play the block's break sound when fully broken by horde mentality.
+	playBreakSound = true
+	#Play the block's hit sound each time a mob successfully damages a block.
+	playHitSound = true
+	#Spawn block chip particles each time a mob successfully damages a block.
+	showHitParticles = true
+	#Minimum group size to break Tier 1 blocks.
+	# Default: 3
+	# Range: 1 ~ 100
+	tier1MinMobs = 3
+	#Blocks breakable by a group of tier1MinMobs or more horde mobs.
+	#Accepts block IDs and block tags.
+	tier1Blocks = ["#minecraft:wooden_doors", "#minecraft:wooden_trapdoors", "#minecraft:wooden_fences", "#minecraft:fence_gates", "#minecraft:wool", "#minecraft:wool_carpets", "#minecraft:beds", "#minecraft:flowers", "#minecraft:flower_pots", "#minecraft:wooden_pressure_plates", "#minecraft:all_signs", "#minecraft:candles", "#c:glass_blocks", "#c:glass_panes", "#c:chests/wooden", "#c:barrels/wooden", "#minecraft:rails", "#minecraft:banners", "#minecraft:saplings", "#minecraft:campfires", "#minecraft:wooden_buttons", "#minecraft:corals", "#minecraft:coral_blocks", "minecraft:bell", "minecraft:daylight_detector", "minecraft:lever", "minecraft:pearlescent_froglight", "minecraft:verdant_froglight", "minecraft:ochre_froglight", "minecraft:dried_kelp_block", "minecraft:comparator", "minecraft:repeater", "minecraft:tripwire_hook", "minecraft:tripwire", "minecraft:tnt", "minecraft:decorated_pot", "minecraft:sponge", "minecraft:wet_sponge", "minecraft:slime_block", "minecraft:honey_block", "minecraft:redstone_torch", "minecraft:redstone_lamp", "minecraft:sea_lantern", "minecraft:lantern", "minecraft:soul_lantern", "minecraft:small_amethyst_bud", "minecraft:medium_amethyst_bud", "minecraft:large_amethyst_bud", "minecraft:amethyst_cluster", "minecraft:chain", "minecraft:short_grass", "minecraft:tall_grass", "minecraft:dead_bush", "minecraft:cactus", "minecraft:cocoa", "minecraft:sugar_cane", "minecraft:vine", "minecraft:torch", "minecraft:wall_torch", "minecraft:soul_torch", "minecraft:soul_wall_torch", "minecraft:hay_block", "minecraft:composter", "minecraft:pumpkin", "minecraft:carved_pumpkin", "minecraft:jack_o_lantern", "minecraft:melon", "minecraft:ladder", "minecraft:crafting_table"]
+	#Minimum group size to break Tier 2 blocks.
+	# Default: 7
+	# Range: 1 ~ 100
+	tier2MinMobs = 7
+	#Blocks breakable by a group of tier2MinMobs or more horde mobs.
+	#Accepts block IDs and block tags.
+	tier2Blocks = ["#minecraft:planks", "#minecraft:wooden_slabs", "#minecraft:wooden_stairs", "#minecraft:logs", "#minecraft:leaves", "#minecraft:bamboo_blocks", "#minecraft:pressure_plates", "#minecraft:dirt", "#c:sands", "#c:gravels", "#minecraft:snow", "#minecraft:ice", "#minecraft:beehives", "#c:bookshelves", "#minecraft:buttons", "#minecraft:stone_pressure_plates", "minecraft:lightning_rod", "minecraft:stonecutter", "minecraft:grindstone", "minecraft:jukebox", "minecraft:note_block", "minecraft:loom", "minecraft:fletching_table", "minecraft:cartography_table", "minecraft:brewing_stand", "minecraft:lectern", "minecraft:chiseled_bookshelf", "minecraft:clay", "minecraft:mud", "minecraft:packed_mud", "minecraft:dirt_path", "minecraft:soul_sand", "minecraft:soul_soil", "minecraft:scaffolding", "minecraft:cobweb", "minecraft:brown_mushroom_block", "minecraft:red_mushroom_block", "minecraft:mushroom_stem"]
+	#Minimum group size to break Tier 3 blocks.
+	# Default: 14
+	# Range: 1 ~ 100
+	tier3MinMobs = 14
+	#Blocks breakable by a group of tier3MinMobs or more horde mobs.
+	#Accepts block IDs and block tags.
+	tier3Blocks = ["#c:cobblestones", "#c:sandstone/blocks", "#minecraft:walls", "#minecraft:stairs", "#minecraft:slabs", "#minecraft:cauldrons", "#minecraft:stone_bricks", "#minecraft:pressure_plates", "#minecraft:doors", "#minecraft:trapdoors", "minecraft:observer", "minecraft:dropper", "minecraft:dispenser", "minecraft:sticky_piston", "minecraft:piston", "minecraft:hopper", "minecraft:anvil", "minecraft:chipped_anvil", "minecraft:damaged_anvil", "minecraft:blast_furnace", "minecraft:furnace", "minecraft:smoker", "minecraft:smithing_table", "minecraft:bricks", "minecraft:nether_bricks", "minecraft:cracked_nether_bricks", "minecraft:chiseled_nether_bricks", "minecraft:basalt", "minecraft:smooth_basalt"]
+	#Minimum group size to break Tier 4 blocks.
+	# Default: 20
+	# Range: 1 ~ 100
+	tier4MinMobs = 20
+	#Blocks breakable by a group of tier4MinMobs or more horde mobs.
+	#Accepts block IDs and block tags.
+	tier4Blocks = ["#c:stones", "#c:ores", "#c:storage_blocks", "#c:end_stones", "#c:netherracks", "#minecraft:terracotta", "#c:obsidians", "minecraft:enchanting_table", "minecraft:dripstone_block", "minecraft:calcite", "minecraft:amethyst_block", "minecraft:budding_amethyst", "minecraft:end_stone_bricks", "minecraft:iron_bars", "minecraft:purpur_block", "minecraft:purpur_pillar", "minecraft:prismarine", "minecraft:prismarine_bricks", "minecraft:dark_prismarine", "minecraft:crying_obsidian"]
+	#Blocks that horde mobs can NEVER break, even if they appear in a tier list.
+	#Accepts block IDs and block tags.
+	blacklistBlocks = []
+
+[universalHostility]
+	#Enable universal hostility: mobs listed in hostileMobs will attack mobs listed in hostilityTargetMobs on sight.
+	enableUniversalHostility = false
+	#Allow horde mentality block breaking when hostile mobs are pathfinding to a hostility target
+	#Has no effect if enableUniversalHostility is false.
+	enableHordeMentalityWhenChasingTargets = false
+	#Allow horde mentality mobs chasing a hostility target to break the block beneath them
+	#when the target is below the mob.
+	#Has no effect if enableUniversalHostility or enableHordeMentalityWhenChasingTargets is false.
+	allowHordeMentalityDigDownForHostility = false
+	#In-game day threshold before Universal Hostility begins.
+	#Range: 0 ~ 10000
+	# Default: 0
+	# Range: 0 ~ 10000
+	daysBeforeActivation = 0
+	#Passive animals listed in hostilityTargetMobs will flee from mobs listed in hostileMobs.
+	#Has no effect if enableUniversalHostility is false.
+	enablePassiveFear = true
+	#Neutral mobs listed in hostilityTargetMobs will flee from mobs listed in hostileMobs.
+	#Has no effect if enableUniversalHostility is false.
+	enableNeutralFear = false
+	#Hostile mobs listed in hostilityTargetMobs will flee from mobs listed in hostileMobs.
+	#Has no effect if enableUniversalHostility is false.
+	enableHostileFear = false
+	#Protects tamed animals from being targeted.
+	protectTamedAnimals = false
+	#Protects named entities from being targeted.
+	protectNamedEntities = false
+	#Mobs that will be universally hostile toward everything in hostilityTargetMobs.
+	#Accepts entity IDs and entity tags.
+	hostileMobs = ["minecraft:zombie", "minecraft:zombie_villager", "minecraft:husk", "minecraft:drowned"]
+	#Mobs that will be targeted by every mob listed in hostileMobs.
+	#Accepts entity IDs and entity tags.
+	hostilityTargetMobs = ["minecraft:cow", "minecraft:pig", "minecraft:sheep", "minecraft:chicken", "minecraft:rabbit", "minecraft:horse", "minecraft:donkey", "minecraft:mule", "minecraft:llama", "minecraft:trader_llama", "minecraft:mooshroom", "minecraft:cat", "minecraft:ocelot", "minecraft:wolf", "minecraft:fox", "minecraft:panda", "minecraft:axolotl", "minecraft:frog", "minecraft:goat", "minecraft:camel", "minecraft:sniffer", "minecraft:polar_bear"]
+
+[hordeDetermination]
+	#Horde mobs will continue to pathfind toward a player across long distances
+	enableHordeDetermination = false
+	#Maximum distance (in blocks) a horde mob will follow its target before giving up.
+	#Range: 1 ~ 10000
+	# Default: 300
+	# Range: 1 ~ 10000
+	followDistance = 300
+	#Maximum time (in minutes) a horde mob will continue following its target.
+	#Set to 0 for no time limit.
+	#Range: 0 ~ 1440
+	# Default: 60
+	# Range: 0 ~ 1440
+	followTimeMinutes = 60
+	#In-game day threshold before Horde Determination begins.
+	#Range: 0 ~ 10000
+	# Default: 0
+	# Range: 0 ~ 10000
+	daysBeforeActivation = 0
+	#Should the horde mob follow distance increase over time?
+	followDistanceIncreaseOverTime = false
+	#How many in-game days between each follow distance increase.
+	#Counting starts after daysBeforeActivation has elapsed.
+	#Has no effect if followDistanceIncreaseOverTime is false.
+	#Range: 1 ~ 10000
+	# Default: 1
+	# Range: 1 ~ 10000
+	followDistanceIncreaseIntervalDays = 1
+	#How many blocks to add to the follow distance on each increase.
+	#Has no effect if followDistanceIncreaseOverTime is false.
+	#Range: 1 ~ 10000
+	# Default: 50
+	# Range: 1 ~ 10000
+	followDistanceIncreaseAmount = 50
+	#Should the horde mob follow time increase over time?
+	#Has no effect if followTimeMinutes is 0 (no time limit).
+	followTimeIncreaseOverTime = false
+	#How many in-game days between each follow time increase.
+	#Counting starts after daysBeforeActivation has elapsed.
+	#Has no effect if followTimeIncreaseOverTime is false.
+	#Range: 1 ~ 10000
+	# Default: 1
+	# Range: 1 ~ 10000
+	followTimeIncreaseIntervalDays = 1
+	#How many minutes to add to the follow time on each increase.
+	#Has no effect if followTimeIncreaseOverTime is false.
+	#Range: 1 ~ 1440
+	# Default: 10
+	# Range: 1 ~ 1440
+	followTimeIncreaseAmount = 10
+
+[hordeWandering]
+	#Horde mobs will collect into groups that roam together. Groups merge when they meet and split apart when their members spread out. Incompatible with Zombie Awareness wandering hordes.
+	enableHordeWandering = false
+	#Maximum number of mobs allowed in a single group.
+	#A horde mob that finds a group already at the cap will not join it.
+	#0 = no group size cap.
+	#Range: 0 ~ 10000
+	# Default: 0
+	# Range: 0 ~ 10000
+	maxHordeGroup = 0
+	#Minimum number of horde mobs required to form a group.
+	#Range: 2 ~ 10000
+	# Default: 5
+	# Range: 2 ~ 10000
+	hordeGroupMinimum = 5
+	#How many minutes a group wanders in the same direction before picking a new one.
+	#Groups that merge pick a fresh direction on merge regardless of this timer.
+	#Range: 1 ~ 1440
+	# Default: 5
+	# Range: 1 ~ 1440
+	directionChangeMinutes = 5
+	#In-game day threshold before Horde Wandering begins.
+	#Range: 0 ~ 10000
+	# Default: 0
+	# Range: 0 ~ 10000
+	daysBeforeActivation = 0
+	#Should wandering groups avoid water?
+	avoidWater = true
+	#Should wandering groups avoid falls?
+	avoidFalls = true
+
+[collectiveUnderstanding]
+	#A horde mob that sees another horde mob currently pursuing a player
+	#will pathfind to that same player.
+	enableCollectiveUnderstanding = false
+	#Block range within which a horde mob will notice another horde mob pursuing a player.
+	#Range: 1 ~ 128
+	# Default: 50
+	# Range: 1 ~ 128
+	range = 50
+	#In-game day threshold before Collective Understanding begins.
+	#Range: 0 ~ 10000
+	# Default: 0
+	# Range: 0 ~ 10000
+	daysBeforeActivation = 0
+	#Should the notice range increase over time?
+	increaseOverTime = false
+	#How many in-game days between each range increase.
+	#Counting starts after daysBeforeActivation has elapsed.
+	#Has no effect if increaseOverTime is false.
+	#Range: 1 ~ 10000
+	# Default: 1
+	# Range: 1 ~ 10000
+	increaseIntervalDays = 1
+	#How many blocks to add to the notice range on each increase.
+	#Has no effect if increaseOverTime is false.
+	#Range: 1 ~ 128
+	# Default: 5
+	# Range: 1 ~ 128
+	increaseAmount = 5
+
+[heightenedSense]
+	#Horde mobs automatically know the location of any player or Universal Hostility target
+	#if enableUniversalHostility is true and they are in the configured range, even through walls
+	enableHeightenedSense = false
+	#Block range within which a horde mob will sense a valid target.
+	#Range: 1 ~ 128
+	# Default: 10
+	# Range: 1 ~ 128
+	range = 10
+	#In-game day threshold before Heightened Sense begins.
+	#Range: 0 ~ 10000
+	# Default: 0
+	# Range: 0 ~ 10000
+	daysBeforeActivation = 0
+	#Should the sense range increase over time?
+	increaseOverTime = false
+	#How many in-game days between each sense range increase.
+	#Counting starts after daysBeforeActivation has elapsed.
+	#Has no effect if increaseOverTime is false.
+	#Range: 1 ~ 10000
+	# Default: 1
+	# Range: 1 ~ 10000
+	increaseIntervalDays = 1
+	#How many blocks to add to the sense range on each increase.
+	#Has no effect if increaseOverTime is false.
+	#Range: 1 ~ 128
+	# Default: 5
+	# Range: 1 ~ 128
+	increaseAmount = 5
+
+[hordeSight]
+	#Blocks to add to a horde mob's default sight.
+	#0 = Vanilla.
+	#Range: 0 ~ 256
+	# Default: 0
+	# Range: 0 ~ 256
+	sightRangeBonus = 0
+	#In-game day threshold before Horde Sight is applied.
+	#Range: 0 ~ 10000
+	# Default: 0
+	# Range: 0 ~ 10000
+	daysBeforeActivation = 0
+	#Should the horde mob sight range increase over time?
+	increaseOverTime = false
+	#How many in-game days between each sight range increase.
+	#Counting starts after daysBeforeActivation has elapsed.
+	#Has no effect if increaseOverTime is false.
+	#Range: 1 ~ 10000
+	# Default: 1
+	# Range: 1 ~ 10000
+	increaseIntervalDays = 1
+	#How many blocks to add to the sight range on each increase.
+	#Has no effect if increaseOverTime is false.
+	#Range: 1 ~ 256
+	# Default: 1
+	# Range: 1 ~ 256
+	increaseAmount = 1
+
+[notifications]
+	#Announce when a feature reaches its day activation threshold while players are online.
+	enableActivationNotifications = false
+	#Play a sound alongside each activation message.
+	#Has no effect if enableActivationNotifications is false.
+	playSound = true
+	#Sound played on activation. Accepts a sound resource location.
+	#Has no effect if playSound is false.
+	sound = "minecraft:entity.wither.spawn"
+	#Message shown when the shared Features day threshold is reached.
+	#Blank = no message. Supports & formatting codes.
+	featuresMessage = ""
+	#Message shown when Horde Mentality activates. Blank = none. Supports & formatting codes.
+	hordeMentalityMessage = ""
+	#Message shown when Universal Hostility activates. Blank = none. Supports & formatting codes.
+	universalHostilityMessage = ""
+	#Message shown when Horde Determination activates. Blank = none. Supports & formatting codes.
+	hordeDeterminationMessage = ""
+	#Message shown when Horde Wandering activates. Blank = none. Supports & formatting codes.
+	hordeWanderingMessage = ""
+	#Message shown when Collective Understanding activates. Blank = none. Supports & formatting codes.
+	collectiveUnderstandingMessage = ""
+	#Message shown when Heightened Sense activates. Blank = none. Supports & formatting codes.
+	heightenedSenseMessage = ""
+	#Message shown when Horde Sight activates. Blank = none. Supports & formatting codes.
+	hordeSightMessage = ""
+	#Message shown when Creeper Wall Explosion activates. Blank = none. Supports & formatting codes.
+	creeperWallExplosionMessage = ""

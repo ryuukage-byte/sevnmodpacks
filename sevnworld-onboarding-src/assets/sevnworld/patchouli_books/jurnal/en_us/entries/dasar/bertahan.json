@@ -1,0 +1,13 @@
+{
+  "name": "Bertahan Hidup",
+  "icon": "minecraft:bread",
+  "category": "sevnworld:dasar",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Farmer's Delight menambah banyak resep; masak bahan mentah agar lebih mengenyangkan.$(li)Jika mati, barangmu tersimpan di $(l)batu nisan$() di lokasi kematian.$(li)Musim berganti (Serene Seasons); tanaman tertentu hanya tumbuh di musim tertentu.",
+      "title": "Dasar Bertahan Hidup"
+    }
+  ]
+}

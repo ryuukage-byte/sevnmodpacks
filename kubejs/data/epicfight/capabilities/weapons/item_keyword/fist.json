@@ -1,0 +1,9 @@
+{
+	"regexes": [
+		".*_glove",
+		".*_knuckle",
+		".*gauntlet.*",
+		".*_claws?",
+		".*chitin_claw"
+	]
+}

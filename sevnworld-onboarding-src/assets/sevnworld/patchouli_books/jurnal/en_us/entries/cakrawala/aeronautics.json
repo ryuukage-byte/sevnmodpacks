@@ -1,0 +1,14 @@
+{
+  "name": "Merakit Kendaraan",
+  "icon": "create:cogwheel",
+  "category": "sevnworld:cakrawala",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Dengan $(l)Create$() dan $(l)Create Aeronautics$() kamu bisa merakit balon udara, kapal udara, dan kendaraan darat.$(br2)Tahan W saat melihat item Create untuk membuka tutorial Ponder.",
+      "title": "Create Aeronautics"
+    }
+  ],
+  "advancement": "sevnworld:quest/captain"
+}

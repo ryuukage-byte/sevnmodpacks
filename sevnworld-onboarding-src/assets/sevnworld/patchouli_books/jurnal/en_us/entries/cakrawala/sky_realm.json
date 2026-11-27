@@ -1,0 +1,14 @@
+{
+  "name": "Sky Realm",
+  "icon": "minecraft:feather",
+  "category": "sevnworld:cakrawala",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Kepulauan langit melayang jauh di atas laut. Hanya bisa dicapai dengan kendaraan udara.",
+      "title": "Sky Realm"
+    }
+  ],
+  "advancement": "sevnworld:quest/sky_realm"
+}

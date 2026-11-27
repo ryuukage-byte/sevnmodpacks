@@ -1,0 +1,14 @@
+{
+  "name": "Perut Kenyang",
+  "icon": "minecraft:cooked_cod",
+  "category": "sevnworld:tutorial",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ikan mudah didapat di kepulauan. Pancing dari pantai atau dari atas perahu.",
+      "title": "Perut Kenyang"
+    }
+  ],
+  "advancement": "sevnworld:quest/t_makan"
+}

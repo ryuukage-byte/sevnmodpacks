@@ -1,0 +1,17 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"minecraft:spruce_log"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:stripped_oak_wood"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:spider_eye"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"irons_spellbooks:scroll","components":"{\"irons_spellbooks:spell_container\":{data:[{id:\"irons_spellbooks:blessing_of_life\",index:0,level:7,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:tipped_arrow","components":"{\"minecraft:potion_contents\":{potion:\"minecraft:slowness\"}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"irons_spellbooks:frozen_bone"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:iron_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:arrow"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"irons_spellbooks:graybeard_staff"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:honey_bottle"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:dark_oak_planks"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:waxed_exposed_copper_bulb"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:bow","components":"{\"apotheosis:affix_name\":{color:\"#33FF33\",italic:0b,translate:\"misc.apotheosis.affix_name.three\",with:[{translate:\"affix.apotheosis:weapon/attribute/shredding\"},{\"\":\"\"},{translate:\"affix.apotheosis:generic/attribute/lucky.suffix\"}]},\"apotheosis:affixes\":{\"apotheosis:generic/attribute/lucky\":0.88095105f,\"apotheosis:weapon/attribute/shredding\":0.95094144f},\"apotheosis:rarity\":\"apotheosis:uncommon\",\"apotheosis:sockets\":1,\"minecraft:enchantments\":{levels:{\"minecraft:power\":1,\"minecraft:unbreaking\":1}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"irons_spellbooks:scroll","components":"{\"irons_spellbooks:spell_container\":{data:[{id:\"irons_spellbooks:acid_orb\",index:0,level:6,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}}"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

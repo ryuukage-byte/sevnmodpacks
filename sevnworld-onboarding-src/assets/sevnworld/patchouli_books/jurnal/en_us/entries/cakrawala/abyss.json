@@ -1,0 +1,14 @@
+{
+  "name": "Abyss",
+  "icon": "minecraft:prismarine_shard",
+  "category": "sevnworld:cakrawala",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Abyss adalah dunia laut dalam yang gelap. Periksa kondisi lambung kapal selam sebelum menyelam.",
+      "title": "Abyss"
+    }
+  ],
+  "advancement": "sevnworld:quest/abyss"
+}

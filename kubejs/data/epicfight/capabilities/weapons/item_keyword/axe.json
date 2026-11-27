@@ -1,0 +1,9 @@
+{
+	"regexes": [
+		".*_axe",
+		".*flanged_mace.*",
+		".*_mace",
+		".*studded_club",
+		".*_club"
+	]
+}

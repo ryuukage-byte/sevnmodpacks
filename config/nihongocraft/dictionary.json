@@ -1,0 +1,15 @@
+{
+  "_help": [
+    "Kamus tambahan Nihongo Craft. Isinya dibaca SEBELUM kamus bawaan, jadi bisa menambah",
+    "kata untuk benda dari mod lain, atau mengganti kata bawaan. Setelah mengubah: /nihon reload",
+    "Daftar benda yang belum dikenal ada di unknown_words.json (di folder yang sama).",
+    "match: 'tomato' = id persis, '*_pie' = berakhiran, 'farmersdelight:tomato' = khusus mod itu.",
+    "ja: {漢字|かんじ} = kanji dengan cara bacanya. id = Indonesia, en = Inggris."
+  ],
+  "objects": [
+    { "match": ["contohmod:contoh_blok"], "common": { "ja": "{例|れい}", "id": "contoh", "en": "example" } }
+  ],
+  "entities": [],
+  "tools": {},
+  "verbs": {}
+}

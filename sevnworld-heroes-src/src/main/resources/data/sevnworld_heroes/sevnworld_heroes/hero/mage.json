@@ -1,0 +1,48 @@
+{
+  "color": "#6A4FC9",
+  "passives": [
+    {
+      "attribute": "sevnworld_heroes:magic_damage",
+      "amount": 0.08,
+      "operation": "add_value"
+    }
+  ],
+  "set_bonuses": {
+    "2": [
+      {
+        "attribute": "sevnworld_heroes:magic_damage",
+        "amount": 0.05,
+        "operation": "add_value"
+      }
+    ],
+    "3": [
+      {
+        "attribute": "minecraft:generic.movement_speed",
+        "amount": 0.03,
+        "operation": "add_multiplied_base"
+      }
+    ],
+    "4": [
+      {
+        "attribute": "sevnworld_heroes:magic_damage",
+        "amount": 0.1,
+        "operation": "add_value"
+      }
+    ]
+  },
+  "resonance": {
+    "modifiers": [
+      {
+        "attribute": "sevnworld_heroes:magic_damage",
+        "amount": 0.1,
+        "operation": "add_value"
+      }
+    ],
+    "cooldown_multiplier": 0.7
+  },
+  "ability": {
+    "type": "sevnworld_heroes:arcane_bolt",
+    "cooldown": 80,
+    "power": 1.0
+  }
+}

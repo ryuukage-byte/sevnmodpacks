@@ -1,0 +1,14 @@
+{
+  "name": "Laut Dalam",
+  "icon": "minecraft:heart_of_the_sea",
+  "category": "sevnworld:laut",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Laut dalam lebih gelap dan berbahaya. Di bawahnya ada reruntuhan dan monumen.$(br2)Kelak, kapal selam Create: Deep Seas bisa membawamu ke dimensi $(l)Abyss$().",
+      "title": "Laut Dalam"
+    }
+  ],
+  "advancement": "sevnworld:quest/deep_water"
+}

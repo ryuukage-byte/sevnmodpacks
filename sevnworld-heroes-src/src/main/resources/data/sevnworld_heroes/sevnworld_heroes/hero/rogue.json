@@ -1,0 +1,48 @@
+{
+  "color": "#3A3F4A",
+  "passives": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": 0.05,
+      "operation": "add_multiplied_base"
+    }
+  ],
+  "set_bonuses": {
+    "2": [
+      {
+        "attribute": "minecraft:generic.attack_speed",
+        "amount": 0.05,
+        "operation": "add_multiplied_base"
+      }
+    ],
+    "3": [
+      {
+        "attribute": "minecraft:generic.movement_speed",
+        "amount": 0.05,
+        "operation": "add_multiplied_base"
+      }
+    ],
+    "4": [
+      {
+        "attribute": "minecraft:generic.attack_damage",
+        "amount": 0.08,
+        "operation": "add_multiplied_total"
+      }
+    ]
+  },
+  "resonance": {
+    "modifiers": [
+      {
+        "attribute": "minecraft:generic.attack_speed",
+        "amount": 0.1,
+        "operation": "add_multiplied_base"
+      }
+    ],
+    "cooldown_multiplier": 0.75
+  },
+  "ability": {
+    "type": "sevnworld_heroes:shadowstep",
+    "cooldown": 240,
+    "power": 1.0
+  }
+}

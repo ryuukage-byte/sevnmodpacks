@@ -1,0 +1,14 @@
+{
+	"regexes": [
+		".*spear",
+		".*_pike",
+		".*pike_wooden",
+		".*_halberd",
+		".*halberd_wooden",
+		".*_glaive",
+		".*glaive_wooden",
+		".*_lance",
+		".*lance_wooden",
+		".*quarterstaff.*"
+	]
+}

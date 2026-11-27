@@ -1,0 +1,6 @@
+{
+	"regexes": [
+		".*_longsword",
+		".*longsword_wooden"
+	]
+}

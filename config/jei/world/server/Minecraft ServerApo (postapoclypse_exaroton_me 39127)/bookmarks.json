@@ -1,0 +1,6 @@
+[
+  {"version":2},
+  {"recipe":"create:crafting/kinetics/encased_fan","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"create:crafting/kinetics/shaft","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"create:item_application/andesite_casing_from_log","recipeType":"create:item_application","bookmarkType":"RECIPE"}
+]

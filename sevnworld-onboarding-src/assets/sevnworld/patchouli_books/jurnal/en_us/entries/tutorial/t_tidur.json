@@ -1,0 +1,14 @@
+{
+  "name": "Malam Pertama",
+  "icon": "minecraft:red_bed",
+  "category": "sevnworld:tutorial",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Tidur melewatkan malam dan menyetel titik respawn. Sebelum berlayar jauh, bawa kantong tidur (Comforts).",
+      "title": "Malam Pertama"
+    }
+  ],
+  "advancement": "sevnworld:quest/t_tidur"
+}

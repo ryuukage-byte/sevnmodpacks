@@ -1,0 +1,6 @@
+#Client-only vertical offset in blocks, added to the existing first-person camera.
+#Use /pgrcamera height <value>, up, down, reset or status in game.
+#Does not move your player, hitbox, server eye height or third-person camera.
+# Default: 0.35
+# Range: -0.5 ~ 1.5
+heightOffset = 0.35
