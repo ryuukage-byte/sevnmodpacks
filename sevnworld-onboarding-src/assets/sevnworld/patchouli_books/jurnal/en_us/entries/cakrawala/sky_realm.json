@@ -1,5 +1,5 @@
 {
-  "name": "Sky Realm",
+  "name": "Langit Tinggi",
   "icon": "minecraft:feather",
   "category": "sevnworld:cakrawala",
   "sortnum": 1,
@@ -7,7 +7,7 @@
     {
       "type": "patchouli:text",
       "text": "Kepulauan langit melayang jauh di atas laut. Hanya bisa dicapai dengan kendaraan udara.",
-      "title": "Sky Realm"
+      "title": "Langit Tinggi"
     }
   ],
   "advancement": "sevnworld:quest/sky_realm"

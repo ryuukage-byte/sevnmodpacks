@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#bookofdragons:dragons",
+      "required": false
+    },
+    {
+      "id": "#wyrmroost:dragons",
+      "required": false
+    }
+  ]
+}

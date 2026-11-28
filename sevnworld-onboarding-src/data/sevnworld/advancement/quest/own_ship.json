@@ -4,7 +4,7 @@
       "id": "smallships:oak_cog"
     },
     "title": {
-      "text": "Kapal Sendiri"
+      "text": "III. Kapal Sendiri"
     },
     "description": {
       "text": "Dapatkan kapal dari Small Ships."
@@ -30,5 +30,5 @@
     "experience": 25,
     "function": "sevnworld:rewards/small"
   },
-  "parent": "sevnworld:quest/first_paddle"
+  "parent": "sevnworld:quest/beach_village"
 }

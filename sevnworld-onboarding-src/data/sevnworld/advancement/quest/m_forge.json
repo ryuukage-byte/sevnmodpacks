@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "id": "sevnworld_heroes:legendary_forge"
+    },
+    "title": {
+      "text": "IV. Legendary Forge"
+    },
+    "description": {
+      "text": "Buat Legendary Forge untuk meng-upgrade equipment."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "sevnworld_heroes:legendary_forge"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 25,
+    "function": "sevnworld:rewards/small"
+  },
+  "parent": "sevnworld:quest/m_nether"
+}

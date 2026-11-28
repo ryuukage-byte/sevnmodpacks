@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Kamu kini seorang nakhoda. Kelak, kapal terdaftar akan punya identitas, pemilik, dan kondisi sendiri (sistem SWTS).$(br2)Untuk sekarang: tandai posisi kapalmu di peta sebelum meninggalkannya.",
+      "text": "Kamu kini seorang nakhoda. Tandai posisi kapalmu di peta sebelum meninggalkannya.$(br2)Dari sini, kisah utama berlanjut ke $(l)berlian, Nether, dan monumen laut$().",
       "title": "Nakhoda"
     }
   ],

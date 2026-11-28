@@ -1,0 +1,13 @@
+{
+  "name": "Memasak",
+  "icon": "farmersdelight:cooking_pot",
+  "category": "sevnworld:dapur",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Buat $(l)pisau$() untuk memotong bahan, lalu $(l)panci masak$() di atas api untuk membuat hidangan.$(br2)Hidangan memberi efek kenyang yang lebih lama. Dengan Hands-On Delight kamu memasak langsung di dunia.",
+      "title": "Dapur Pelaut"
+    }
+  ]
+}

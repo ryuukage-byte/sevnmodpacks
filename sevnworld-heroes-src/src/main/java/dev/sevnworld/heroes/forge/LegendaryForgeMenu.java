@@ -129,6 +129,12 @@ public class LegendaryForgeMenu extends AbstractContainerMenu {
         ForgeTierRegistry.Cost cost = currentCost;
         if (cost == null) return;
         if (!p.getAbilities().instabuild) p.giveExperienceLevels(-cost.levels());
+        if (p instanceof ServerPlayer sp) {
+            dev.sevnworld.heroes.hero.QuestHooks.complete(sp, dev.sevnworld.heroes.hero.QuestHooks.AWAKENED);
+            if (cost.tier() == ModComponents.LegendaryInfo.TIER_KEYS.length - 1) {
+                dev.sevnworld.heroes.hero.QuestHooks.complete(sp, dev.sevnworld.heroes.hero.QuestHooks.TRANSCENDENT);
+            }
+        }
         input.getItem(MATERIAL).shrink(cost.count());
         input.setItem(EQUIPMENT, ItemStack.EMPTY); // triggers createResult for the leftovers
         access.execute((level, pos) -> {

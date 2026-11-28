@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:nether_star"
+    },
+    "title": {
+      "text": "II. Jiwa Legenda"
+    },
+    "description": {
+      "text": "Pilih hero legenda-mu (ketik /hero kalau layarnya tertutup)."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 50,
+    "function": "sevnworld:rewards/big"
+  },
+  "parent": "sevnworld:quest/t_meja"
+}

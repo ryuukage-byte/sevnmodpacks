@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#ctov:village_beach",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Musim",
+  "icon": "minecraft:wheat",
+  "category": "sevnworld:alam",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Kepulauan punya $(l)empat musim$() (Serene Seasons). Tanaman tumbuh di musim tertentu; musim dingin membekukan air dangkal.",
+      "title": "Musim"
+    }
+  ]
+}

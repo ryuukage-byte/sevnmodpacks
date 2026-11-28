@@ -1,0 +1,137 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "astikorcartsredux:oak_supply_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:oak_animal_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:oak_hand_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:spruce_supply_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:spruce_animal_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:spruce_hand_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:birch_supply_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:birch_animal_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:birch_hand_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:jungle_supply_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:jungle_animal_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:jungle_hand_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:acacia_supply_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:acacia_animal_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:acacia_hand_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:dark_oak_supply_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:dark_oak_animal_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:dark_oak_hand_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:mangrove_supply_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:mangrove_animal_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:mangrove_hand_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:cherry_supply_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:cherry_animal_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:cherry_hand_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:bamboo_supply_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:bamboo_animal_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:bamboo_hand_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:crimson_supply_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:crimson_animal_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:crimson_hand_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:warped_supply_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:warped_animal_cart",
+      "required": false
+    },
+    {
+      "id": "astikorcartsredux:warped_hand_cart",
+      "required": false
+    }
+  ]
+}

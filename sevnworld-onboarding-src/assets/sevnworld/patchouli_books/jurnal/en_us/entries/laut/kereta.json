@@ -1,0 +1,14 @@
+{
+  "name": "Jalur Darat",
+  "icon": "astikorcartsredux:oak_supply_cart",
+  "category": "sevnworld:laut",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Kereta AstikorCarts ditarik kuda atau hewan lain. Tekan tombol aksi Astikor di dekat hewan untuk memasangnya.",
+      "title": "Kereta Tarik"
+    }
+  ],
+  "advancement": "sevnworld:quest/s_cart"
+}

@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:blaze_powder"
+    },
+    "title": {
+      "text": "Kekuatan Pertama"
+    },
+    "description": {
+      "text": "Pakai kemampuan senjata legendary (tombol N)."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 25,
+    "function": "sevnworld:rewards/small"
+  },
+  "parent": "sevnworld:quest/side_root"
+}

@@ -4,10 +4,10 @@
       "id": "minecraft:feather"
     },
     "title": {
-      "text": "Sky Realm"
+      "text": "Langit Tinggi"
     },
     "description": {
-      "text": "Capai kepulauan langit (Skylands)."
+      "text": "Capai kepulauan langit, atau terbang di atas ketinggian 200 dengan kendaraan."
     },
     "frame": "challenge",
     "show_toast": true,
@@ -15,7 +15,7 @@
     "hidden": false
   },
   "criteria": {
-    "c": {
+    "skylands": {
       "trigger": "minecraft:location",
       "conditions": {
         "player": [
@@ -36,14 +36,41 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "biomes": [
-                  "terralith:skylands",
-                  "terralith:skylands_spring",
-                  "terralith:skylands_summer",
-                  "terralith:skylands_autumn",
-                  "terralith:skylands_winter"
-                ]
+                "biomes": "#sevnworld:sky_islands"
               }
+            }
+          }
+        ]
+      }
+    },
+    "tinggi": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "minecraft:player",
+                "advancements": {
+                  "sevnworld:onboarding/arrived": true
+                }
+              }
+            }
+          },
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "position": {
+                  "y": {
+                    "min": 200
+                  }
+                }
+              },
+              "vehicle": {}
             }
           }
         ]
@@ -54,5 +81,11 @@
     "experience": 100,
     "function": "sevnworld:rewards/big"
   },
-  "parent": "sevnworld:quest/captain"
+  "requirements": [
+    [
+      "skylands",
+      "tinggi"
+    ]
+  ],
+  "parent": "sevnworld:quest/s_submarine"
 }

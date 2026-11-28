@@ -56,6 +56,7 @@ public final class AbilityManager {
 
         double power = spec.get().power() * (1.0 + POWER_PER_TIER * info.tier());
         if (!ability.use(player, stack, power)) return;
+        dev.sevnworld.heroes.hero.QuestHooks.complete(player, dev.sevnworld.heroes.hero.QuestHooks.FIRST_ABILITY);
         HeroNetworkHandler.broadcastAnimation(player, SevnHeroes.id("ability_" + spec.get().type().getPath()), 1.0f);
 
         int cooldown = spec.get().cooldown();

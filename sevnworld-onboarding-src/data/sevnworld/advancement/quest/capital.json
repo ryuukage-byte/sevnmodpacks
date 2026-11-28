@@ -7,7 +7,7 @@
       "text": "Kota Besar"
     },
     "description": {
-      "text": "Kunjungi kota besar di dataran."
+      "text": "Kunjungi kota besar atau desa berbenteng."
     },
     "frame": "goal",
     "show_toast": true,
@@ -15,7 +15,7 @@
     "hidden": false
   },
   "criteria": {
-    "c": {
+    "kota": {
       "trigger": "minecraft:location",
       "conditions": {
         "player": [
@@ -36,7 +36,26 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "structures": "minecraft:village_plains"
+                "structures": "#sevnworld:towns"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "pemimpin": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "minecraft:player",
+                "advancements": {
+                  "mca:merchant": true
+                }
               }
             }
           }
@@ -48,5 +67,11 @@
     "experience": 50,
     "function": "sevnworld:rewards/big"
   },
-  "parent": "sevnworld:quest/beach_village"
+  "requirements": [
+    [
+      "kota",
+      "pemimpin"
+    ]
+  ],
+  "parent": "sevnworld:quest/s_friend"
 }

@@ -1,0 +1,18 @@
+{
+  "name": "Jiwa Legenda",
+  "icon": "minecraft:nether_star",
+  "category": "sevnworld:legenda",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Setiap pelaut membawa jiwa satu dari $(l)7 hero$(): Knight, Mage, Rogue, Ranger, Paladin, Berserker, Druid.$(br2)Pilihan ini permanen dan memberi bonus pasif. Ketik $(l)/hero$() untuk melihat hero-mu.",
+      "title": "Tujuh Hero"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Equipment legendary datang dari $(l)perjalanan$(): berlian, Nether, Elder Guardian, Wither, Ender Dragon.$(br2)Kamu selalu menerima bagian set hero-mu sendiri. Lihat $(l)/hero rewards$()."
+    }
+  ],
+  "advancement": "sevnworld:quest/m_hero"
+}

@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:bone"
+    },
+    "title": {
+      "text": "Teman Setia"
+    },
+    "description": {
+      "text": "Jinakkan hewan apa saja."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:tame_animal"
+    }
+  },
+  "rewards": {
+    "experience": 25,
+    "function": "sevnworld:rewards/small"
+  },
+  "parent": "sevnworld:quest/side_root"
+}

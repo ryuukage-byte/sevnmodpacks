@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "id": "farmersdelight:beef_stew"
+    },
+    "title": {
+      "text": "Hidangan Pelaut"
+    },
+    "description": {
+      "text": "Makan satu hidangan masakan Farmer's Delight."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "#sevnworld:meals"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 50,
+    "function": "sevnworld:rewards/big"
+  },
+  "parent": "sevnworld:quest/s_pot"
+}

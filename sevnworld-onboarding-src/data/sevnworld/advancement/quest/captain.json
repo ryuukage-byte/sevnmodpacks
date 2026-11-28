@@ -4,10 +4,10 @@
       "id": "minecraft:white_banner"
     },
     "title": {
-      "text": "Nakhoda"
+      "text": "III. Nakhoda"
     },
     "description": {
-      "text": "Kemudikan kapal Small Ships di laut terbuka."
+      "text": "Kemudikan kapal Small Ships."
     },
     "frame": "goal",
     "show_toast": true,

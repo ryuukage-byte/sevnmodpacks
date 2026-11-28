@@ -48,6 +48,7 @@ public final class HeroSelectionManager {
         SevnHeroes.LOG.info("{} chose hero {}", player.getGameProfile().getName(), heroId);
         // Rewards earned before choosing were waiting for a hero; pay them out now.
         dev.sevnworld.heroes.reward.RewardManager.checkAll(player);
+        QuestHooks.complete(player, QuestHooks.HERO_CHOSEN);
         return Result.OK;
     }
 

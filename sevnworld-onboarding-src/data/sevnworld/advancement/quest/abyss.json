@@ -4,10 +4,10 @@
       "id": "minecraft:prismarine_shard"
     },
     "title": {
-      "text": "Menuju Abyss"
+      "text": "VI. Legenda Laut Dalam"
     },
     "description": {
-      "text": "Turun ke dimensi Abyss dengan kapal selam."
+      "text": "Turun ke Abyss dengan kapal selam, atau menyelam ke dasar laut dalam (di bawah Y 25). Akhir kisah utama, awal legenda barumu."
     },
     "frame": "challenge",
     "show_toast": true,
@@ -15,16 +15,58 @@
     "hidden": false
   },
   "criteria": {
-    "c": {
+    "abyss": {
       "trigger": "minecraft:changed_dimension",
       "conditions": {
         "to": "create_abyss:abyss"
       }
+    },
+    "dasar_laut": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "minecraft:player",
+                "advancements": {
+                  "sevnworld:onboarding/arrived": true
+                }
+              }
+            }
+          },
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "#minecraft:is_deep_ocean",
+                "position": {
+                  "y": {
+                    "max": 25
+                  }
+                },
+                "fluid": {
+                  "fluids": "#minecraft:water"
+                }
+              }
+            }
+          }
+        ]
+      }
     }
   },
   "rewards": {
-    "experience": 100,
+    "experience": 200,
     "function": "sevnworld:rewards/big"
   },
-  "parent": "sevnworld:quest/captain"
+  "requirements": [
+    [
+      "abyss",
+      "dasar_laut"
+    ]
+  ],
+  "parent": "sevnworld:quest/m_transcendent"
 }

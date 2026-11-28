@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "id": "create_submarine:submarine_propeller"
+    },
+    "title": {
+      "text": "Baling-baling Laut"
+    },
+    "description": {
+      "text": "Buat baling-baling kapal selam (Create Deep Seas)."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "create_submarine:submarine_propeller"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 25,
+    "function": "sevnworld:rewards/small"
+  },
+  "parent": "sevnworld:quest/deep_water"
+}

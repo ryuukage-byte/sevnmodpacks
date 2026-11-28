@@ -23,5 +23,5 @@
     "experience": 25,
     "function": "sevnworld:rewards/small"
   },
-  "parent": "sevnworld:quest/t_meja"
+  "parent": "sevnworld:quest/side_root"
 }

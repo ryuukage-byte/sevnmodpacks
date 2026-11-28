@@ -1,13 +1,13 @@
 {
   "display": {
     "icon": {
-      "id": "minecraft:fishing_rod"
+      "id": "minecraft:bell"
     },
     "title": {
-      "text": "Pelabuhan Pertama"
+      "text": "III. Pelabuhan Pertama"
     },
     "description": {
-      "text": "Temukan desa pantai, calon pelabuhan pertamamu."
+      "text": "Temukan pemukiman mana saja, atau berdagang dengan penduduk."
     },
     "frame": "task",
     "show_toast": true,
@@ -15,7 +15,7 @@
     "hidden": false
   },
   "criteria": {
-    "c": {
+    "pantai": {
       "trigger": "minecraft:location",
       "conditions": {
         "player": [
@@ -36,17 +36,55 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "structures": "ctov:village_beach"
+                "structures": "#sevnworld:beach_villages"
               }
             }
           }
         ]
       }
+    },
+    "pemukiman": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "minecraft:player",
+                "advancements": {
+                  "sevnworld:onboarding/arrived": true
+                }
+              }
+            }
+          },
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "#sevnworld:settlements"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dagang": {
+      "trigger": "minecraft:villager_trade"
     }
   },
   "rewards": {
     "experience": 25,
     "function": "sevnworld:rewards/small"
   },
+  "requirements": [
+    [
+      "pantai",
+      "pemukiman",
+      "dagang"
+    ]
+  ],
   "parent": "sevnworld:quest/first_paddle"
 }

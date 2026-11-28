@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:amethyst_shard"
+    },
+    "title": {
+      "text": "Resonance"
+    },
+    "description": {
+      "text": "Pakai 4 bagian set, pegang senjata khas, dan jadilah hero yang sama."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 75,
+    "function": "sevnworld:rewards/big"
+  },
+  "parent": "sevnworld:quest/s_awakened"
+}

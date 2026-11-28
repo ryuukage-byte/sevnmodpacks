@@ -1,0 +1,14 @@
+{
+  "name": "Codex",
+  "icon": "minecraft:book",
+  "category": "sevnworld:legenda",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Tekan $(k:key.sevnworld_heroes.codex) untuk membuka $(l)Legendary Codex$(): semua hero, item yang sudah kamu temukan, dan perjalanan hadiahmu.",
+      "title": "Legendary Codex"
+    }
+  ],
+  "advancement": "sevnworld:quest/m_hero"
+}

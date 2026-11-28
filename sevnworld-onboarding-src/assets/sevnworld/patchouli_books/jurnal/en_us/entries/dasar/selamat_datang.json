@@ -11,7 +11,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Tujuan awalmu:$(li)Bertahan hidup di pulau pertama$(li)Membuat perahu dan menyeberang$(li)Menemukan desa pelabuhan$(li)Memiliki kapal sendiri$(br2)Dari sana, langit dan laut dalam menunggu.",
+      "text": "$(l)Kisah utama$() (tab Jalan Pelaut):$(li)I. Tiba di pulau$(li)II. Memilih hero legenda$(li)III. Berlayar dan menjadi nakhoda$(li)IV-V. Mengumpulkan set legendary dari boss$(li)VI. Transcendent dan laut terdalam$(br2)$(l)Catatan Samping$() berisi quest bebas untuk setiap sisi kehidupan.",
       "title": "Tujuan"
     }
   ]

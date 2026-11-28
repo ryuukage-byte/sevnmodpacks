@@ -85,6 +85,7 @@ public final class SetBonusHandler {
                     HeroSelectionManager.heroName(resonating.get())).withStyle(ChatFormatting.LIGHT_PURPLE), true);
             player.level().playSound(null, player.blockPosition(), SoundEvents.AMETHYST_BLOCK_RESONATE,
                     SoundSource.PLAYERS, 1.0f, 1.2f);
+            QuestHooks.complete(player, QuestHooks.RESONANCE);
         }
     }
 

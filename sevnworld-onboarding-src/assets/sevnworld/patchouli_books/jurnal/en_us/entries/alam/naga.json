@@ -1,0 +1,14 @@
+{
+  "name": "Naga",
+  "icon": "minecraft:dragon_egg",
+  "category": "sevnworld:alam",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Dua jenis naga hidup di dunia ini: naga $(l)Book of Dragons$() dan $(l)Wyrmroost$(). Banyak yang bisa dijinakkan dan ditunggangi; bawa makanan kesukaannya dan bersabarlah.",
+      "title": "Naga"
+    }
+  ],
+  "advancement": "sevnworld:quest/s_tame"
+}

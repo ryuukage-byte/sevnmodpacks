@@ -47,6 +47,7 @@ public final class HeroEvents {
         HeroPassiveHandler.refresh(player);
         HeroNetworkHandler.sendPlayerHero(player);
         HeroNetworkHandler.sendAllCooldowns(player);
+        QuestHooks.backfill(player);
         if (HeroSelectionManager.heroOf(player).isEmpty() && onboardingDone(player)) prompt(player);
     }
 

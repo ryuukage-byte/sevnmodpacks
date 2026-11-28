@@ -1,13 +1,13 @@
 {
-  "name": "Laut Dalam",
+  "name": "Laut Lepas",
   "icon": "minecraft:heart_of_the_sea",
   "category": "sevnworld:laut",
   "sortnum": 1,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Laut dalam lebih gelap dan berbahaya. Di bawahnya ada reruntuhan dan monumen.$(br2)Kelak, kapal selam Create: Deep Seas bisa membawamu ke dimensi $(l)Abyss$().",
-      "title": "Laut Dalam"
+      "text": "Laut dalam lebih gelap dan berbahaya. Di bawahnya ada reruntuhan dan $(l)monumen laut$() tempat Elder Guardian tinggal.$(br2)Kelak, kapal selam Create: Deep Seas bisa membawamu ke dimensi $(l)Abyss$().",
+      "title": "Laut Lepas"
     }
   ],
   "advancement": "sevnworld:quest/deep_water"

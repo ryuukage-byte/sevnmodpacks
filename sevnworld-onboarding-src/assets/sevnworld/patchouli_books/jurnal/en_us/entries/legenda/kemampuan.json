@@ -1,0 +1,14 @@
+{
+  "name": "Kemampuan & Set",
+  "icon": "minecraft:blaze_powder",
+  "category": "sevnworld:legenda",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Pegang senjata legendary dan tekan $(k:key.sevnworld_heroes.ability) untuk memakai kemampuannya.$(br2)Memakai 2, 3, dan 4 bagian set memberi bonus bertingkat. Set lengkap, senjata khas, dan hero yang sama membangkitkan $(l)Resonance$().",
+      "title": "Kemampuan & Set"
+    }
+  ],
+  "advancement": "sevnworld:quest/m_hero"
+}

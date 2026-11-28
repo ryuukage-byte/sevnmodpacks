@@ -7,7 +7,7 @@
     {
       "type": "patchouli:spotlight",
       "item": "explorerscompass:explorerscompass",
-      "text": "Klik kanan untuk memilih $(l)struktur$() (desa pantai, kota besar, reruntuhan). Jarum menunjuk ke yang terdekat.",
+      "text": "Klik kanan untuk memilih $(l)struktur$() (desa pantai, kota besar, reruntuhan, monumen laut). Jarum menunjuk ke yang terdekat.",
       "title": "Explorer's Compass"
     },
     {

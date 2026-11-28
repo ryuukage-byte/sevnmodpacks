@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:village",
+    {
+      "id": "#ctov:large_village",
+      "required": false
+    },
+    {
+      "id": "#ctov:village_plains_fortified",
+      "required": false
+    },
+    {
+      "id": "#ctov:village_mesa_fortified",
+      "required": false
+    },
+    {
+      "id": "#ctov:village_swamp_fortified",
+      "required": false
+    },
+    {
+      "id": "#ctov:village_taiga_fortified",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Legendary Forge",
+  "icon": "sevnworld_heroes:legendary_forge",
+  "category": "sevnworld:legenda",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Forge meng-upgrade equipment: Legendary, Awakened, Ascended, Transcendent.$(br2)Bahan: Netherite Ingot, Nether Star, lalu 8 Echo Shard, ditambah level XP.",
+      "title": "Legendary Forge"
+    }
+  ],
+  "advancement": "sevnworld:quest/m_forge"
+}

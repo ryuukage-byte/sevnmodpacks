@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:poppy"
+    },
+    "title": {
+      "text": "Kenalan Baru"
+    },
+    "description": {
+      "text": "Berteman dengan penduduk desa (MCA) atau berdagang dengannya."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "teman": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "minecraft:player",
+                "advancements": {
+                  "mca:friend": true
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dagang": {
+      "trigger": "minecraft:villager_trade"
+    }
+  },
+  "rewards": {
+    "experience": 25,
+    "function": "sevnworld:rewards/small"
+  },
+  "requirements": [
+    [
+      "teman",
+      "dagang"
+    ]
+  ],
+  "parent": "sevnworld:quest/side_root"
+}

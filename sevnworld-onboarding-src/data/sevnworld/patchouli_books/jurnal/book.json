@@ -1,6 +1,6 @@
 {
   "name": "Jurnal Pelaut",
-  "landing_text": "Jurnal ini mencatat perjalananmu di Kepulauan SevnWorld.$(br2)Bab baru akan $(l)terbuka sendiri$() saat kamu menyelesaikan quest di tab $(l)Jalan Pelaut$() (tekan $(k:key.advancements)).",
+  "landing_text": "Jurnal ini mencatat perjalananmu di Kepulauan SevnWorld.$(br2)Bab baru akan $(l)terbuka sendiri$() saat kamu menyelesaikan quest di tab $(l)Jalan Pelaut$() (kisah utama) dan $(l)Catatan Samping$() (tekan $(k:key.advancements)).",
   "use_resource_pack": true,
   "advancements_tab": "sevnworld:quest/root",
   "show_progress": true,
