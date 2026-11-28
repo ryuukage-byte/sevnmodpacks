@@ -1,3 +1,41 @@
 {
-  "parent": "bettercombat:staff"
+  "attributes": {
+    "attack_range": 3.5,
+    "two_handed": false,
+    "category": "staff",
+    "attacks": [
+      {
+        "hitbox": "HORIZONTAL_PLANE",
+        "damage_multiplier": 0.95,
+        "angle": 135,
+        "upswing": 0.25,
+        "animation": "bettercombat:one_handed_swipe_horizontal_right",
+        "swing_sound": {
+          "id": "bettercombat:staff_slash"
+        }
+      },
+      {
+        "hitbox": "HORIZONTAL_PLANE",
+        "damage_multiplier": 1.0,
+        "angle": 135,
+        "upswing": 0.25,
+        "animation": "bettercombat:one_handed_slash_horizontal_left",
+        "swing_sound": {
+          "id": "bettercombat:staff_slash",
+          "pitch": 1.1
+        }
+      },
+      {
+        "hitbox": "FORWARD_BOX",
+        "damage_multiplier": 1.2,
+        "angle": 100,
+        "upswing": 0.28,
+        "animation": "bettercombat:one_handed_stab",
+        "swing_sound": {
+          "id": "bettercombat:staff_slash",
+          "pitch": 1.25
+        }
+      }
+    ]
+  }
 }

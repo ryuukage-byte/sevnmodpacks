@@ -1,0 +1,129 @@
+{
+  "name": "stance_ranger",
+  "author": "SevnWorld",
+  "description": "Ranger Windstring hunter ready stance",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 30,
+    "stopTick": 30,
+    "degrees": false,
+    "moves": [
+      {
+        "tick": 0,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -0.384,
+          "yaw": -0.1745,
+          "roll": 0.2443
+        },
+        "leftArm": {
+          "pitch": -0.4887,
+          "yaw": 0.384,
+          "roll": -0.2094
+        },
+        "rightItem": {
+          "pitch": -0.1745,
+          "roll": 0.2443
+        }
+      },
+      {
+        "tick": 6,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -0.3508,
+          "yaw": -0.1745,
+          "roll": 0.2443
+        },
+        "leftArm": {
+          "pitch": -0.5219,
+          "yaw": 0.384,
+          "roll": -0.2094
+        },
+        "rightItem": {
+          "pitch": -0.1745,
+          "roll": 0.2443
+        }
+      },
+      {
+        "tick": 12,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -0.3635,
+          "yaw": -0.1745,
+          "roll": 0.2443
+        },
+        "leftArm": {
+          "pitch": -0.5092,
+          "yaw": 0.384,
+          "roll": -0.2094
+        },
+        "rightItem": {
+          "pitch": -0.1745,
+          "roll": 0.2443
+        }
+      },
+      {
+        "tick": 18,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -0.4045,
+          "yaw": -0.1745,
+          "roll": 0.2443
+        },
+        "leftArm": {
+          "pitch": -0.4682,
+          "yaw": 0.384,
+          "roll": -0.2094
+        },
+        "rightItem": {
+          "pitch": -0.1745,
+          "roll": 0.2443
+        }
+      },
+      {
+        "tick": 24,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -0.4172,
+          "yaw": -0.1745,
+          "roll": 0.2443
+        },
+        "leftArm": {
+          "pitch": -0.4555,
+          "yaw": 0.384,
+          "roll": -0.2094
+        },
+        "rightItem": {
+          "pitch": -0.1745,
+          "roll": 0.2443
+        }
+      },
+      {
+        "tick": 30,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -0.384,
+          "yaw": -0.1745,
+          "roll": 0.2443
+        },
+        "leftArm": {
+          "pitch": -0.4887,
+          "yaw": 0.384,
+          "roll": -0.2094
+        },
+        "rightItem": {
+          "pitch": -0.1745,
+          "roll": 0.2443
+        }
+      }
+    ]
+  }
+}

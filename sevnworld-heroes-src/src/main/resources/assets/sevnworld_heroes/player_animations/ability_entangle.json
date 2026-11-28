@@ -1,0 +1,103 @@
+{
+  "name": "ability_entangle",
+  "author": "SevnWorld",
+  "description": "Druid Entangle staff ground plant",
+  "emote": {
+    "isLoop": "false",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 18,
+    "stopTick": 20,
+    "degrees": false,
+    "moves": [
+      {
+        "tick": 0,
+        "easing": "EASEOUTQUAD",
+        "turn": 0,
+        "torso": {
+          "pitch": -0.1047
+        },
+        "rightArm": {
+          "pitch": -2.2689,
+          "yaw": -0.1745,
+          "roll": 0.2094
+        },
+        "leftArm": {
+          "pitch": -1.8326,
+          "yaw": 0.4538,
+          "roll": -0.1745
+        },
+        "rightItem": {
+          "pitch": 0.6981
+        }
+      },
+      {
+        "tick": 6,
+        "easing": "EASEINCUBIC",
+        "turn": 0,
+        "torso": {
+          "pitch": 0.3491,
+          "y": 1.6
+        },
+        "head": {
+          "pitch": 0.1396
+        },
+        "rightArm": {
+          "pitch": -0.8029,
+          "yaw": -0.3142,
+          "roll": 0.1396
+        },
+        "leftArm": {
+          "pitch": -0.9076,
+          "yaw": 0.4887,
+          "roll": -0.1396
+        },
+        "rightItem": {
+          "pitch": 0.6283
+        },
+        "rightLeg": {
+          "pitch": -0.3142
+        },
+        "leftLeg": {
+          "pitch": 0.3142
+        }
+      },
+      {
+        "tick": 13,
+        "easing": "EASEOUTSINE",
+        "turn": 0,
+        "torso": {
+          "pitch": 0.2443,
+          "y": 1.1
+        },
+        "rightArm": {
+          "pitch": -0.8378,
+          "yaw": -0.2443,
+          "roll": 0.1745
+        },
+        "leftArm": {
+          "pitch": -1.1519,
+          "yaw": -0.3142,
+          "roll": -0.5934
+        }
+      },
+      {
+        "tick": 18,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "torso": {
+          "pitch": 0.0349,
+          "y": 0.0
+        },
+        "rightArm": {
+          "pitch": -0.5585,
+          "roll": 0.1396
+        },
+        "leftArm": {
+          "pitch": -0.2793,
+          "roll": -0.1396
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "name": "stance_rogue",
+  "author": "SevnWorld",
+  "description": "Rogue Shadowfang assassin stance",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 28,
+    "stopTick": 28,
+    "degrees": false,
+    "moves": [
+      {
+        "tick": 0,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": 0.3142,
+          "yaw": 0.2443,
+          "roll": 0.3142
+        },
+        "leftArm": {
+          "pitch": -0.6283,
+          "yaw": 0.4189,
+          "roll": -0.2443
+        },
+        "rightItem": {
+          "pitch": -2.7925
+        }
+      },
+      {
+        "tick": 7,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": 0.3578,
+          "yaw": 0.2443,
+          "roll": 0.3142
+        },
+        "leftArm": {
+          "pitch": -0.6632,
+          "yaw": 0.4189,
+          "roll": -0.2443
+        },
+        "rightItem": {
+          "pitch": -2.7925
+        }
+      },
+      {
+        "tick": 14,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": 0.3142,
+          "yaw": 0.2443,
+          "roll": 0.3142
+        },
+        "leftArm": {
+          "pitch": -0.6283,
+          "yaw": 0.4189,
+          "roll": -0.2443
+        },
+        "rightItem": {
+          "pitch": -2.7925
+        }
+      },
+      {
+        "tick": 21,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": 0.2705,
+          "yaw": 0.2443,
+          "roll": 0.3142
+        },
+        "leftArm": {
+          "pitch": -0.5934,
+          "yaw": 0.4189,
+          "roll": -0.2443
+        },
+        "rightItem": {
+          "pitch": -2.7925
+        }
+      },
+      {
+        "tick": 28,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": 0.3142,
+          "yaw": 0.2443,
+          "roll": 0.3142
+        },
+        "leftArm": {
+          "pitch": -0.6283,
+          "yaw": 0.4189,
+          "roll": -0.2443
+        },
+        "rightItem": {
+          "pitch": -2.7925
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "name": "ability_bloodrage",
+  "author": "SevnWorld",
+  "description": "Berserker Bloodrage fury roar",
+  "emote": {
+    "isLoop": "false",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 18,
+    "stopTick": 20,
+    "degrees": false,
+    "moves": [
+      {
+        "tick": 0,
+        "easing": "EASEINQUAD",
+        "turn": 0,
+        "torso": {
+          "pitch": 0.3142,
+          "y": 1.2
+        },
+        "head": {
+          "pitch": 0.2443
+        },
+        "rightArm": {
+          "pitch": -0.4363,
+          "yaw": -0.6109,
+          "roll": 0.3142
+        },
+        "leftArm": {
+          "pitch": -0.4363,
+          "yaw": 0.6109,
+          "roll": -0.3142
+        }
+      },
+      {
+        "tick": 5,
+        "easing": "EASEOUTBACK",
+        "turn": 0,
+        "torso": {
+          "pitch": -0.2793,
+          "y": -0.4
+        },
+        "head": {
+          "pitch": -0.4887
+        },
+        "rightArm": {
+          "pitch": -2.3562,
+          "yaw": 0.2094,
+          "roll": 0.7679
+        },
+        "leftArm": {
+          "pitch": -2.0071,
+          "yaw": -0.2094,
+          "roll": -0.7679
+        },
+        "rightLeg": {
+          "pitch": -0.2443,
+          "roll": 0.1396
+        },
+        "leftLeg": {
+          "pitch": 0.2443,
+          "roll": -0.1396
+        }
+      },
+      {
+        "tick": 13,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "torso": {
+          "pitch": -0.1745,
+          "y": -0.2
+        },
+        "head": {
+          "pitch": -0.3142
+        },
+        "rightArm": {
+          "pitch": -2.0595,
+          "roll": 0.6632
+        },
+        "leftArm": {
+          "pitch": -1.7453,
+          "roll": -0.6632
+        }
+      },
+      {
+        "tick": 18,
+        "easing": "EASEINOUTQUAD",
+        "turn": 0,
+        "torso": {
+          "pitch": 0.0698,
+          "y": 0.0
+        },
+        "head": {
+          "pitch": 0.0
+        },
+        "rightArm": {
+          "pitch": -0.4189,
+          "roll": 0.2094
+        },
+        "leftArm": {
+          "pitch": -0.4189,
+          "roll": -0.2094
+        }
+      }
+    ]
+  }
+}

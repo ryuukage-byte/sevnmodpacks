@@ -1,0 +1,129 @@
+{
+  "name": "stance_paladin",
+  "author": "SevnWorld",
+  "description": "Paladin Dawnhammer crusader stance",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 34,
+    "stopTick": 34,
+    "degrees": false,
+    "moves": [
+      {
+        "tick": 0,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -1.0821,
+          "yaw": -0.3142,
+          "roll": 0.3491
+        },
+        "leftArm": {
+          "pitch": -0.4538,
+          "yaw": 0.4887,
+          "roll": -0.1745
+        },
+        "rightItem": {
+          "pitch": -0.4887,
+          "roll": -0.1745
+        }
+      },
+      {
+        "tick": 8,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -1.0473,
+          "yaw": -0.3142,
+          "roll": 0.3491
+        },
+        "leftArm": {
+          "pitch": -0.4277,
+          "yaw": 0.4887,
+          "roll": -0.1745
+        },
+        "rightItem": {
+          "pitch": -0.4887,
+          "roll": -0.1745
+        }
+      },
+      {
+        "tick": 16,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -1.0757,
+          "yaw": -0.3142,
+          "roll": 0.3491
+        },
+        "leftArm": {
+          "pitch": -0.449,
+          "yaw": 0.4887,
+          "roll": -0.1745
+        },
+        "rightItem": {
+          "pitch": -0.4887,
+          "roll": -0.1745
+        }
+      },
+      {
+        "tick": 24,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -1.1157,
+          "yaw": -0.3142,
+          "roll": 0.3491
+        },
+        "leftArm": {
+          "pitch": -0.479,
+          "yaw": 0.4887,
+          "roll": -0.1745
+        },
+        "rightItem": {
+          "pitch": -0.4887,
+          "roll": -0.1745
+        }
+      },
+      {
+        "tick": 32,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -1.0947,
+          "yaw": -0.3142,
+          "roll": 0.3491
+        },
+        "leftArm": {
+          "pitch": -0.4632,
+          "yaw": 0.4887,
+          "roll": -0.1745
+        },
+        "rightItem": {
+          "pitch": -0.4887,
+          "roll": -0.1745
+        }
+      },
+      {
+        "tick": 34,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -1.0821,
+          "yaw": -0.3142,
+          "roll": 0.3491
+        },
+        "leftArm": {
+          "pitch": -0.4538,
+          "yaw": 0.4887,
+          "roll": -0.1745
+        },
+        "rightItem": {
+          "pitch": -0.4887,
+          "roll": -0.1745
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "name": "ability_bulwark",
+  "author": "SevnWorld",
+  "description": "Knight Bulwark oath guard burst",
+  "emote": {
+    "isLoop": "false",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 16,
+    "stopTick": 18,
+    "degrees": false,
+    "moves": [
+      {
+        "tick": 0,
+        "easing": "EASEINQUAD",
+        "turn": 0,
+        "torso": {
+          "pitch": 0.2094,
+          "yaw": -0.2793,
+          "y": 0.9
+        },
+        "rightArm": {
+          "pitch": -1.1868,
+          "yaw": 0.5934,
+          "roll": -0.384
+        },
+        "leftArm": {
+          "pitch": -1.2915,
+          "yaw": -0.6283,
+          "roll": 0.3491
+        },
+        "rightLeg": {
+          "pitch": -0.2793,
+          "roll": 0.1047
+        },
+        "leftLeg": {
+          "pitch": 0.2793,
+          "roll": -0.1047
+        }
+      },
+      {
+        "tick": 6,
+        "easing": "EASEOUTBACK",
+        "turn": 0,
+        "torso": {
+          "pitch": -0.1047,
+          "yaw": 0.1745,
+          "y": -0.2
+        },
+        "head": {
+          "pitch": -0.1047
+        },
+        "rightArm": {
+          "pitch": -1.3614,
+          "yaw": -0.5934,
+          "roll": 0.733
+        },
+        "leftArm": {
+          "pitch": -1.3614,
+          "yaw": 0.5934,
+          "roll": -0.733
+        },
+        "rightItem": {
+          "pitch": -0.3142
+        }
+      },
+      {
+        "tick": 16,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "torso": {
+          "pitch": 0.0349,
+          "yaw": 0.0,
+          "y": 0.0
+        },
+        "rightArm": {
+          "pitch": -0.4189,
+          "yaw": -0.1745,
+          "roll": 0.1745
+        },
+        "leftArm": {
+          "pitch": -0.4189,
+          "yaw": 0.2443,
+          "roll": -0.1745
+        }
+      }
+    ]
+  }
+}

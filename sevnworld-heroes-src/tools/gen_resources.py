@@ -147,7 +147,85 @@ lang = {
     "tooltip.sevnworld_heroes.tier.transcendent": "Transcendent",
 }
 
-dyeable = []
+# Better Combat custom 3-hit weapon combos tailored per hero class
+WEAPON_COMBOS = {
+    "knight_sword": {
+        "attributes": {
+            "attack_range": 3.2,
+            "two_handed": False,
+            "pose": "bettercombat:pose_one_handed_backwards",
+            "category": "sword",
+            "attacks": [
+                {"hitbox": "HORIZONTAL_PLANE", "damage_multiplier": 1.0, "angle": 125, "upswing": 0.25, "animation": "bettercombat:one_handed_slash_horizontal_right", "swing_sound": {"id": "bettercombat:sword_slash"}},
+                {"hitbox": "HORIZONTAL_PLANE", "damage_multiplier": 1.05, "angle": 125, "upswing": 0.25, "animation": "bettercombat:one_handed_slash_horizontal_left", "swing_sound": {"id": "bettercombat:sword_slash"}},
+                {"hitbox": "FORWARD_BOX", "damage_multiplier": 1.25, "angle": 90, "upswing": 0.3, "animation": "bettercombat:one_handed_stab", "swing_sound": {"id": "bettercombat:sword_slash", "pitch": 0.85}},
+            ],
+        }
+    },
+    "berserker_axe": {
+        "attributes": {
+            "attack_range": 3.4,
+            "two_handed": True,
+            "pose": "bettercombat:pose_two_handed_heavy",
+            "category": "double_axe",
+            "attacks": [
+                {"hitbox": "HORIZONTAL_PLANE", "damage_multiplier": 1.0, "angle": 155, "upswing": 0.3, "animation": "bettercombat:two_handed_slash_horizontal_right", "swing_sound": {"id": "bettercombat:axe_slash", "pitch": 0.85}},
+                {"hitbox": "HORIZONTAL_PLANE", "damage_multiplier": 1.1, "angle": 155, "upswing": 0.3, "animation": "bettercombat:two_handed_slash_horizontal_left", "swing_sound": {"id": "bettercombat:axe_slash", "pitch": 0.9}},
+                {"hitbox": "VERTICAL_PLANE", "damage_multiplier": 1.35, "angle": 140, "upswing": 0.35, "animation": "bettercombat:two_handed_slam", "swing_sound": {"id": "bettercombat:double_axe_swing", "pitch": 0.8}},
+            ],
+        }
+    },
+    "paladin_hammer": {
+        "attributes": {
+            "attack_range": 3.3,
+            "two_handed": True,
+            "pose": "bettercombat:pose_two_handed_heavy",
+            "category": "hammer",
+            "attacks": [
+                {"hitbox": "HORIZONTAL_PLANE", "damage_multiplier": 1.0, "angle": 140, "upswing": 0.32, "animation": "bettercombat:two_handed_slash_horizontal_right", "swing_sound": {"id": "bettercombat:hammer_slam", "pitch": 1.05}},
+                {"hitbox": "HORIZONTAL_PLANE", "damage_multiplier": 1.05, "angle": 140, "upswing": 0.32, "animation": "bettercombat:two_handed_slash_horizontal_left", "swing_sound": {"id": "bettercombat:hammer_slam", "pitch": 1.0}},
+                {"hitbox": "VERTICAL_PLANE", "damage_multiplier": 1.4, "angle": 130, "upswing": 0.38, "animation": "bettercombat:two_handed_slam", "swing_sound": {"id": "bettercombat:hammer_slam", "pitch": 0.82}},
+            ],
+        }
+    },
+    "mage_staff": {
+        "attributes": {
+            "attack_range": 3.5,
+            "two_handed": False,
+            "category": "staff",
+            "attacks": [
+                {"hitbox": "HORIZONTAL_PLANE", "damage_multiplier": 0.95, "angle": 135, "upswing": 0.25, "animation": "bettercombat:one_handed_swipe_horizontal_right", "swing_sound": {"id": "bettercombat:staff_slash"}},
+                {"hitbox": "HORIZONTAL_PLANE", "damage_multiplier": 1.0, "angle": 135, "upswing": 0.25, "animation": "bettercombat:one_handed_slash_horizontal_left", "swing_sound": {"id": "bettercombat:staff_slash", "pitch": 1.1}},
+                {"hitbox": "FORWARD_BOX", "damage_multiplier": 1.2, "angle": 100, "upswing": 0.28, "animation": "bettercombat:one_handed_stab", "swing_sound": {"id": "bettercombat:staff_slash", "pitch": 1.25}},
+            ],
+        }
+    },
+    "druid_staff": {
+        "attributes": {
+            "attack_range": 3.5,
+            "two_handed": True,
+            "category": "staff",
+            "attacks": [
+                {"hitbox": "HORIZONTAL_PLANE", "damage_multiplier": 0.95, "angle": 150, "upswing": 0.25, "animation": "bettercombat:two_handed_slash_horizontal_right", "swing_sound": {"id": "bettercombat:staff_slash", "pitch": 0.95}},
+                {"hitbox": "HORIZONTAL_PLANE", "damage_multiplier": 1.05, "angle": 150, "upswing": 0.25, "animation": "bettercombat:two_handed_slash_horizontal_left", "swing_sound": {"id": "bettercombat:staff_slash", "pitch": 1.05}},
+                {"hitbox": "VERTICAL_PLANE", "damage_multiplier": 1.2, "angle": 120, "upswing": 0.3, "animation": "bettercombat:two_handed_slam", "swing_sound": {"id": "bettercombat:staff_slash", "pitch": 0.85}},
+            ],
+        }
+    },
+    "rogue_dagger": {
+        "attributes": {
+            "attack_range": 2.6,
+            "two_handed": False,
+            "category": "dagger",
+            "attacks": [
+                {"hitbox": "HORIZONTAL_PLANE", "damage_multiplier": 0.95, "angle": 110, "upswing": 0.18, "animation": "bettercombat:one_handed_slash_horizontal_right", "swing_sound": {"id": "bettercombat:dagger_slash"}},
+                {"hitbox": "HORIZONTAL_PLANE", "damage_multiplier": 1.0, "angle": 110, "upswing": 0.18, "animation": "bettercombat:one_handed_slash_horizontal_left", "swing_sound": {"id": "bettercombat:dagger_slash", "pitch": 1.15}},
+                {"hitbox": "FORWARD_BOX", "damage_multiplier": 1.3, "angle": 85, "upswing": 0.2, "animation": "bettercombat:one_handed_stab", "swing_sound": {"id": "bettercombat:dagger_slash", "pitch": 1.25}},
+            ],
+        }
+    },
+}
+
 for hid, name, wsuf, wname, color, passive, desc, wmodel, bc in HEROES:
     sets, resonance, (atype, cd, aname, adesc) = SETS[hid]
     w(f"data/{NS}/{NS}/hero/{hid}.json", {
@@ -159,22 +237,12 @@ for hid, name, wsuf, wname, color, passive, desc, wmodel, bc in HEROES:
     lang[f"hero.{NS}.{hid}.desc"] = desc
     for piece, pname in PIECES:
         iid = f"{hid}_{piece}"
-        dyeable.append(f"{NS}:{iid}")
         lang[f"item.{NS}.{iid}"] = f"{name} {pname}"
-        w(f"assets/{NS}/models/item/{iid}.json", {"parent": f"minecraft:item/leather_{piece}"})
     wid = f"{hid}_{wsuf}"
     lang[f"item.{NS}.{wid}"] = wname
-    if wmodel is None:  # bow: overrides are not inherited from the parent model
-        w(f"assets/{NS}/models/item/{wid}.json", {
-            "parent": "minecraft:item/bow",
-            "overrides": [
-                {"predicate": {"pulling": 1}, "model": "minecraft:item/bow_pulling_0"},
-                {"predicate": {"pulling": 1, "pull": 0.65}, "model": "minecraft:item/bow_pulling_1"},
-                {"predicate": {"pulling": 1, "pull": 0.9}, "model": "minecraft:item/bow_pulling_2"},
-            ]})
-    else:
-        w(f"assets/{NS}/models/item/{wid}.json", wmodel)
-    if bc:
+    if wid in WEAPON_COMBOS:
+        w(f"data/{NS}/weapon_attributes/{wid}.json", WEAPON_COMBOS[wid])
+    elif bc:
         w(f"data/{NS}/weapon_attributes/{wid}.json", {"parent": bc})
 
 for rid, order, trigger, piece, title in REWARDS:
@@ -228,7 +296,5 @@ lang.update({
     f"message.{NS}.codex.new": "Entri Codex baru: %s",
 })
 
-# Dyeable tag is what makes the leather layers render in the hero colour.
-w("data/minecraft/tags/item/dyeable.json", {"replace": False, "values": dyeable})
 w(f"assets/{NS}/lang/en_us.json", lang)
 print("resources generated:", len(HEROES), "heroes,", len(HEROES) * 5, "items")

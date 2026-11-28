@@ -1,0 +1,105 @@
+{
+  "name": "stance_druid",
+  "author": "SevnWorld",
+  "description": "Druid Rootwood Staff serene poise",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 36,
+    "stopTick": 36,
+    "degrees": false,
+    "moves": [
+      {
+        "tick": 0,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -0.6981,
+          "yaw": -0.1396,
+          "roll": 0.1745
+        },
+        "leftArm": {
+          "pitch": -0.384,
+          "yaw": 0.2793,
+          "roll": -0.2443
+        },
+        "rightItem": {
+          "pitch": 0.4538
+        }
+      },
+      {
+        "tick": 9,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -0.6632,
+          "yaw": -0.1396,
+          "roll": 0.1745
+        },
+        "leftArm": {
+          "pitch": -0.4276,
+          "yaw": 0.2793,
+          "roll": -0.2443
+        },
+        "rightItem": {
+          "pitch": 0.4538
+        }
+      },
+      {
+        "tick": 18,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -0.6981,
+          "yaw": -0.1396,
+          "roll": 0.1745
+        },
+        "leftArm": {
+          "pitch": -0.384,
+          "yaw": 0.2793,
+          "roll": -0.2443
+        },
+        "rightItem": {
+          "pitch": 0.4538
+        }
+      },
+      {
+        "tick": 27,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -0.733,
+          "yaw": -0.1396,
+          "roll": 0.1745
+        },
+        "leftArm": {
+          "pitch": -0.3403,
+          "yaw": 0.2793,
+          "roll": -0.2443
+        },
+        "rightItem": {
+          "pitch": 0.4538
+        }
+      },
+      {
+        "tick": 36,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -0.6981,
+          "yaw": -0.1396,
+          "roll": 0.1745
+        },
+        "leftArm": {
+          "pitch": -0.384,
+          "yaw": 0.2793,
+          "roll": -0.2443
+        },
+        "rightItem": {
+          "pitch": 0.4538
+        }
+      }
+    ]
+  }
+}

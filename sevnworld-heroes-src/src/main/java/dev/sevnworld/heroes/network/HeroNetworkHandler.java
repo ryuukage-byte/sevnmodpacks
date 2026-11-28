@@ -39,6 +39,8 @@ public final class HeroNetworkHandler {
                 (p, ctx) -> dev.sevnworld.heroes.client.ClientPayloadHandlers.codexSync(p));
         reg.playToClient(HeroPayloads.OpenCodex.TYPE, HeroPayloads.OpenCodex.STREAM_CODEC,
                 (p, ctx) -> dev.sevnworld.heroes.client.ClientPayloadHandlers.openCodex());
+        reg.playToClient(HeroPayloads.PlayAnimation.TYPE, HeroPayloads.PlayAnimation.STREAM_CODEC,
+                (p, ctx) -> dev.sevnworld.heroes.client.ClientPayloadHandlers.playAnimation(p));
 
         reg.playToServer(HeroPayloads.SelectHero.TYPE, HeroPayloads.SelectHero.STREAM_CODEC,
                 HeroNetworkHandler::onSelectHero);
@@ -81,6 +83,12 @@ public final class HeroNetworkHandler {
         player.getData(ModAttachments.COOLDOWNS).forEach((hero, readyAt) -> {
             if (readyAt > now) sendCooldown(player, hero, (int) (readyAt - now));
         });
+    }
+
+    /** Broadcasts a one-shot ability/action animation to the casting player and everyone tracking them. */
+    public static void broadcastAnimation(ServerPlayer source, ResourceLocation animation, float speed) {
+        PacketDistributor.sendToPlayersTrackingEntityAndSelf(
+                source, new HeroPayloads.PlayAnimation(source.getId(), animation, speed));
     }
 
     private HeroNetworkHandler() {}

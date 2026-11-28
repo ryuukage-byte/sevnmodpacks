@@ -1,0 +1,105 @@
+{
+  "name": "stance_mage",
+  "author": "SevnWorld",
+  "description": "Mage Arcane Staff channeling stance",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 32,
+    "stopTick": 32,
+    "degrees": false,
+    "moves": [
+      {
+        "tick": 0,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -0.8378,
+          "yaw": -0.1745,
+          "roll": 0.2094
+        },
+        "leftArm": {
+          "pitch": -0.9076,
+          "yaw": 0.3142,
+          "roll": -0.384
+        },
+        "rightItem": {
+          "pitch": 0.5934
+        }
+      },
+      {
+        "tick": 8,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -0.7994,
+          "yaw": -0.1745,
+          "roll": 0.2094
+        },
+        "leftArm": {
+          "pitch": -0.9687,
+          "yaw": 0.3142,
+          "roll": -0.384
+        },
+        "rightItem": {
+          "pitch": 0.5934
+        }
+      },
+      {
+        "tick": 16,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -0.8378,
+          "yaw": -0.1745,
+          "roll": 0.2094
+        },
+        "leftArm": {
+          "pitch": -0.9076,
+          "yaw": 0.3142,
+          "roll": -0.384
+        },
+        "rightItem": {
+          "pitch": 0.5934
+        }
+      },
+      {
+        "tick": 24,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -0.8762,
+          "yaw": -0.1745,
+          "roll": 0.2094
+        },
+        "leftArm": {
+          "pitch": -0.8465,
+          "yaw": 0.3142,
+          "roll": -0.384
+        },
+        "rightItem": {
+          "pitch": 0.5934
+        }
+      },
+      {
+        "tick": 32,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -0.8378,
+          "yaw": -0.1745,
+          "roll": 0.2094
+        },
+        "leftArm": {
+          "pitch": -0.9076,
+          "yaw": 0.3142,
+          "roll": -0.384
+        },
+        "rightItem": {
+          "pitch": 0.5934
+        }
+      }
+    ]
+  }
+}

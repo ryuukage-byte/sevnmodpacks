@@ -63,12 +63,15 @@ public final class HeroAbilities {
     private static boolean bulwark(ServerPlayer p, ItemStack weapon, double power) {
         p.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, ticks(120, power), 1));
         p.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, ticks(80, power), 0));
-        for (LivingEntity e : enemies(p, 4.0)) {
-            e.knockback(1.2 * power, p.getX() - e.getX(), p.getZ() - e.getZ());
+        for (LivingEntity e : enemies(p, 4.5)) {
+            e.knockback(1.25 * power, p.getX() - e.getX(), p.getZ() - e.getZ());
             e.hurtMarked = true;
         }
-        ring(p, ParticleTypes.CRIT, 3.0);
+        ring(p, ParticleTypes.END_ROD, 2.2, 0.9);
+        ring(p, ParticleTypes.CRIT, 3.6, 0.4);
+        ring(p, ParticleTypes.SOUL_FIRE_FLAME, 3.0, 0.2);
         sound(p, SoundEvents.SHIELD_BLOCK, 0.8f);
+        sound(p, SoundEvents.BELL_RESONATE, 1.3f);
         return true;
     }
 
@@ -85,15 +88,21 @@ public final class HeroAbilities {
         Vec3 stop = hit != null ? hit.getLocation() : end;
 
         ServerLevel level = p.serverLevel();
+        ring(p, ParticleTypes.PORTAL, 1.8, 0.2);
+        ring(p, ParticleTypes.WITCH, 2.4, 0.15);
         double length = eye.distanceTo(stop);
-        for (double d = 1.0; d < length; d += 0.5) {
+        for (double d = 1.0; d < length; d += 0.4) {
             Vec3 at = eye.add(look.scale(d));
-            level.sendParticles(ParticleTypes.WITCH, at.x, at.y, at.z, 1, 0, 0, 0, 0);
+            level.sendParticles(ParticleTypes.WITCH, at.x, at.y, at.z, 1, 0.05, 0.05, 0.05, 0);
+            if (((int) (d * 2.5)) % 2 == 0) {
+                level.sendParticles(ParticleTypes.END_ROD, at.x, at.y, at.z, 1, 0, 0, 0, 0);
+            }
         }
         if (hit != null) {
             Entity target = hit.getEntity();
             target.hurt(p.damageSources().indirectMagic(p, p), (float) (8.0 * power));
-            level.sendParticles(ParticleTypes.ENCHANTED_HIT, stop.x, stop.y, stop.z, 16, 0.3, 0.3, 0.3, 0.2);
+            level.sendParticles(ParticleTypes.ENCHANTED_HIT, stop.x, stop.y, stop.z, 24, 0.4, 0.4, 0.4, 0.25);
+            level.sendParticles(ParticleTypes.WITCH, stop.x, stop.y, stop.z, 18, 0.5, 0.5, 0.5, 0.1);
         }
         sound(p, SoundEvents.EVOKER_CAST_SPELL, 1.4f);
         return true;
@@ -107,7 +116,8 @@ public final class HeroAbilities {
         p.fallDistance = 0.0f;
         p.addEffect(new MobEffectInstance(MobEffects.INVISIBILITY, ticks(60, power), 0, false, false, true));
         p.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, ticks(60, power), 1, false, false, true));
-        p.serverLevel().sendParticles(ParticleTypes.LARGE_SMOKE, p.getX(), p.getY() + 1.0, p.getZ(), 20, 0.3, 0.5, 0.3, 0.02);
+        p.serverLevel().sendParticles(ParticleTypes.LARGE_SMOKE, p.getX(), p.getY() + 1.0, p.getZ(), 24, 0.35, 0.5, 0.35, 0.03);
+        p.serverLevel().sendParticles(ParticleTypes.PORTAL, p.getX(), p.getY() + 0.9, p.getZ(), 20, 0.4, 0.5, 0.4, 0.15);
         sound(p, SoundEvents.ENDERMAN_TELEPORT, 1.4f);
         return true;
     }
@@ -122,6 +132,10 @@ public final class HeroAbilities {
             arrow.shootFromRotation(p, p.getXRot(), p.getYRot() + i * 6.0f, 0.0f, 3.0f, 1.0f);
             p.level().addFreshEntity(arrow);
         }
+        Vec3 fwd = p.getViewVector(1.0f);
+        p.serverLevel().sendParticles(ParticleTypes.SWEEP_ATTACK,
+                p.getX() + fwd.x * 1.4, p.getY() + 1.3 + fwd.y * 1.0, p.getZ() + fwd.z * 1.4, 1, 0, 0, 0, 0);
+        ring(p, ParticleTypes.HAPPY_VILLAGER, 2.0, 1.1);
         sound(p, SoundEvents.ARROW_SHOOT, 0.9f);
         return true;
     }
@@ -135,8 +149,11 @@ public final class HeroAbilities {
             e.hurt(p.damageSources().indirectMagic(p, p), (float) ((undead ? 6.0 : 3.0) * power));
             if (undead) e.igniteForSeconds(3.0f);
         }
-        ring(p, ParticleTypes.END_ROD, radius);
+        ring(p, ParticleTypes.END_ROD, radius, 0.25);
+        ring(p, ParticleTypes.WAX_ON, radius * 0.55, 0.35);
+        ring(p, ParticleTypes.FLAME, 2.5, 0.2);
         sound(p, SoundEvents.BEACON_POWER_SELECT, 1.2f);
+        sound(p, SoundEvents.MACE_SMASH_GROUND, 0.9f);
         return true;
     }
 
@@ -152,7 +169,9 @@ public final class HeroAbilities {
         p.addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, duration, 0));
         p.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, duration, 0));
         p.addEffect(new MobEffectInstance(MobEffects.DIG_SPEED, duration, 0));
-        p.serverLevel().sendParticles(ParticleTypes.ANGRY_VILLAGER, p.getX(), p.getY() + 1.8, p.getZ(), 6, 0.4, 0.3, 0.4, 0);
+        ring(p, ParticleTypes.FLAME, 2.4, 0.35);
+        ring(p, ParticleTypes.DAMAGE_INDICATOR, 2.8, 0.9);
+        p.serverLevel().sendParticles(ParticleTypes.ANGRY_VILLAGER, p.getX(), p.getY() + 1.8, p.getZ(), 8, 0.5, 0.3, 0.5, 0);
         sound(p, SoundEvents.RAVAGER_ROAR, 1.2f);
         return true;
     }
@@ -164,12 +183,14 @@ public final class HeroAbilities {
         for (LivingEntity e : enemies(p, radius)) {
             e.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, duration, 3), p);
             e.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, duration, 0), p);
-            p.serverLevel().sendParticles(ParticleTypes.HAPPY_VILLAGER, e.getX(), e.getY() + 0.3, e.getZ(), 8, 0.4, 0.2, 0.4, 0);
+            p.serverLevel().sendParticles(ParticleTypes.HAPPY_VILLAGER, e.getX(), e.getY() + 0.3, e.getZ(), 10, 0.4, 0.3, 0.4, 0);
         }
         for (Player ally : allies(p, radius)) {
             ally.addEffect(new MobEffectInstance(MobEffects.REGENERATION, ticks(100, power), 1));
         }
-        ring(p, ParticleTypes.SPORE_BLOSSOM_AIR, radius);
+        ring(p, ParticleTypes.SPORE_BLOSSOM_AIR, radius, 0.4);
+        ring(p, ParticleTypes.CHERRY_LEAVES, radius * 0.65, 1.2);
+        ring(p, ParticleTypes.HAPPY_VILLAGER, 2.8, 0.3);
         sound(p, SoundEvents.MOSS_PLACE, 0.8f);
         return true;
     }
@@ -190,12 +211,12 @@ public final class HeroAbilities {
                 e -> e.isAlive() && !e.isSpectator() && e.distanceToSqr(p) <= radius * radius);
     }
 
-    private static void ring(ServerPlayer p, ParticleOptions particle, double radius) {
+    private static void ring(ServerPlayer p, ParticleOptions particle, double radius, double yOffset) {
         ServerLevel level = p.serverLevel();
-        for (int i = 0; i < 32; i++) {
-            double a = Math.PI * 2 * i / 32;
-            level.sendParticles(particle, p.getX() + Math.cos(a) * radius, p.getY() + 0.2, p.getZ() + Math.sin(a) * radius,
-                    1, 0, 0.1, 0, 0);
+        for (int i = 0; i < 36; i++) {
+            double a = Math.PI * 2 * i / 36;
+            level.sendParticles(particle, p.getX() + Math.cos(a) * radius, p.getY() + yOffset, p.getZ() + Math.sin(a) * radius,
+                    1, 0.04, 0.1, 0.04, 0.01);
         }
     }
 

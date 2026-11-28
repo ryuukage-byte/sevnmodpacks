@@ -54,7 +54,10 @@ public final class HeroCommands {
                         .executes(HeroCommands::listRewards)
                         .then(Commands.literal("reset").requires(s -> s.hasPermission(2))
                                 .then(Commands.argument("players", EntityArgument.players())
-                                        .executes(HeroCommands::resetRewards)))));
+                                        .executes(HeroCommands::resetRewards))))
+                .then(Commands.literal("kit").requires(s -> s.hasPermission(2))
+                        .then(Commands.argument("hero", ResourceLocationArgument.id()).suggests(HEROES)
+                                .executes(HeroCommands::giveKit))));
     }
 
     private static int open(CommandContext<CommandSourceStack> ctx) throws CommandSyntaxException {
@@ -124,6 +127,34 @@ public final class HeroCommands {
         ctx.getSource().sendSuccess(() -> Component.translatable("message.sevnworld_heroes.rewards.reset",
                 players.size()), true);
         return players.size();
+    }
+
+    private static int giveKit(CommandContext<CommandSourceStack> ctx) throws CommandSyntaxException {
+        ServerPlayer player = ctx.getSource().getPlayerOrException();
+        ResourceLocation id = ResourceLocationArgument.getId(ctx, "hero");
+        var items = dev.sevnworld.heroes.registry.LegendaryItemRegistry.byHero().get(id.getPath());
+        if (items == null || items.size() < 5) return fail(ctx, "message.sevnworld_heroes.unknown");
+        net.minecraft.world.entity.EquipmentSlot[] slots = {
+                net.minecraft.world.entity.EquipmentSlot.HEAD,
+                net.minecraft.world.entity.EquipmentSlot.CHEST,
+                net.minecraft.world.entity.EquipmentSlot.LEGS,
+                net.minecraft.world.entity.EquipmentSlot.FEET
+        };
+        for (int i = 0; i < 4; i++) {
+            player.setItemSlot(slots[i], new net.minecraft.world.item.ItemStack(items.get(i).get()));
+        }
+        var weaponStack = new net.minecraft.world.item.ItemStack(items.get(4).get());
+        if (!player.getInventory().add(weaponStack)) {
+            player.drop(weaponStack, false);
+        }
+        if (id.getPath().equals("ranger")) {
+            player.getInventory().add(new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.ARROW, 64));
+        }
+        HeroSelectionManager.select(player, id, true);
+        SetBonusHandler.refresh(player, true);
+        ctx.getSource().sendSuccess(() -> Component.literal("Equipped Legendary kit: ")
+                .append(HeroSelectionManager.heroName(id).withStyle(ChatFormatting.GOLD)), true);
+        return 1;
     }
 
     private static int fail(CommandContext<CommandSourceStack> ctx, String key) {

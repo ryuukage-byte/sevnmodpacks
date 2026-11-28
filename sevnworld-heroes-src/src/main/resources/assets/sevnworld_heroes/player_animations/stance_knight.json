@@ -1,0 +1,105 @@
+{
+  "name": "stance_knight",
+  "author": "SevnWorld",
+  "description": "Knight Oathblade noble guard stance",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 32,
+    "stopTick": 32,
+    "degrees": false,
+    "moves": [
+      {
+        "tick": 0,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -0.4538,
+          "yaw": -0.2443,
+          "roll": 0.2094
+        },
+        "leftArm": {
+          "pitch": -0.5585,
+          "yaw": 0.4538,
+          "roll": -0.1396
+        },
+        "rightItem": {
+          "pitch": -0.1396
+        }
+      },
+      {
+        "tick": 8,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -0.4224,
+          "yaw": -0.2443,
+          "roll": 0.2094
+        },
+        "leftArm": {
+          "pitch": -0.5323,
+          "yaw": 0.4538,
+          "roll": -0.1396
+        },
+        "rightItem": {
+          "pitch": -0.1396
+        }
+      },
+      {
+        "tick": 16,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -0.4538,
+          "yaw": -0.2443,
+          "roll": 0.2094
+        },
+        "leftArm": {
+          "pitch": -0.5585,
+          "yaw": 0.4538,
+          "roll": -0.1396
+        },
+        "rightItem": {
+          "pitch": -0.1396
+        }
+      },
+      {
+        "tick": 24,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -0.4852,
+          "yaw": -0.2443,
+          "roll": 0.2094
+        },
+        "leftArm": {
+          "pitch": -0.5847,
+          "yaw": 0.4538,
+          "roll": -0.1396
+        },
+        "rightItem": {
+          "pitch": -0.1396
+        }
+      },
+      {
+        "tick": 32,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -0.4538,
+          "yaw": -0.2443,
+          "roll": 0.2094
+        },
+        "leftArm": {
+          "pitch": -0.5585,
+          "yaw": 0.4538,
+          "roll": -0.1396
+        },
+        "rightItem": {
+          "pitch": -0.1396
+        }
+      }
+    ]
+  }
+}

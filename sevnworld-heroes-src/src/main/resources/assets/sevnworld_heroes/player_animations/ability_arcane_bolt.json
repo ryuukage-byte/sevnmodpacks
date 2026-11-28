@@ -1,0 +1,97 @@
+{
+  "name": "ability_arcane_bolt",
+  "author": "SevnWorld",
+  "description": "Mage Arcane Bolt spell thrust",
+  "emote": {
+    "isLoop": "false",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 14,
+    "stopTick": 16,
+    "degrees": false,
+    "moves": [
+      {
+        "tick": 0,
+        "easing": "EASEINQUAD",
+        "turn": 0,
+        "torso": {
+          "pitch": -0.1396,
+          "yaw": -0.4189
+        },
+        "rightArm": {
+          "pitch": -1.2566,
+          "yaw": -0.4887,
+          "roll": 0.4189
+        },
+        "leftArm": {
+          "pitch": -1.0123,
+          "yaw": 0.3142,
+          "roll": -0.3491
+        }
+      },
+      {
+        "tick": 4,
+        "easing": "EASEOUTEXPO",
+        "turn": 0,
+        "torso": {
+          "pitch": 0.2094,
+          "yaw": 0.3491,
+          "y": -0.4
+        },
+        "head": {
+          "pitch": -0.0698,
+          "yaw": -0.2443
+        },
+        "rightArm": {
+          "pitch": -1.6406,
+          "yaw": 0.1745,
+          "roll": 0.0698
+        },
+        "leftArm": {
+          "pitch": -1.5359,
+          "yaw": -0.1396,
+          "roll": -0.1745
+        },
+        "rightItem": {
+          "pitch": 0.9599
+        }
+      },
+      {
+        "tick": 10,
+        "easing": "EASEOUTSINE",
+        "turn": 0,
+        "torso": {
+          "pitch": 0.1396,
+          "yaw": 0.2094
+        },
+        "rightArm": {
+          "pitch": -1.501,
+          "yaw": 0.1047,
+          "roll": 0.1047
+        },
+        "leftArm": {
+          "pitch": -1.3614,
+          "yaw": -0.0698,
+          "roll": -0.2443
+        }
+      },
+      {
+        "tick": 14,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "torso": {
+          "pitch": 0.0349,
+          "yaw": 0.0
+        },
+        "rightArm": {
+          "pitch": -0.7679,
+          "roll": 0.1745
+        },
+        "leftArm": {
+          "pitch": -0.7679,
+          "roll": -0.2443
+        }
+      }
+    ]
+  }
+}

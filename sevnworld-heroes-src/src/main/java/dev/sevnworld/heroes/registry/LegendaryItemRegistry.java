@@ -2,6 +2,7 @@ package dev.sevnworld.heroes.registry;
 
 import dev.sevnworld.heroes.SevnHeroes;
 import dev.sevnworld.heroes.hero.HeroCatalog;
+import dev.sevnworld.heroes.item.HeroArmorItem;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.EnumMap;
@@ -9,7 +10,6 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import net.minecraft.core.Holder;
-import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.sounds.SoundEvents;
@@ -24,7 +24,6 @@ import net.minecraft.world.item.Rarity;
 import net.minecraft.world.item.SwordItem;
 import net.minecraft.world.item.Tier;
 import net.minecraft.world.item.Tiers;
-import net.minecraft.world.item.component.DyedItemColor;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredItem;
@@ -32,11 +31,8 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 
 /**
  * Registers the 35 Legendary Equipment items (7 heroes x 4 armor + 1 signature weapon) from
- * {@link HeroCatalog}. No recipes exist for them: they only enter the world through rewards
- * (phase 5) or the creative tab.
- *
- * <p>Placeholder visuals until real textures exist: armor reuses the leather layers dyed in the
- * hero colour (works for both the worn model and the icon), weapons reuse vanilla models.
+ * {@link HeroCatalog}. Each hero has its own dedicated {@link ArmorMaterial}, custom 3D armor
+ * model/textures, and thick 3D sculpted weapon model.
  */
 public final class LegendaryItemRegistry {
     public static final DeferredRegister<ArmorMaterial> ARMOR_MATERIALS =
@@ -58,10 +54,9 @@ public final class LegendaryItemRegistry {
             for (int i = 0; i < TYPES.length; i++) {
                 String piece = HeroCatalog.ARMOR_PIECES.get(i);
                 ArmorItem.Type type = TYPES[i];
-                DeferredItem<ArmorItem> item = ITEMS.register(hero.id() + "_" + piece, () -> new ArmorItem(material, type,
-                        legendary(hero, piece)
-                                .durability(type.getDurability(37))
-                                .component(DataComponents.DYED_COLOR, new DyedItemColor(hero.color(), false))));
+                DeferredItem<ArmorItem> item = ITEMS.register(hero.id() + "_" + piece,
+                        () -> new HeroArmorItem(hero.id(), material, type,
+                                legendary(hero, piece).durability(type.getDurability(37))));
                 set.add(item);
                 ARMOR.add(item);
             }
@@ -72,7 +67,7 @@ public final class LegendaryItemRegistry {
     }
 
     private static Holder<ArmorMaterial> registerMaterial(String heroId) {
-        // Netherite-level protection; hero identity comes from set bonuses, not raw stats.
+        // Netherite-level protection; hero identity comes from set bonuses and custom 3D armor.
         DeferredHolder<ArmorMaterial, ArmorMaterial> holder = ARMOR_MATERIALS.register(heroId, () -> {
             EnumMap<ArmorItem.Type, Integer> defense = new EnumMap<>(ArmorItem.Type.class);
             defense.put(ArmorItem.Type.HELMET, 3);
@@ -80,11 +75,10 @@ public final class LegendaryItemRegistry {
             defense.put(ArmorItem.Type.LEGGINGS, 6);
             defense.put(ArmorItem.Type.BOOTS, 3);
             defense.put(ArmorItem.Type.BODY, 11);
-            ResourceLocation leather = ResourceLocation.withDefaultNamespace("leather");
+            ResourceLocation armorTex = SevnHeroes.id(heroId);
             return new ArmorMaterial(defense, 15, SoundEvents.ARMOR_EQUIP_NETHERITE,
                     () -> Ingredient.of(Items.NETHERITE_INGOT),
-                    List.of(new ArmorMaterial.Layer(leather, "", true),
-                            new ArmorMaterial.Layer(leather, "_overlay", false)),
+                    List.of(new ArmorMaterial.Layer(armorTex)),
                     3.0f, 0.1f);
         });
         return holder;

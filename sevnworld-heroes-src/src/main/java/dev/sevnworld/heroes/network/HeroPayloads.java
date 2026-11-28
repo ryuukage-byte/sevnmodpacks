@@ -142,5 +142,17 @@ public final class HeroPayloads {
         @Override public Type<? extends CustomPacketPayload> type() { return TYPE; }
     }
 
+    /** S2C: play a one-shot PlayerAnimator animation on a player (broadcast to trackers + self). */
+    public record PlayAnimation(int entityId, ResourceLocation animation, float speed) implements CustomPacketPayload {
+        public static final Type<PlayAnimation> TYPE = new Type<>(SevnHeroes.id("play_animation"));
+        public static final StreamCodec<ByteBuf, PlayAnimation> STREAM_CODEC = StreamCodec.composite(
+                ByteBufCodecs.VAR_INT, PlayAnimation::entityId,
+                ResourceLocation.STREAM_CODEC, PlayAnimation::animation,
+                ByteBufCodecs.FLOAT, PlayAnimation::speed,
+                PlayAnimation::new);
+
+        @Override public Type<? extends CustomPacketPayload> type() { return TYPE; }
+    }
+
     private HeroPayloads() {}
 }

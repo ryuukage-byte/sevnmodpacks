@@ -38,5 +38,13 @@ public final class ClientPayloadHandlers {
         Minecraft.getInstance().setScreen(new CodexScreen());
     }
 
+    public static void playAnimation(HeroPayloads.PlayAnimation payload) {
+        Minecraft mc = Minecraft.getInstance();
+        if (mc.level == null) return;
+        if (mc.level.getEntity(payload.entityId()) instanceof net.minecraft.client.player.AbstractClientPlayer player) {
+            dev.sevnworld.heroes.client.anim.HeroAnimationBridge.playAbility(player, payload.animation(), payload.speed());
+        }
+    }
+
     private ClientPayloadHandlers() {}
 }

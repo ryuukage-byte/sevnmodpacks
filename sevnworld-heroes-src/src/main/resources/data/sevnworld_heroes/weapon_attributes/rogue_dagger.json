@@ -1,3 +1,41 @@
 {
-  "parent": "bettercombat:dagger"
+  "attributes": {
+    "attack_range": 2.6,
+    "two_handed": false,
+    "category": "dagger",
+    "attacks": [
+      {
+        "hitbox": "HORIZONTAL_PLANE",
+        "damage_multiplier": 0.95,
+        "angle": 110,
+        "upswing": 0.18,
+        "animation": "bettercombat:one_handed_slash_horizontal_right",
+        "swing_sound": {
+          "id": "bettercombat:dagger_slash"
+        }
+      },
+      {
+        "hitbox": "HORIZONTAL_PLANE",
+        "damage_multiplier": 1.0,
+        "angle": 110,
+        "upswing": 0.18,
+        "animation": "bettercombat:one_handed_slash_horizontal_left",
+        "swing_sound": {
+          "id": "bettercombat:dagger_slash",
+          "pitch": 1.15
+        }
+      },
+      {
+        "hitbox": "FORWARD_BOX",
+        "damage_multiplier": 1.3,
+        "angle": 85,
+        "upswing": 0.2,
+        "animation": "bettercombat:one_handed_stab",
+        "swing_sound": {
+          "id": "bettercombat:dagger_slash",
+          "pitch": 1.25
+        }
+      }
+    ]
+  }
 }

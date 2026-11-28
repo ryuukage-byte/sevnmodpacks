@@ -1,6 +1,9 @@
 package dev.sevnworld.heroes.client;
 
 import dev.sevnworld.heroes.SevnHeroes;
+import dev.sevnworld.heroes.client.anim.HeroAnimationBridge;
+import dev.sevnworld.heroes.client.anim.HeroAnimationController;
+import dev.sevnworld.heroes.client.armor.HeroArmorModels;
 import dev.sevnworld.heroes.network.HeroPayloads;
 import dev.sevnworld.heroes.registry.LegendaryItemRegistry;
 import dev.sevnworld.heroes.registry.ModComponents;
@@ -11,16 +14,13 @@ import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.client.renderer.item.ItemProperties;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.util.FastColor;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.item.BowItem;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.item.component.DyedItemColor;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
-import net.neoforged.neoforge.client.event.RegisterColorHandlersEvent;
 import net.neoforged.neoforge.client.event.RegisterGuiLayersEvent;
 import net.neoforged.neoforge.client.event.RegisterKeyMappingsEvent;
 import net.neoforged.neoforge.client.gui.VanillaGuiLayers;
@@ -32,8 +32,9 @@ import net.neoforged.neoforge.event.entity.player.ItemTooltipEvent;
 public final class SevnHeroesClient {
 
     public SevnHeroesClient(IEventBus modBus) {
-        modBus.addListener(SevnHeroesClient::itemColors);
         modBus.addListener(SevnHeroesClient::setup);
+        modBus.addListener(HeroArmorModels::registerLayerDefinitions);
+        modBus.addListener(HeroArmorModels::registerClientExtensions);
         modBus.addListener((RegisterKeyMappingsEvent e) -> { e.register(AbilityHud.KEY); e.register(AbilityHud.CODEX_KEY); });
         modBus.addListener((RegisterGuiLayersEvent e) ->
                 e.registerAbove(VanillaGuiLayers.HOTBAR, SevnHeroes.id("ability_hud"), AbilityHud::render));
@@ -41,25 +42,22 @@ public final class SevnHeroesClient {
                 e.register(dev.sevnworld.heroes.registry.ModMenus.LEGENDARY_FORGE.get(), LegendaryForgeScreen::new));
         NeoForge.EVENT_BUS.addListener(SevnHeroesClient::tooltip);
         NeoForge.EVENT_BUS.addListener(AbilityHud::onClientTick);
+        NeoForge.EVENT_BUS.addListener(HeroAnimationController::onClientTick);
     }
 
-    /** Tints the leather-based placeholder armor icons with the hero colour (layer 0 only). */
-    private static void itemColors(RegisterColorHandlersEvent.Item event) {
-        Item[] armor = LegendaryItemRegistry.armor().stream().map(h -> (Item) h.get()).toArray(Item[]::new);
-        event.register((stack, tint) -> tint == 0
-                ? FastColor.ARGB32.opaque(DyedItemColor.getOrDefault(stack, 0xFFFFFF)) : -1, armor);
-    }
-
-    /** Bow draw animation: vanilla only registers these predicates for minecraft:bow. */
+    /** Bow draw animation predicates + PlayerAnimator layer registration. */
     private static void setup(FMLClientSetupEvent event) {
-        event.enqueueWork(() -> LegendaryItemRegistry.all().stream().map(h -> (Item) h.get())
-                .filter(i -> i instanceof BowItem).forEach(bow -> {
-                    ItemProperties.register(bow, ResourceLocation.withDefaultNamespace("pull"), (stack, level, entity, seed) ->
-                            entity == null || entity.getUseItem() != stack ? 0.0F
-                                    : (stack.getUseDuration(entity) - entity.getUseItemRemainingTicks()) / 20.0F);
-                    ItemProperties.register(bow, ResourceLocation.withDefaultNamespace("pulling"), (stack, level, entity, seed) ->
-                            entity != null && entity.isUsingItem() && entity.getUseItem() == stack ? 1.0F : 0.0F);
-                }));
+        event.enqueueWork(() -> {
+            HeroAnimationBridge.registerLayers();
+            LegendaryItemRegistry.all().stream().map(h -> (Item) h.get())
+                    .filter(i -> i instanceof BowItem).forEach(bow -> {
+                        ItemProperties.register(bow, ResourceLocation.withDefaultNamespace("pull"), (stack, level, entity, seed) ->
+                                entity == null || entity.getUseItem() != stack ? 0.0F
+                                        : (stack.getUseDuration(entity) - entity.getUseItemRemainingTicks()) / 20.0F);
+                        ItemProperties.register(bow, ResourceLocation.withDefaultNamespace("pulling"), (stack, level, entity, seed) ->
+                                entity != null && entity.isUsingItem() && entity.getUseItem() == stack ? 1.0F : 0.0F);
+                    });
+        });
     }
 
     private static void tooltip(ItemTooltipEvent event) {

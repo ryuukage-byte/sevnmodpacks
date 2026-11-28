@@ -1,0 +1,90 @@
+{
+  "name": "move_jump",
+  "author": "SevnWorld",
+  "description": "Athletic jump launch",
+  "emote": {
+    "isLoop": "false",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 10,
+    "stopTick": 12,
+    "degrees": false,
+    "moves": [
+      {
+        "tick": 0,
+        "easing": "EASEOUTQUAD",
+        "turn": 0,
+        "torso": {
+          "pitch": 0.2443,
+          "y": 0.9
+        },
+        "rightArm": {
+          "pitch": 0.3491,
+          "roll": 0.2443
+        },
+        "leftArm": {
+          "pitch": 0.3491,
+          "roll": -0.2443
+        },
+        "rightLeg": {
+          "pitch": -0.2094
+        },
+        "leftLeg": {
+          "pitch": 0.3142
+        }
+      },
+      {
+        "tick": 4,
+        "easing": "EASEOUTCUBIC",
+        "turn": 0,
+        "torso": {
+          "pitch": 0.0698,
+          "y": -0.7
+        },
+        "head": {
+          "pitch": -0.1047
+        },
+        "rightArm": {
+          "pitch": -0.733,
+          "roll": 0.384
+        },
+        "leftArm": {
+          "pitch": -0.5934,
+          "roll": -0.384
+        },
+        "rightLeg": {
+          "pitch": -0.6283
+        },
+        "leftLeg": {
+          "pitch": 0.4189
+        }
+      },
+      {
+        "tick": 10,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "torso": {
+          "pitch": 0.1396,
+          "y": -0.3
+        },
+        "head": {
+          "pitch": -0.0524
+        },
+        "rightArm": {
+          "pitch": -0.4887,
+          "roll": 0.4538
+        },
+        "leftArm": {
+          "pitch": -0.4887,
+          "roll": -0.4538
+        },
+        "rightLeg": {
+          "pitch": -0.4538
+        },
+        "leftLeg": {
+          "pitch": 0.2793
+        }
+      }
+    ]
+  }
+}
