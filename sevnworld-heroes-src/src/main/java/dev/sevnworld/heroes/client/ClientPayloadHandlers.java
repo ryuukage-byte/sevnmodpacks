@@ -28,5 +28,15 @@ public final class ClientPayloadHandlers {
         ClientHeroState.cooldownEnd.put(payload.hero(), mc.level.getGameTime() + payload.ticks());
     }
 
+    public static void codexSync(HeroPayloads.CodexSync payload) {
+        ClientHeroState.discovered = java.util.Set.copyOf(payload.discovered());
+        ClientHeroState.claimed = java.util.Set.copyOf(payload.claimed());
+        ClientHeroState.rewards = payload.rewards();
+    }
+
+    public static void openCodex() {
+        Minecraft.getInstance().setScreen(new CodexScreen());
+    }
+
     private ClientPayloadHandlers() {}
 }

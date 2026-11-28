@@ -37,6 +37,7 @@ public final class HeroEvents {
             HeroPassiveHandler.refresh(player);
             SetBonusHandler.refresh(player, true);
             RewardManager.checkAll(player);
+            dev.sevnworld.heroes.codex.CodexManager.sync(player);
         });
     }
 

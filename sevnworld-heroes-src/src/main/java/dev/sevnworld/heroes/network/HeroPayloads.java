@@ -113,5 +113,34 @@ public final class HeroPayloads {
         @Override public Type<? extends CustomPacketPayload> type() { return TYPE; }
     }
 
+    public record RewardEntry(ResourceLocation id, String piece) {
+        public static final StreamCodec<ByteBuf, RewardEntry> STREAM_CODEC = StreamCodec.composite(
+                ResourceLocation.STREAM_CODEC, RewardEntry::id,
+                ByteBufCodecs.STRING_UTF8, RewardEntry::piece,
+                RewardEntry::new);
+    }
+
+    /** S2C: Codex state. Display only; the server keeps the real record. */
+    public record CodexSync(List<ResourceLocation> discovered, List<ResourceLocation> claimed, List<RewardEntry> rewards)
+            implements CustomPacketPayload {
+        public static final Type<CodexSync> TYPE = new Type<>(SevnHeroes.id("codex_sync"));
+        public static final StreamCodec<ByteBuf, CodexSync> STREAM_CODEC = StreamCodec.composite(
+                ResourceLocation.STREAM_CODEC.apply(ByteBufCodecs.list()), CodexSync::discovered,
+                ResourceLocation.STREAM_CODEC.apply(ByteBufCodecs.list()), CodexSync::claimed,
+                RewardEntry.STREAM_CODEC.apply(ByteBufCodecs.list()), CodexSync::rewards,
+                CodexSync::new);
+
+        @Override public Type<? extends CustomPacketPayload> type() { return TYPE; }
+    }
+
+    /** S2C: open the Codex (from /hero codex). */
+    public record OpenCodex() implements CustomPacketPayload {
+        public static final OpenCodex INSTANCE = new OpenCodex();
+        public static final Type<OpenCodex> TYPE = new Type<>(SevnHeroes.id("open_codex"));
+        public static final StreamCodec<ByteBuf, OpenCodex> STREAM_CODEC = StreamCodec.unit(INSTANCE);
+
+        @Override public Type<? extends CustomPacketPayload> type() { return TYPE; }
+    }
+
     private HeroPayloads() {}
 }

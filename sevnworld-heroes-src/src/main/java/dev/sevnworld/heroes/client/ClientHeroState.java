@@ -14,6 +14,10 @@ public final class ClientHeroState {
     /** hero -> client game time when its ability is ready. */
     static final Map<ResourceLocation, Long> cooldownEnd = new HashMap<>();
 
+    static java.util.Set<ResourceLocation> discovered = java.util.Set.of();
+    static java.util.Set<ResourceLocation> claimed = java.util.Set.of();
+    static List<HeroPayloads.RewardEntry> rewards = List.of();
+
     public static List<HeroPayloads.HeroSummary> heroes() { return heroes; }
     public static Optional<ResourceLocation> current() { return current; }
 

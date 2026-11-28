@@ -34,7 +34,7 @@ public final class SevnHeroesClient {
     public SevnHeroesClient(IEventBus modBus) {
         modBus.addListener(SevnHeroesClient::itemColors);
         modBus.addListener(SevnHeroesClient::setup);
-        modBus.addListener((RegisterKeyMappingsEvent e) -> e.register(AbilityHud.KEY));
+        modBus.addListener((RegisterKeyMappingsEvent e) -> { e.register(AbilityHud.KEY); e.register(AbilityHud.CODEX_KEY); });
         modBus.addListener((RegisterGuiLayersEvent e) ->
                 e.registerAbove(VanillaGuiLayers.HOTBAR, SevnHeroes.id("ability_hud"), AbilityHud::render));
         modBus.addListener((net.neoforged.neoforge.client.event.RegisterMenuScreensEvent e) ->

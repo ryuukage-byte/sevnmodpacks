@@ -22,6 +22,7 @@ import net.neoforged.neoforge.event.RegisterCommandsEvent;
  * /hero select &lt;hero&gt;          choose once
  * /hero set &lt;players&gt; &lt;hero&gt;  admin: force a hero
  * /hero reset &lt;players&gt;       admin: clear the choice so they can choose again
+ * /hero codex                 open the Legendary Codex
  * /hero rewards               list guaranteed rewards and which are claimed
  * /hero rewards reset &lt;players&gt; admin: forget claims (for testing)
  */
@@ -44,6 +45,11 @@ public final class HeroCommands {
                 .then(Commands.literal("reset").requires(s -> s.hasPermission(2))
                         .then(Commands.argument("players", EntityArgument.players())
                                 .executes(HeroCommands::adminReset)))
+                .then(Commands.literal("codex").executes(ctx -> {
+                    net.neoforged.neoforge.network.PacketDistributor.sendToPlayer(ctx.getSource().getPlayerOrException(),
+                            dev.sevnworld.heroes.network.HeroPayloads.OpenCodex.INSTANCE);
+                    return 1;
+                }))
                 .then(Commands.literal("rewards")
                         .executes(HeroCommands::listRewards)
                         .then(Commands.literal("reset").requires(s -> s.hasPermission(2))

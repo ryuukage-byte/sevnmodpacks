@@ -16,14 +16,20 @@ import net.neoforged.neoforge.client.settings.KeyConflictContext;
 import net.neoforged.neoforge.network.PacketDistributor;
 import org.lwjgl.glfw.GLFW;
 
-/** Ability key (default N) and the small "ability ready / 12s" text next to the hotbar. */
+/** Ability key (default N), Codex key (default O) and the small "ability ready / 12s" text next to the hotbar. */
 public final class AbilityHud {
 
     public static final KeyMapping KEY = new KeyMapping("key.sevnworld_heroes.ability", KeyConflictContext.IN_GAME,
             InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_N, "key.categories.sevnworld_heroes");
 
+    public static final KeyMapping CODEX_KEY = new KeyMapping("key.sevnworld_heroes.codex", KeyConflictContext.IN_GAME,
+            InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_O, "key.categories.sevnworld_heroes");
+
     static void onClientTick(ClientTickEvent.Post event) {
         Minecraft mc = Minecraft.getInstance();
+        while (CODEX_KEY.consumeClick()) {
+            if (mc.player != null && mc.screen == null) mc.setScreen(new CodexScreen());
+        }
         while (KEY.consumeClick()) {
             if (mc.player != null && mc.screen == null) PacketDistributor.sendToServer(HeroPayloads.UseAbility.INSTANCE);
         }

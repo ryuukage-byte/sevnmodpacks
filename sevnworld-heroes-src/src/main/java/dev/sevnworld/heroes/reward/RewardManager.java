@@ -86,6 +86,7 @@ public final class RewardManager {
                 player.getDisplayName(), shown).withStyle(ChatFormatting.GRAY);
         player.server.getPlayerList().getPlayers().stream().filter(p -> p != player)
                 .forEach(p -> p.sendSystemMessage(broadcast));
+        dev.sevnworld.heroes.codex.CodexManager.sync(player);
         SevnHeroes.LOG.info("{} claimed reward {} ({})", player.getGameProfile().getName(), rewardId, itemId);
     }
 
@@ -104,6 +105,7 @@ public final class RewardManager {
     /** Resets claims (admin). Already handed-out items stay where they are. */
     public static void resetClaims(ServerPlayer player) {
         player.setData(ModAttachments.HERO_DATA, player.getData(ModAttachments.HERO_DATA).withoutClaims());
+        dev.sevnworld.heroes.codex.CodexManager.sync(player);
     }
 
     /**

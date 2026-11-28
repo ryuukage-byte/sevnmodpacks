@@ -218,6 +218,14 @@ lang.update({
     f"screen.{NS}.forge.not_legendary": "Hanya equipment Legendary.",
     f"screen.{NS}.forge.no_recipe": "Upgrade tier ini belum diatur.",
     f"screen.{NS}.forge.need_levels": "Level XP belum cukup.",
+    f"screen.{NS}.codex.title": "Legendary Codex",
+    f"screen.{NS}.codex.progress": "%s/%s ditemukan",
+    f"screen.{NS}.codex.rewards": "Perjalanan",
+    f"screen.{NS}.codex.unknown": "??? (belum ditemukan)",
+    f"screen.{NS}.codex.resonance": "Resonance:",
+    f"screen.{NS}.codex.rewards_note": "Setiap milestone memberi bagian set hero-mu, sekali per pemain. Item legendary bisa diperdagangkan; entri Codex tetap tercatat.",
+    f"key.{NS}.codex": "Buka Legendary Codex",
+    f"message.{NS}.codex.new": "Entri Codex baru: %s",
 })
 
 # Dyeable tag is what makes the leather layers render in the hero colour.

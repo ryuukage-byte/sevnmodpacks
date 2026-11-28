@@ -8069,6 +8069,10 @@
     "maxWaterDepth": 30,
     "implosionChance": 0.57176787
   },
+  "sevnworld_heroes:legendary_forge": {
+    "maxWaterDepth": 130,
+    "implosionChance": 0.05
+  },
   "simulated:altitude_sensor": {
     "maxWaterDepth": 41,
     "implosionChance": 0.39013878
