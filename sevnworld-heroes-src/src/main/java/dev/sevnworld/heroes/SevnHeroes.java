@@ -19,9 +19,9 @@ import org.slf4j.Logger;
 /**
  * SevnWorld Legendary Heroes.
  *
- * <p>Phases 1-5 of the Legendary Hero System contract: data-driven hero registry, persistent
+ * <p>Phases 1-6 of the Legendary Hero System contract: data-driven hero registry, persistent
  * player data, hero selection with passive bonuses, the 35 Legendary Equipment items, set
- * bonuses with Resonance, signature weapon abilities, and guaranteed single-claim rewards.
+ * bonuses with Resonance, signature weapon abilities, guaranteed single-claim rewards, and Legendary Forge tier upgrades.
  * Everything that changes game state is decided on the logical server.
  */
 @Mod(SevnHeroes.MODID)
@@ -35,6 +35,9 @@ public final class SevnHeroes {
         ModAttachments.REGISTER.register(modBus);
         LegendaryItemRegistry.ARMOR_MATERIALS.register(modBus);
         LegendaryItemRegistry.ITEMS.register(modBus);
+        dev.sevnworld.heroes.registry.ModBlocks.BLOCKS.register(modBus);
+        dev.sevnworld.heroes.registry.ModBlocks.ITEMS.register(modBus);
+        dev.sevnworld.heroes.registry.ModMenus.REGISTER.register(modBus);
         ModCreativeTabs.REGISTER.register(modBus);
 
         modBus.addListener(ModAttributes::attachToPlayers);
@@ -44,6 +47,7 @@ public final class SevnHeroes {
         NeoForge.EVENT_BUS.register(HeroPassiveHandler.class);
         NeoForge.EVENT_BUS.register(dev.sevnworld.heroes.hero.SetBonusHandler.class);
         NeoForge.EVENT_BUS.register(dev.sevnworld.heroes.reward.RewardManager.class);
+        NeoForge.EVENT_BUS.register(dev.sevnworld.heroes.forge.TierStatHandler.class);
         NeoForge.EVENT_BUS.addListener(HeroCommands::register);
     }
 

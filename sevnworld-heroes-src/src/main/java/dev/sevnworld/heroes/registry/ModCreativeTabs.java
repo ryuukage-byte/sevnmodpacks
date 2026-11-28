@@ -15,7 +15,10 @@ public final class ModCreativeTabs {
     public static final Supplier<CreativeModeTab> LEGENDARY = REGISTER.register("legendary", () -> CreativeModeTab.builder()
             .title(Component.translatable("itemGroup.sevnworld_heroes.legendary"))
             .icon(() -> new ItemStack(LegendaryItemRegistry.all().get(4).get()))
-            .displayItems((params, out) -> LegendaryItemRegistry.all().forEach(item -> out.accept(item.get())))
+            .displayItems((params, out) -> {
+                out.accept(ModBlocks.LEGENDARY_FORGE_ITEM.get());
+                LegendaryItemRegistry.all().forEach(item -> out.accept(item.get()));
+            })
             .build());
 
     private ModCreativeTabs() {}

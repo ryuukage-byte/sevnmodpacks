@@ -32,6 +32,9 @@ public final class HeroNetworkHandler {
         reg.playToClient(HeroPayloads.AbilityCooldown.TYPE, HeroPayloads.AbilityCooldown.STREAM_CODEC,
                 (p, ctx) -> dev.sevnworld.heroes.client.ClientPayloadHandlers.abilityCooldown(p));
 
+        reg.playToClient(HeroPayloads.ForgeInfo.TYPE, HeroPayloads.ForgeInfo.STREAM_CODEC,
+                (p, ctx) -> dev.sevnworld.heroes.client.LegendaryForgeScreen.receive(p));
+
         reg.playToServer(HeroPayloads.SelectHero.TYPE, HeroPayloads.SelectHero.STREAM_CODEC,
                 HeroNetworkHandler::onSelectHero);
         reg.playToServer(HeroPayloads.UseAbility.TYPE, HeroPayloads.UseAbility.STREAM_CODEC,

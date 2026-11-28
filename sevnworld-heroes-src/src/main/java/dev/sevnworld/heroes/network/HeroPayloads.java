@@ -96,5 +96,22 @@ public final class HeroPayloads {
         @Override public Type<? extends CustomPacketPayload> type() { return TYPE; }
     }
 
+    /**
+     * S2C: what the open Legendary Forge needs. {@code status} is a LegendaryForgeMenu.Status
+     * ordinal; {@code material} is the required stack (empty if none).
+     */
+    public record ForgeInfo(int containerId, int status, net.minecraft.world.item.ItemStack material, int levels)
+            implements CustomPacketPayload {
+        public static final Type<ForgeInfo> TYPE = new Type<>(SevnHeroes.id("forge_info"));
+        public static final StreamCodec<RegistryFriendlyByteBuf, ForgeInfo> STREAM_CODEC = StreamCodec.composite(
+                ByteBufCodecs.VAR_INT, ForgeInfo::containerId,
+                ByteBufCodecs.VAR_INT, ForgeInfo::status,
+                net.minecraft.world.item.ItemStack.OPTIONAL_STREAM_CODEC, ForgeInfo::material,
+                ByteBufCodecs.VAR_INT, ForgeInfo::levels,
+                ForgeInfo::new);
+
+        @Override public Type<? extends CustomPacketPayload> type() { return TYPE; }
+    }
+
     private HeroPayloads() {}
 }

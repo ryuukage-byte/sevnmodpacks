@@ -114,5 +114,13 @@
   "reward.sevnworld_heroes.into_the_nether": "Menembus Nether",
   "reward.sevnworld_heroes.ocean_monument": "Penguasa Monumen Laut",
   "reward.sevnworld_heroes.wither_slayer": "Penakluk Wither",
-  "reward.sevnworld_heroes.free_the_end": "Pembebas End"
+  "reward.sevnworld_heroes.free_the_end": "Pembebas End",
+  "block.sevnworld_heroes.legendary_forge": "Legendary Forge",
+  "container.sevnworld_heroes.legendary_forge": "Legendary Forge",
+  "screen.sevnworld_heroes.forge.empty": "Taruh equipment Legendary di slot kiri.",
+  "screen.sevnworld_heroes.forge.cost": "Butuh: %sx %s + %s level",
+  "screen.sevnworld_heroes.forge.max": "Sudah Transcendent, tier tertinggi.",
+  "screen.sevnworld_heroes.forge.not_legendary": "Hanya equipment Legendary.",
+  "screen.sevnworld_heroes.forge.no_recipe": "Upgrade tier ini belum diatur.",
+  "screen.sevnworld_heroes.forge.need_levels": "Level XP belum cukup."
 }

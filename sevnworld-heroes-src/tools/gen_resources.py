@@ -181,6 +181,45 @@ for rid, order, trigger, piece, title in REWARDS:
     w(f"data/{NS}/{NS}/reward/{rid}.json", {"order": order, "trigger": trigger, "piece": piece})
     lang[f"reward.{NS}.{rid}"] = title
 
+# Phase 6: Legendary Forge. "tier" is the tier reached; levels are XP levels.
+FORGE_TIERS = [
+    ("awakened", 1, "minecraft:netherite_ingot", 1, 10),
+    ("ascended", 2, "minecraft:nether_star", 1, 20),
+    ("transcendent", 3, "minecraft:echo_shard", 8, 30),
+]
+for name, tier, material, count, levels in FORGE_TIERS:
+    w(f"data/{NS}/{NS}/forge_tier/{name}.json", {"tier": tier, "material": material, "count": count, "levels": levels})
+
+w(f"assets/{NS}/blockstates/legendary_forge.json", {"variants": {"": {"model": f"{NS}:block/legendary_forge"}}})
+w(f"assets/{NS}/models/block/legendary_forge.json", {
+    "parent": "minecraft:block/cube_bottom_top",
+    "textures": {"top": "minecraft:block/smithing_table_top", "side": "minecraft:block/gilded_blackstone",
+                 "bottom": "minecraft:block/polished_blackstone", "particle": "minecraft:block/gilded_blackstone"}})
+w(f"assets/{NS}/models/item/legendary_forge.json", {"parent": f"{NS}:block/legendary_forge"})
+w(f"data/{NS}/loot_table/blocks/legendary_forge.json", {
+    "type": "minecraft:block",
+    "pools": [{"rolls": 1, "entries": [{"type": "minecraft:item", "name": f"{NS}:legendary_forge"}],
+               "conditions": [{"condition": "minecraft:survives_explosion"}]}]})
+w(f"data/{NS}/recipe/legendary_forge.json", {
+    "type": "minecraft:crafting_shaped", "category": "misc",
+    "pattern": ["GDG", "ISI", "OOO"],
+    "key": {"G": {"item": "minecraft:gold_ingot"}, "D": {"item": "minecraft:diamond"},
+            "I": {"item": "minecraft:iron_block"}, "S": {"item": "minecraft:smithing_table"},
+            "O": {"item": "minecraft:obsidian"}},
+    "result": {"id": f"{NS}:legendary_forge", "count": 1}})
+w("data/minecraft/tags/block/mineable/pickaxe.json", {"replace": False, "values": [f"{NS}:legendary_forge"]})
+w("data/minecraft/tags/block/needs_iron_tool.json", {"replace": False, "values": [f"{NS}:legendary_forge"]})
+lang.update({
+    f"block.{NS}.legendary_forge": "Legendary Forge",
+    f"container.{NS}.legendary_forge": "Legendary Forge",
+    f"screen.{NS}.forge.empty": "Taruh equipment Legendary di slot kiri.",
+    f"screen.{NS}.forge.cost": "Butuh: %sx %s + %s level",
+    f"screen.{NS}.forge.max": "Sudah Transcendent, tier tertinggi.",
+    f"screen.{NS}.forge.not_legendary": "Hanya equipment Legendary.",
+    f"screen.{NS}.forge.no_recipe": "Upgrade tier ini belum diatur.",
+    f"screen.{NS}.forge.need_levels": "Level XP belum cukup.",
+})
+
 # Dyeable tag is what makes the leather layers render in the hero colour.
 w("data/minecraft/tags/item/dyeable.json", {"replace": False, "values": dyeable})
 w(f"assets/{NS}/lang/en_us.json", lang)

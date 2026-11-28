@@ -26,6 +26,7 @@ public final class HeroEvents {
     public static void onAddReloadListeners(AddReloadListenerEvent event) {
         event.addListener(new HeroRegistry());
         event.addListener(new RewardRegistry());
+        event.addListener(new dev.sevnworld.heroes.forge.ForgeTierRegistry());
     }
 
     /** Fires for a joining player and for everyone after /reload. */

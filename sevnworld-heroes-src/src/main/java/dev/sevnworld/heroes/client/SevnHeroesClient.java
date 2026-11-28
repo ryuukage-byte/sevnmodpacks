@@ -37,6 +37,8 @@ public final class SevnHeroesClient {
         modBus.addListener((RegisterKeyMappingsEvent e) -> e.register(AbilityHud.KEY));
         modBus.addListener((RegisterGuiLayersEvent e) ->
                 e.registerAbove(VanillaGuiLayers.HOTBAR, SevnHeroes.id("ability_hud"), AbilityHud::render));
+        modBus.addListener((net.neoforged.neoforge.client.event.RegisterMenuScreensEvent e) ->
+                e.register(dev.sevnworld.heroes.registry.ModMenus.LEGENDARY_FORGE.get(), LegendaryForgeScreen::new));
         NeoForge.EVENT_BUS.addListener(SevnHeroesClient::tooltip);
         NeoForge.EVENT_BUS.addListener(AbilityHud::onClientTick);
     }
