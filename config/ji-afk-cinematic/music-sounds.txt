@@ -1,2 +1,0 @@
-minecraft:music/game/infinite_amethyst
-minecraft:records/ward

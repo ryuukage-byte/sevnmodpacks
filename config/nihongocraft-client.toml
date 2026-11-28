@@ -1,5 +1,5 @@
 #Draw the Japanese sentences in the HUD.
-enabled = true
+enabled = false
 #Size of the Japanese text. 1.0 = same size as normal chat text.
 # Default: 1.5
 # Range: 0.5 ~ 6.0

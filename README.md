@@ -1,6 +1,9 @@
-# SevnWorld Modpack
+# SevnWorld: Kepulauan Legenda
 
-Modpack petualangan kepulauan untuk Minecraft **1.21.1 / NeoForge 21.1**. Isinya pelayaran, desa pantai, Create, naga, dan Legendary Hero System buatan sendiri.
+Modpack petualangan bahari co-op untuk Minecraft **1.21.1 / NeoForge 21.1**. Isinya pelayaran antar pulau, 7 hero legenda, desa yang hidup, naga, dan dapur musiman.
+
+- Tujuan, hidangan, dan aturan menambah mod ada di [MODPACK.md](MODPACK.md).
+- Daftar mod per kategori ada di [MODS.md](MODS.md).
 
 ## Isi repo
 

@@ -13,7 +13,7 @@
       "en": "Explorer's Compass",
       "ja": "冒険者のコンパス",
       "shownAs": "_item",
-      "seen": 4
+      "seen": 5
     },
     "farmersdelight:onion": {
       "kind": "object",
@@ -48,14 +48,14 @@
       "en": "Female Villager",
       "ja": "女村人",
       "shownAs": "villager",
-      "seen": 72
+      "seen": 81
     },
     "mca:male_villager": {
       "kind": "entity",
       "en": "Male Villager",
       "ja": "男村人",
       "shownAs": "villager",
-      "seen": 54
+      "seen": 69
     },
     "minecraft:azalea": {
       "kind": "object",
@@ -77,6 +77,20 @@
       "ja": "",
       "shownAs": "_stone",
       "seen": 2
+    },
+    "minecraft:blue_ice": {
+      "kind": "object",
+      "en": "Blue Ice",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 5
+    },
+    "minecraft:brick": {
+      "kind": "object",
+      "en": "Brick",
+      "ja": "",
+      "shownAs": "_item",
+      "seen": 1
     },
     "minecraft:brown_mushroom": {
       "kind": "object",
@@ -106,12 +120,19 @@
       "shownAs": "_block",
       "seen": 1
     },
+    "minecraft:chain": {
+      "kind": "object",
+      "en": "Chain",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 1
+    },
     "minecraft:coarse_dirt": {
       "kind": "object",
       "en": "Coarse Dirt",
       "ja": "",
       "shownAs": "_dirt",
-      "seen": 33
+      "seen": 36
     },
     "minecraft:cocoa": {
       "kind": "object",
@@ -134,26 +155,40 @@
       "shownAs": "_block",
       "seen": 12
     },
+    "minecraft:cut_red_sandstone": {
+      "kind": "object",
+      "en": "Cut Red Sandstone",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 27
+    },
+    "minecraft:cut_sandstone": {
+      "kind": "object",
+      "en": "Cut Sandstone",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 3
+    },
     "minecraft:dead_bush": {
       "kind": "object",
       "en": "Dead Bush",
       "ja": "",
       "shownAs": "_plant",
-      "seen": 8
+      "seen": 15
     },
     "minecraft:dirt_path": {
       "kind": "object",
       "en": "Dirt Path",
       "ja": "",
       "shownAs": "_block",
-      "seen": 46
+      "seen": 47
     },
     "minecraft:fern": {
       "kind": "object",
       "en": "Fern",
       "ja": "",
       "shownAs": "_plant",
-      "seen": 79
+      "seen": 80
     },
     "minecraft:fletching_table": {
       "kind": "object",
@@ -204,6 +239,13 @@
       "shownAs": "_block",
       "seen": 7
     },
+    "minecraft:green_dye": {
+      "kind": "object",
+      "en": "Green Dye",
+      "ja": "",
+      "shownAs": "_dye",
+      "seen": 1
+    },
     "minecraft:hay_block": {
       "kind": "object",
       "en": "Hay Bale",
@@ -223,7 +265,7 @@
       "en": "Lantern",
       "ja": "",
       "shownAs": "_block",
-      "seen": 20
+      "seen": 32
     },
     "minecraft:large_fern": {
       "kind": "object",
@@ -274,6 +316,13 @@
       "shownAs": "_block",
       "seen": 9
     },
+    "minecraft:mud_bricks": {
+      "kind": "object",
+      "en": "Mud Bricks",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 9
+    },
     "minecraft:mushroom_stem": {
       "kind": "object",
       "en": "Mushroom Stem",
@@ -293,7 +342,7 @@
       "en": "Oak Boat",
       "ja": "",
       "shownAs": "_item",
-      "seen": 5
+      "seen": 6
     },
     "minecraft:orange_tulip": {
       "kind": "object",
@@ -307,14 +356,14 @@
       "en": "Packed Ice",
       "ja": "",
       "shownAs": "_block",
-      "seen": 5
+      "seen": 32
     },
     "minecraft:packed_mud": {
       "kind": "object",
       "en": "Packed Mud",
       "ja": "",
       "shownAs": "_block",
-      "seen": 3
+      "seen": 5
     },
     "minecraft:podzol": {
       "kind": "object",
@@ -337,6 +386,20 @@
       "shownAs": "_block",
       "seen": 7
     },
+    "minecraft:red_sandstone": {
+      "kind": "object",
+      "en": "Red Sandstone",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 20
+    },
+    "minecraft:red_sandstone_wall": {
+      "kind": "object",
+      "en": "Red Sandstone Wall",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 10
+    },
     "minecraft:rooted_dirt": {
       "kind": "object",
       "en": "Rooted Dirt",
@@ -349,7 +412,7 @@
       "en": "Rotten Flesh",
       "ja": "",
       "shownAs": "_food",
-      "seen": 3
+      "seen": 4
     },
     "minecraft:salmon": {
       "kind": "entity",
@@ -379,6 +442,13 @@
       "shownAs": "_block",
       "seen": 6
     },
+    "minecraft:smooth_red_sandstone": {
+      "kind": "object",
+      "en": "Smooth Red Sandstone",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 165
+    },
     "minecraft:stone_brick_wall": {
       "kind": "object",
       "en": "Stone Brick Wall",
@@ -405,7 +475,14 @@
       "en": "Water Cauldron",
       "ja": "",
       "shownAs": "_block",
-      "seen": 2
+      "seen": 5
+    },
+    "minecraft:white_banner": {
+      "kind": "object",
+      "en": "White Banner",
+      "ja": "",
+      "shownAs": "_block",
+      "seen": 1
     },
     "naturalist:ant": {
       "kind": "entity",
@@ -419,6 +496,13 @@
       "en": "Bass",
       "ja": "バス",
       "shownAs": "_fish",
+      "seen": 1
+    },
+    "naturalist:bird": {
+      "kind": "entity",
+      "en": "Bird",
+      "ja": "",
+      "shownAs": "_animal",
       "seen": 1
     },
     "naturalist:black_bear": {
@@ -484,19 +568,33 @@
       "shownAs": "_animal",
       "seen": 6
     },
+    "naturalist:tiger": {
+      "kind": "entity",
+      "en": "Tiger",
+      "ja": "",
+      "shownAs": "_animal",
+      "seen": 10
+    },
     "naturescompass:naturescompass": {
       "kind": "object",
       "en": "Nature's Compass",
       "ja": "自然のコンパス",
       "shownAs": "_item",
-      "seen": 4
+      "seen": 5
     },
     "patchouli:guide_book": {
       "kind": "object",
       "en": "Guide Book",
       "ja": "",
       "shownAs": "_item",
-      "seen": 4
+      "seen": 5
+    },
+    "waystones:sandy_waystone": {
+      "kind": "object",
+      "en": "Sandy Waystone",
+      "ja": "砂岩の転移ポイント",
+      "shownAs": "_block",
+      "seen": 1
     },
     "waystones:waystone": {
       "kind": "object",
